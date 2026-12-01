@@ -280,7 +280,9 @@ label{display:grid;gap:6px;font-size:14px;font-weight:500}
 
 input,textarea,select{font:16px Geist,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
 textarea{min-height:120px;resize:vertical}
-.ok{display:none;padding:14px;border-radius:12px;background:var(--blue2);font-size:15px}
+.ok{display:none;padding:14px 16px;border-radius:14px;background:rgba(142,147,204,.16);border:1px solid rgba(142,147,204,.45);color:#EDEBF5;font-size:15px;line-height:1.45}
+.okic{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#8E93CC;color:#fff}.okic svg{width:18px;height:18px}
+.ok.on .okic{animation:okpop .45s cubic-bezier(.3,1.6,.5,1)}@keyframes okpop{from{transform:scale(.4);opacity:0}}
 .ok.on{display:flex;gap:12px;align-items:center}.okduck{flex:none;width:48px;height:44px}.ok.on .okduck{animation:nod .6s ease-in-out 2}@keyframes nod{50%{transform:rotate(-12deg)}}
 @media(max-width:800px){.contact{grid-template-columns:minmax(0,1fr)}}
 .fml{color:var(--mute)}footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;color:var(--mute);font-size:14px}
@@ -637,7 +639,7 @@ textarea{min-height:120px;resize:vertical}
     <label class="cons"><input type="checkbox" id="i-cons" name="consent" required><span data-k="cs" data-html>Acconsento al trattamento dei miei dati personali per ricevere una risposta alla mia richiesta, ai sensi del Regolamento UE 2016/679 (GDPR). <button type="button" class="plink">Leggi l’informativa privacy</button></span></label>
     <p class="cerr" id="cerr" data-k="ce" hidden>Per inviare la richiesta serve il tuo consenso al trattamento dei dati.</p>
     <button class="btn" type="submit" data-k="send">Invia richiesta</button>
-    <div class="ok" id="ok" role="status"><svg class="okduck" viewBox="0 0 100 69"><use href="#duck"/></svg><span data-k="okt">Grazie! Ho ricevuto la tua richiesta: ti rispondo entro un giorno lavorativo.</span></div>
+    <div class="ok" id="ok" role="status"><span class="okic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span data-k="okt">Grazie! Ho ricevuto la tua richiesta: ti rispondo entro un giorno lavorativo.</span></div>
   </form>
 </div></section>
 
