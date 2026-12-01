@@ -895,7 +895,7 @@ let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
 set(saved||((navigator.language||'it').startsWith('it')?'it':'en'));
 {const d=document.getElementById('pdlg');document.addEventListener('click',e=>{if(e.target.closest('.plink')){e.preventDefault();d.showModal()}});document.getElementById('pdx').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()});document.getElementById('i-cons').addEventListener('change',e=>{if(e.target.checked)document.getElementById('cerr').hidden=true})}
 /* ⚙️ Incolla qui l'URL dell'app web di Google Apps Script (vedi guida, passo 2) */
-const FORM_URL='';
+const FORM_URL='https://script.google.com/macros/s/AKfycbz1HXCsITV0TQkDD7ZGejDdv2avR9oSIDNY9vbS8gR0qXpX5kQenrZ5prS6xyLT_QSR/exec';
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
   const n=document.getElementById('i-name'),c=document.getElementById('i-contact');
   if(!n.value.trim()){n.focus();return}if(!c.value.trim()){c.focus();return}
