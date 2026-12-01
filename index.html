@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liubov Shumakova — Web &amp; Brand Design</title>
+<link rel="icon" href="duck.png">
+<link rel="apple-touch-icon" href="media/icon-512.png">
+<meta name="description" content="Liubov Shumakova, web e brand designer: siti vetrina, landing page, redesign, logo, cataloghi e grafica per aziende, professionisti e attività locali.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Liubov Shumakova","jobTitle":"Web & Brand Designer","email":"mailto:luba28shumakova@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Vicenza","addressCountry":"IT"},"sameAs":["https://www.behance.net/liubovshumakova"],"knowsAbout":["Web design","UI/UX","SEO","GEO","Brand identity","Figma"]}</script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="media/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Liubov Shumakova — Web &amp; Brand Design">
+<meta property="og:description" content="Siti web e brand che portano clienti alla tua attività. Siti vetrina, landing page, loghi e cataloghi.">
+<meta property="og:image" content="https://shumakovadesign.github.io/media/og.jpg">
+<meta property="og:url" content="https://shumakovadesign.github.io/">
+<link rel="canonical" href="https://shumakovadesign.github.io/">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1E1C29">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sicura, tecnica, concreta — una designer che parla ad aziende e agenzie
+   IDEA: il sito si comporta come un file Figma: frame etichettati, maniglie di selezione, cursore con nome
+   PICTURE: un artboard in cui un vecchio sito grigio diventa un layout nuovo, con selezione blu e cursore
+   COLOUR/TYPE: bianco, inchiostro #0E0F12, blu selezione #2F5BFF, accento corallo #FF5C39; Geist
+   LAYOUT: hero a tutta larghezza con artboard grande, poi bande: servizi, caso SKIO, concept, processo, chi sono, contatti */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121119);--ink:light-dark(#24212F,#EDEEF2);--mute:light-dark(#5A5F6B,#9AA0AD);
+--line:light-dark(#E4E6EB,#23262E);--card:light-dark(#F6F7F9,#1C1A26);--blue:#2F5BFF;--blue2:light-dark(#E8EDFF,#18204A);--coral:#FF5C39;--dark:light-dark(#1E1C29,#1B1A25)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-mode=light]{color-scheme:light;--bg:#ffffff;--ink:#24212F;--mute:#5A5F6B;--line:#E4E6EB;--card:#F7F6FA;--blue2:#E8EDFF;--dark:#1E1C29}
+:root[data-mode=dark]{color-scheme:dark;--bg:#121119;--ink:#EDEEF2;--mute:#9AA0AD;--line:#23262E;--card:#1C1A26;--blue2:#1E2147;--dark:#1B1A25}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}@media(max-width:640px){html{scroll-padding-top:120px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.03}
+.hero h1{font-size:clamp(44px,6.6vw,84px);line-height:.98;letter-spacing:-.035em;font-weight:600}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#6B70B8,#8E93CC 55%,#B9A6E8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:clamp(15px,1.15vw,17px);line-height:1.6;max-width:46ch}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.05}
+h3{font-size:20px;line-height:1.25}
+p{margin:0}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:56ch}
+.avail{display:inline-flex;align-items:center;gap:10px;justify-self:start;padding:5px 14px 5px 5px;border-radius:99px;border:1px solid var(--line);font-size:14px;font-weight:500;color:var(--ink);text-decoration:none;transition:border-color .25s,background .25s}.avail{white-space:nowrap}@media(max-width:480px){.avail .ex{display:none}}.avail:hover{border-color:#8E93CC;background:rgba(142,147,204,.12)}.avail .nw{padding:4px 10px;border-radius:99px;background:rgba(142,147,204,.28);color:#4F5499;font-size:13px}:root[data-mode=dark] .avail .nw{color:#C9CCF5}.avail svg{transition:transform .25s}.avail:hover svg{transform:translateX(3px)}
+.avail i{width:8px;height:8px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 0 rgba(34,197,94,.5);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.logo>span{white-space:nowrap}@media(max-width:600px){nav .wrap{gap:6px}.logo{gap:6px}.logo svg{width:38px;height:26px}.thm{width:38px}.lang button{min-width:40px}.lang button[aria-pressed=true]{display:none}.lang button[aria-pressed=false]{background:rgba(142,147,204,.28);box-shadow:inset 0 0 0 1px rgba(142,147,204,.55);color:#4F5499}.ch a span{font-size:14px}}
+@media(max-width:340px){.logo small{display:none}.logo{font-size:14px}}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--blue);font-weight:500}
+.tag svg{width:18px;height:18px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:99px;font:600 16px Geist,system-ui,sans-serif;text-decoration:none;border:1px solid rgba(142,147,204,.6);background:rgba(142,147,204,.28);color:#3F4386;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .15s}
+.btn:hover{background:#8E93CC;border-color:#8E93CC;color:#fff}.btn:active{transform:scale(.97)}
+:root[data-mode=dark] .btn,.dark .btn{color:#D3D5F7;background:rgba(142,147,204,.22)}:root[data-mode=dark] .btn:hover,.dark .btn:hover{background:#8E93CC;color:#fff}
+.wab{gap:10px}.wab .wa{flex:none}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.dark .btn.ghost{color:#EDEEF2;border-color:#4A4664}.btn.ghost:hover{background:rgba(142,147,204,.16);border-color:#8E93CC;color:#3F4386}:root[data-mode=dark] .btn.ghost:hover,.dark .btn.ghost:hover{color:#D3D5F7}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+.logo{font-weight:600;font-size:15px;line-height:1.2;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo svg{width:46px;height:32px}.logo small{display:block;white-space:nowrap;font-weight:500;font-size:15px;color:var(--mute);line-height:1.2}
+.links{position:relative;display:flex;gap:4px;font-size:15px;padding:4px;border-radius:99px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent)}
+.links a{position:relative;z-index:1;text-decoration:none;color:var(--mute);padding:8px 14px;border-radius:99px;font-weight:500;transition:color .25s}
+.links a:hover,.links a.on{color:#4F5499}:root[data-mode=dark] .links a:hover,:root[data-mode=dark] .links a.on{color:#C9CCF5}
+.links .pill{position:absolute;z-index:0;top:4px;bottom:4px;left:0;width:0;border-radius:99px;background:rgba(142,147,204,.28);box-shadow:inset 0 0 0 1px rgba(142,147,204,.55);opacity:0;transition:transform .35s cubic-bezier(.3,1.3,.5,1),width .35s cubic-bezier(.3,1.3,.5,1),opacity .25s;pointer-events:none}
+.links a:active{transform:scale(.96)}
+.wah{width:47px;height:47px;border:1px solid rgba(142,147,204,.55);border-radius:99px;display:grid;place-items:center;background:rgba(142,147,204,.28);transition:border-color .25s,background .25s,transform .2s}.wah .b{fill:#6B70B8;transition:fill .25s}.wah .w{fill:#fff}:root[data-mode=dark] .wah .b{fill:#B9BDF0}:root[data-mode=dark] .wah .w{fill:#18204A}.wah:hover{border-color:#25D366;background:rgba(37,211,102,.12)}.wah:hover .b{fill:#25D366}.wah:hover .w{fill:#fff}.wah:active{transform:scale(.94)}
+@media(max-width:600px){.wah{width:38px;height:38px}}@media(max-width:420px){.wah{width:36px;height:36px}.wah svg{width:20px;height:20px}}
+.thm{width:47px;height:47px;border:1px solid var(--line);border-radius:99px;background:none;color:var(--mute);display:grid;place-items:center;cursor:pointer}
+.thm svg{width:24px;height:24px}
+@media(max-width:420px){nav .wrap{gap:5px;padding-inline:12px}.logo{gap:6px}.thm{width:36px;height:36px}.lang button{min-width:36px;min-height:34px}.logo>span{overflow:hidden;text-overflow:ellipsis}}
+.thm{position:relative;overflow:hidden}.thm svg{position:absolute;inset:0;margin:auto;transition:transform .5s cubic-bezier(.5,0,.2,1),opacity .35s}.thm .sun{opacity:0;transform:rotate(-90deg) scale(.4)}:root[data-mode=dark] .thm .sun{opacity:1;transform:none}:root[data-mode=dark] .thm .moon{opacity:0;transform:rotate(90deg) scale(.4)}.thm:hover{border-color:#8E93CC;color:#6B70B8}:root[data-mode=dark] .thm:hover{color:#B9BDF0}
+.lang{display:flex;gap:2px;padding:4px;border:1px solid var(--line);border-radius:99px;background:color-mix(in srgb,var(--card) 70%,transparent)}
+.lang button{border:0;background:none;color:var(--mute);font:500 15px Geist,system-ui,sans-serif;min-width:44px;min-height:37px;padding:0 12px;border-radius:99px;cursor:pointer;transition:color .25s,background .25s,box-shadow .25s}
+.lang button:hover{color:#4F5499}:root[data-mode=dark] .lang button:hover{color:#C9CCF5}
+.lang button[aria-pressed=true]{background:rgba(142,147,204,.28);box-shadow:inset 0 0 0 1px rgba(142,147,204,.55);color:#4F5499}:root[data-mode=dark] .lang button[aria-pressed=true]{color:#C9CCF5}
+.lang button:active{transform:scale(.96)}
+@media(max-width:1060px){.links a{padding:8px 10px}nav .wrap{gap:12px}}
+@media(max-width:900px){nav .wrap{gap:8px;padding-inline:16px}.links{gap:0;padding:3px}.links a{padding:7px 8px}.wah,.thm{width:40px;height:40px}.lang button{min-width:36px;min-height:32px;padding:0 8px}}
+@media(max-width:760px){.logo small{display:none}.logo svg{width:36px;height:25px}}
+@media(max-width:640px){nav .wrap{flex-wrap:wrap;row-gap:8px}.links{order:5;flex:1 0 100%;justify-content:space-between;overflow-x:auto;scrollbar-width:none}.links::-webkit-scrollbar{display:none}.links a{flex:1;text-align:center;white-space:nowrap}.logo small{display:block}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,4vw,64px);align-items:stretch}.hero .board{aspect-ratio:auto;min-height:320px}
+.hero .txt{display:grid;gap:22px;align-content:center}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:flex;flex-wrap:wrap;gap:28px;padding-top:8px;border-top:1px solid var(--line)}
+.stats b{display:block;font-size:26px;font-weight:600}.stats span{font-size:14px;color:var(--mute)}
+.board{position:relative;aspect-ratio:1.18;border-radius:20px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.board svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:24px;align-items:stretch}.hero .board{min-height:300px}.hero h1{font-size:clamp(36px,6.2vw,54px)}.stats{gap:18px}.stats b{font-size:20px}}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.hero .board{aspect-ratio:590/500;min-height:0}}
+@media(max-width:620px){.hero{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:clamp(40px,11.5vw,54px)}.hero .board{aspect-ratio:590/500;min-height:0}}
+/* services */
+.head{display:grid;gap:14px;margin-bottom:40px;max-width:760px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.svc{position:relative;padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--bg);display:grid;gap:12px;align-content:start}
+.svc svg{width:44px;height:44px}
+.svc p{color:var(--mute);font-size:15.5px}
+.svc ul{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.svc li{font-size:13px;padding:4px 10px;border-radius:99px;background:var(--card);color:var(--mute)}
+.svc{transition:border-color .3s,box-shadow .3s,transform .3s}
+.svc.main,.svc:hover{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue2)}
+.svc:hover{transform:translateY(-3px)}
+:has(>.svc:hover)>.svc.main:not(:hover){border-color:var(--line);box-shadow:none}
+/* case */
+.dark{background:var(--dark);color:#EDEEF2;--line:#34314A;--mute:#A9A6BC;--card:#272435}
+.case{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.cview{display:grid;gap:16px;min-width:0}
+.seg{position:relative;display:inline-flex;justify-self:start;padding:4px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.seg button{position:relative;z-index:1;border:0;background:none;color:var(--mute);font:inherit;font-size:14.5px;font-weight:500;padding:9px 18px;border-radius:99px;cursor:pointer;transition:color .3s;white-space:nowrap}
+.seg button[aria-selected=true]{color:#fff}
+.segbg{position:absolute;top:4px;bottom:4px;left:0;width:0;border-radius:99px;background:#8E93CC;transition:transform .45s cubic-bezier(.3,1.2,.4,1),width .45s cubic-bezier(.3,1.2,.4,1)}
+.cvwin{overflow:hidden;transition:height .55s cubic-bezier(.3,.8,.3,1)}
+.cvtrack{display:flex;align-items:flex-start;transition:transform .6s cubic-bezier(.3,.8,.3,1)}
+.cvp{flex:0 0 100%;min-width:0}
+.catp{display:grid;gap:14px}
+.catp .ba.port{max-width:440px;justify-self:start}
+@media(prefers-reduced-motion:reduce){.cvtrack,.cvwin,.segbg{transition:none}}
+.caseline{color:var(--mute);font-size:17px;margin:16px 0 0;max-width:44ch}
+.scope{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.scope li{font-size:13.5px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.steps{display:grid;gap:18px;margin-top:28px}
+.steps div{padding-left:18px;border-left:2px solid var(--line)}
+.steps div:first-child{border-color:var(--coral)}
+.steps b{display:block;font-size:15px;margin-bottom:4px}
+.steps p{color:var(--mute);font-size:15.5px}
+.shots>.batabs{grid-column:1/-1}.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.shot{border-radius:16px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.shot svg{display:block;width:100%;height:auto}
+.shot figcaption{padding:10px 14px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+.shot.wide{grid-column:1/-1}
+@media(max-width:900px){.case{grid-template-columns:minmax(0,1fr)}}
+/* concept */
+.concept{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(24px,4vw,48px);border-radius:24px;background:var(--blue2)}
+.scr.u{aspect-ratio:1280/534}.scr.port{height:100%;aspect-ratio:640/800;border-radius:14px}
+.cvo{position:fixed;inset:0;z-index:200;background:rgba(20,18,28,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;flex-direction:column;padding:clamp(0px,2vw,24px);opacity:0;transition:opacity .3s}
+.cvo.on{opacity:1}.cvo[hidden]{display:none}
+.cvobar{display:flex;align-items:center;gap:12px;padding:10px 10px 10px 18px;background:var(--bg);color:var(--ink);border-radius:16px 16px 0 0;border-bottom:1px solid var(--line)}
+.cvot{font-weight:600}.cvon{font-size:13px;color:var(--mute);margin-right:auto}
+.cvox{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:0;background:rgba(142,147,204,.22);color:var(--ink);cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.cvox:hover{background:#8E93CC;color:#fff;transform:rotate(90deg)}.cvox svg{width:20px;height:20px}
+.cvo iframe{flex:1;width:100%;border:0;background:#fff;border-radius:0 0 16px 16px}
+@media(max-width:600px){.cvobar,.cvo iframe{border-radius:0}}
+.cpvs{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))!important}
+.lbl{margin-left:auto;font-size:11.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--card);color:var(--mute)}
+.lbl.real{background:rgba(47,91,255,.12);color:var(--blue)}
+.cpv.skio{cursor:pointer}
+.cpv .sview img{object-position:top}
+.ctags{display:flex;gap:8px;padding:0 18px 16px;margin-top:-4px}
+.ctags button{font:inherit;font-size:13px;font-weight:500;padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.ctags button:hover{background:#8E93CC;border-color:#8E93CC;color:#fff}
+.cxo{position:fixed;inset:0;z-index:200;background:rgba(20,18,28,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);overflow-y:auto;padding:clamp(0px,3vw,40px);opacity:0;transition:opacity .3s}
+.cxo.on{opacity:1}.cxo[hidden]{display:none}
+.cxpanel{max-width:1180px;margin:0 auto;background:#1E1C29;color:#EDEBF5;border-radius:22px;padding:clamp(18px,3vw,36px);--line:rgba(255,255,255,.14);--mute:#A9A6BC}
+.cxhead{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.cxhead>div{margin-right:auto;display:flex;flex-direction:column;gap:6px}
+.cxhead b{font-size:clamp(20px,2.4vw,28px);font-weight:600;letter-spacing:-.01em}
+.cxhead .lbl{margin:0;align-self:flex-start;background:rgba(142,166,255,.16);color:#8EA6FF}
+.cxpanel .caseline{margin:12px 0 22px;color:#A9A6BC}
+.cxpanel .btn.ghost{color:#EDEBF5;border-color:rgba(255,255,255,.25)}
+.cxpanel .cvox{background:rgba(255,255,255,.1);color:#fff}
+@media(max-width:600px){.cxpanel{border-radius:0;min-height:100%}}
+.cpvs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:8px}
+.cpv{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:var(--bg);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.cpv:hover{transform:translateY(-4px);box-shadow:0 24px 50px -28px rgba(36,33,47,.45);border-color:rgba(142,147,204,.6)}
+.sbar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.sbar i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.sbar em{font-style:normal;font-size:12px;color:var(--mute);margin-left:10px;padding:3px 12px;border-radius:99px;background:var(--card)}
+.sview{aspect-ratio:16/10;overflow:hidden;background:var(--card)}
+.sview img{display:block;width:100%;height:auto;transition:transform 1.2s cubic-bezier(.4,0,.2,1)}
+.smeta{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 18px;border-top:1px solid var(--line)}
+.smeta b{display:block;font-size:16.5px;font-weight:600}
+.smeta span:not(.go){font-size:14px;color:var(--mute)}
+.smeta .go{flex:none;font-size:14px;font-weight:500;padding:8px 14px;border-radius:99px;background:rgba(142,147,204,.2);transition:background .25s,color .25s}
+.cpv:hover .go{background:#8E93CC;color:#fff}
+@media(max-width:700px){.cpvs{grid-template-columns:minmax(0,1fr)}}
+.idtabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.idtabs button{display:flex;align-items:center;gap:10px;padding:10px 18px 10px 12px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Geist,system-ui,sans-serif;cursor:pointer;transition:border-color .25s,background .25s}
+.idtabs button small{color:var(--mute);font-size:13px;font-weight:400}
+.idtabs button i{width:18px;height:18px;border-radius:50%;flex:none}
+.idtabs button:hover{border-color:#8E93CC}.idtabs button[aria-selected=true]{background:rgba(142,147,204,.2);border-color:rgba(142,147,204,.7)}
+.browser{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card);box-shadow:0 24px 60px -24px rgba(36,33,47,.35)}
+.bbar{display:flex;align-items:center;gap:7px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.bbar span{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.bbar em{font-style:normal;font-size:13px;color:var(--mute);margin:0 auto;padding:4px 14px;border-radius:99px;background:var(--bg)}
+.bbar a{font-size:13px;font-weight:600;color:#6B70B8;text-decoration:none}
+.browser iframe{display:block;width:100%;height:min(640px,72vh);border:0;background:#fff}
+.idnote{margin-top:12px}.idcta{margin-top:22px}
+@media(max-width:600px){.bbar em{display:none}.bbar a{margin-left:auto}.idtabs button small{display:none}}
+.car{position:relative;min-width:0}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:0;border-radius:18px}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;margin:0;display:grid;gap:12px;min-width:0}
+.stage{aspect-ratio:16/10;display:grid;place-items:center;padding:6px}
+.scr{position:relative;overflow:hidden;background:#000;border:1px solid rgba(14,15,18,.14);box-shadow:0 18px 40px -12px rgba(14,15,18,.35)}
+.scr.desk{width:100%;border-radius:12px}.scr.m{aspect-ratio:1280/794}.scr.e{aspect-ratio:16/9}
+.scr.phone{height:100%;aspect-ratio:420/916;border-radius:24px}
+.slide figcaption{display:flex;flex-wrap:wrap;gap:4px 8px;font-size:14px;align-items:baseline;justify-content:center}.slide figcaption span{color:var(--mute)}
+.car .nav{position:absolute;top:calc(50% - 22px);transform:translateY(-50%);z-index:3;width:38px;height:56px;border-radius:19px;border:1px solid rgba(255,255,255,.55);background:rgba(142,147,204,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 24px rgba(14,15,18,.25);transition:opacity .2s}
+.car .prev{left:-6px}.car .next{right:-6px}.car .nav:disabled{opacity:.35;cursor:default}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:10px}.dots button{width:8px;height:8px;padding:0;border-radius:99px;border:0;background:var(--line);cursor:pointer;transition:width .25s,background .25s}.dots button[aria-current=true]{width:22px;background:#8E93CC}
+@media(max-width:520px){.car .prev{left:2px}.car .next{right:2px}.car .nav{width:32px;height:48px}}
+.reel{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:14px;align-items:end}
+.clip{margin:0;display:grid;gap:8px}
+.vw{position:relative;border-radius:16px;overflow:hidden;background:#000;cursor:pointer}
+.clip.wide .vw{aspect-ratio:1280/810}.clip:not(.wide) .vw{aspect-ratio:480/974;background:transparent;border-radius:13%/6.4%}
+.vw video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.st{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;opacity:0;transition:opacity .2s}
+.st::after{content:"";width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%230E0F12'/%3E%3C/svg%3E") center/24px no-repeat;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.vw.paused .st{opacity:1}
+.xp{position:absolute;top:8px;right:8px;width:40px;height:40px;border:0;border-radius:10px;background:rgba(14,15,18,.6);color:#fff;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px)}
+.clip figcaption{display:flex;flex-wrap:wrap;gap:4px 8px;font-size:14px;align-items:baseline}.clip figcaption span{color:var(--mute)}
+@media(max-width:900px){.concept{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.reel{grid-template-columns:minmax(0,1fr)}.clip:not(.wide){max-width:260px;justify-self:center;width:100%}}
+.lbx video{max-width:min(1100px,100%);max-height:80vh;border-radius:14px;background:#000}
+.concept .txt{display:grid;gap:16px;justify-items:start}
+
+/* process */
+.proc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;counter-reset:s}
+.proc div{padding:22px;border-radius:16px;background:var(--card);display:grid;gap:8px}
+.proc em{font-style:normal;font-size:13px;color:var(--blue);font-weight:600}
+.proc p{color:var(--mute);font-size:15px}
+/* about */
+.about{display:grid;grid-template-columns:clamp(120px,16vw,200px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;max-width:1000px}
+.photo{aspect-ratio:1;width:100%;height:auto;object-fit:cover;object-position:50% 20%;border-radius:50%;display:block;background:var(--card);box-shadow:0 0 0 6px var(--bg),0 0 0 7px rgba(142,147,204,.6)}
+.about .txt{display:grid;gap:18px}
+.certs{display:grid;gap:10px;margin-top:6px}
+.cert{width:100%;font:inherit;color:inherit;background:none;text-align:left;cursor:pointer}.cert:disabled{cursor:default}.cert em{margin-left:auto;font-style:normal;font-size:14px;color:var(--blue);font-weight:600}
+.lbx{position:fixed;inset:0;z-index:40;display:none;place-items:center;padding:20px;background:rgba(8,9,12,.82);backdrop-filter:blur(6px)}.lbx.on{display:grid}.lbx img{max-width:min(900px,100%);max-height:75vh;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.5)}.lbx button{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:12px;border:0;background:#fff;font-size:18px;cursor:pointer}
+.cert{display:flex;gap:14px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:14px}
+.cert svg{flex:none;width:28px;height:28px}
+.cert{transition:border-color .25s,background .25s,transform .25s,box-shadow .25s}
+.cert:hover,.cert:focus-visible{border-color:rgba(142,147,204,.75);background:rgba(142,147,204,.1);transform:translateY(-2px);box-shadow:0 12px 26px -18px rgba(36,33,47,.45);outline:none}
+.cert em{padding:7px 14px;border-radius:99px;background:rgba(142,147,204,.22);color:#4A4E8C;font-weight:500;transition:background .25s,color .25s;white-space:nowrap}
+.cert em::after{content:" →";display:inline-block;transition:transform .25s}
+.cert:hover em,.cert:focus-visible em{background:#8E93CC;color:#fff}.cert:hover em::after{transform:translateX(3px)}
+:root[data-mode=dark] .cert em{color:#D3D5F7}:root[data-mode=dark] .cert:hover em{color:#fff}
+
+.cert span{font-size:15px}.cert small{display:block;color:var(--mute);font-size:13px}
+.tools{display:flex;flex-wrap:wrap;gap:8px}.tools span{font-size:14px;padding:6px 12px;border-radius:99px;border:1px solid var(--line)}
+@media(max-width:520px){.about{grid-template-columns:96px minmax(0,1fr);gap:18px}}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.rev{padding:24px;border-radius:18px;border:1px dashed var(--line);display:grid;gap:14px;color:var(--mute)}
+.rev q{font-size:17px;color:var(--ink);quotes:none}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px)}
+.contact .txt{display:grid;gap:18px;align-content:start}
+.ch{display:grid;gap:10px}.lduck{width:110px;height:140px;color:#EDEEF2;opacity:.9;order:5}.lduck{--dlw:1.6}
+.ch a{display:flex;justify-content:space-between;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;text-decoration:none}
+.ch a{white-space:nowrap;align-items:center}.ch a span{color:var(--mute);white-space:normal;overflow-wrap:anywhere;text-align:right}
+.crow{display:flex;align-items:center;gap:clamp(16px,3vw,40px);margin-top:6px}
+.crow .ch{flex:1;max-width:340px}
+.ch a{justify-content:flex-start!important;gap:12px!important;padding:11px 16px!important;border-radius:99px!important;font-size:15px;font-weight:500;transition:background .25s,border-color .25s,color .25s}
+.ch a svg{width:18px;height:18px;flex:none;color:#8EA6FF;transition:color .25s}
+.ch a span{color:inherit!important;text-align:left!important;font-size:14.5px!important}
+.ch a:hover{background:#8E93CC;border-color:#8E93CC;color:#fff}.ch a:hover svg{color:#fff}
+.crow .lduck{order:0;flex:none;width:118px;height:150px}
+.frow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+#f textarea{min-height:84px}
+#f{gap:12px}
+@media(max-width:560px){.frow{grid-template-columns:minmax(0,1fr)}.ch a span{white-space:nowrap!important;overflow-wrap:normal!important;font-size:13.5px!important}.crow{gap:12px}.crow .lduck{width:86px;height:110px}}
+form{display:grid;gap:14px;padding:clamp(20px,3vw,32px);border-radius:20px;background:var(--card);border:1px solid var(--line)}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+.cons{display:flex;align-items:flex-start;gap:12px;font-size:13.5px;font-weight:400;color:var(--mute);line-height:1.5;cursor:pointer}
+.cons input{flex:none;width:22px;height:22px;min-height:0;margin:1px 0 0;padding:0;accent-color:#8E93CC;cursor:pointer}
+.plink{border:0;background:none;padding:0;font:inherit;color:var(--blue);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cerr{margin:-4px 0 0;font-size:13.5px;color:#D9442E}
+.pdlg{max-width:620px;width:calc(100% - 32px);border:0;border-radius:20px;padding:clamp(20px,3vw,32px);background:var(--bg);color:var(--ink);box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
+.pdlg::backdrop{background:rgba(20,18,28,.55);backdrop-filter:blur(4px)}
+.pdlg h3{margin:0 0 12px;font-size:22px}.pdlg p,.pdlg li{font-size:14.5px;color:var(--mute);line-height:1.6}.pdlg ul{padding-left:18px;margin:8px 0}
+.pdlg .x{float:right}
+
+input,textarea,select{font:16px Geist,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.ok{display:none;padding:14px;border-radius:12px;background:var(--blue2);font-size:15px}
+.ok.on{display:flex;gap:12px;align-items:center}.okduck{flex:none;width:48px;height:44px}.ok.on .okduck{animation:nod .6s ease-in-out 2}@keyframes nod{50%{transform:rotate(-12deg)}}
+@media(max-width:800px){.contact{grid-template-columns:minmax(0,1fr)}}
+.fml{color:var(--mute)}footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;color:var(--mute);font-size:14px}
+.note{font-size:13px;color:var(--mute)}
+
+/* before/after */
+.ba{position:relative;aspect-ratio:1600/1000;background:#272435;touch-action:pan-y;--x:50%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.batabs{display:flex;gap:6px;flex-wrap:wrap}.batabs button{min-height:40px;padding:0 14px;border-radius:99px;border:1px solid #3a3f4a;background:none;color:#C9CDD6;font:500 14px Geist,system-ui,sans-serif;cursor:pointer}.batabs button[aria-selected=true]{background:rgba(142,147,204,.3);color:#D3D5F7;border-color:rgba(142,147,204,.7)}.batabs button:hover{border-color:#8E93CC;color:#fff}
+.ba .after{clip-path:inset(0 0 0 var(--x))}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;z-index:3}
+.ba .hd{position:absolute;top:0;bottom:0;left:var(--x);width:2px;background:rgba(255,255,255,.9);box-shadow:0 0 12px rgba(142,147,204,.8);transform:translateX(-1px);pointer-events:none;z-index:2}
+.ba .hd span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:34px;height:58px;border-radius:17px;background:rgba(142,147,204,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.55);display:grid;place-items:center;box-shadow:0 8px 24px rgba(14,15,18,.3)}
+.ba .lb{position:absolute;top:12px;z-index:2;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:rgba(14,15,18,.75);color:#fff;pointer-events:none}
+.ba .l1{left:12px}.ba .l2{right:12px;background:#2F5BFF}
+.ba .hd svg{position:static;inset:auto;width:16px;height:9px;overflow:visible}
+.ba .hd em{position:absolute;top:calc(50% + 40px);left:50%;transform:translateX(-50%);font:500 12px/1 Geist,system-ui,sans-serif;font-style:normal;color:#fff;background:rgba(14,15,18,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);padding:6px 10px;border-radius:99px;white-space:nowrap;transition:opacity .3s}
+.ba .hd em{opacity:0;pointer-events:none}.ba.near .hd em,.ba.demo .hd em{opacity:1}
+.ba.single .after{clip-path:none}.ba.single .bb,.ba.single .hd,.ba.single .lb,.ba.single input{display:none}
+.ba.port{aspect-ratio:760/1075;border-radius:14px;overflow:hidden;width:100%;max-width:460px;justify-self:center}
+.catrow{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:clamp(40px,6vw,80px);padding-top:clamp(32px,5vw,64px);border-top:1px solid var(--line)}
+.cattxt{display:grid;gap:16px;align-content:start}.cattxt h3{font-size:clamp(24px,2.6vw,32px);line-height:1.1}.cattxt p{color:var(--mute)}
+@media(max-width:900px){.catrow{grid-template-columns:minmax(0,1fr)}}
+.ba.hint .hd span{animation:ring 1.6s ease-out infinite}
+.ba.hint .al{animation:nl 1.2s ease-in-out infinite}.ba.hint .ar{animation:nr 1.2s ease-in-out infinite}
+@keyframes ring{0%{box-shadow:0 8px 24px rgba(14,15,18,.3),0 0 0 0 rgba(142,147,204,.7)}100%{box-shadow:0 8px 24px rgba(14,15,18,.3),0 0 0 14px rgba(142,147,204,0)}}
+@keyframes nl{50%{transform:translateX(-3px)}}@keyframes nr{50%{transform:translateX(3px)}}
+.ba:has(input:focus-visible){outline:3px solid #2F5BFF;outline-offset:-3px}
+/* quiz */
+.quiz{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.quiz .txt{display:grid;gap:16px}
+.qcard{padding:clamp(20px,3vw,32px);border-radius:20px;border:1px solid var(--line);background:var(--bg);display:grid;gap:18px;align-content:start;min-height:290px}
+.qbar{height:6px;border-radius:9px;background:var(--card);overflow:hidden}.qbar i{display:block;height:100%;background:var(--blue);transition:width .3s}
+.qn{font-size:14px;color:var(--mute)}
+.qq{font-size:clamp(20px,2.2vw,26px);font-weight:600;line-height:1.25;text-wrap:balance}
+.qa{display:flex;gap:10px;flex-wrap:wrap}.qa .btn{flex:1 1 120px}
+.qres{display:grid;gap:12px}.qres b{font-size:56px;line-height:1;color:var(--blue);font-weight:600}
+.qres p{color:var(--mute)}
+@media(max-width:800px){.quiz{grid-template-columns:minmax(0,1fr)}}
+/* figma mode */
+.fmt{display:none!important}.fm .fmt{display:flex!important}.fmt{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:30;display:flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 10px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px Geist,system-ui,sans-serif;box-shadow:0 6px 24px rgba(14,15,18,.14);cursor:pointer}
+.fmt .sw{width:34px;height:20px;border-radius:99px;background:var(--line);position:relative;transition:background .2s;flex:none}
+.fmt .sw::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .2s}
+.fmt[aria-pressed=true] .sw{background:#9747FF}.fmt[aria-pressed=true] .sw::after{transform:translateX(14px)}
+.cols{position:fixed;inset:0;z-index:25;pointer-events:none;display:none;padding:0 max(5vw,16px)}
+.cols div{max-width:1240px;height:100%;margin:0 auto;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.cols i{background:rgba(255,92,57,.07);border-inline:1px solid rgba(255,92,57,.2)}
+@media(max-width:700px){.cols div{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.cols i:nth-child(n+5){display:none}}
+.fm .cols{display:block}
+.fm [data-c]{outline:1px solid #9747FF;outline-offset:-1px}
+.fm [data-c]:not(.board):not(.ba){position:relative}
+.fm [data-c]::before{content:"\25C7  " attr(data-c);position:absolute;left:-1px;bottom:100%;font:500 11px/1 Geist,system-ui,sans-serif;letter-spacing:0;color:#fff;background:#9747FF;padding:4px 6px;border-radius:4px 4px 4px 0;white-space:nowrap;z-index:26;pointer-events:none;text-transform:none;width:auto;height:auto;border:0}
+.fm [data-in]::before{bottom:auto;top:6px;left:6px;border-radius:4px}
+.sel{position:fixed;z-index:27;pointer-events:none;border:1.5px solid #2F5BFF;display:none}
+.sel b{position:absolute;left:50%;top:100%;transform:translate(-50%,6px);background:#2F5BFF;color:#fff;font:500 11px/1 Geist,system-ui,sans-serif;padding:4px 6px;border-radius:4px;white-space:nowrap}
+.fm .sel.on{display:block}
+.tok{position:fixed;left:50%;transform:translateX(-50%);bottom:72px;z-index:30;display:none;gap:10px;width:230px;padding:14px;border-radius:14px;background:#1E1F23;color:#E6E6E6;font:12px/1.4 Geist,system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.fm .tok{display:grid}
+.tok h4{margin:0;font-size:12px;font-weight:600;color:#fff}
+.tok .row{display:flex;align-items:center;gap:8px}.tok .row i{width:16px;height:16px;border-radius:4px;border:1px solid #3a3b40;flex:none}
+.tok .row span{margin-left:auto;color:#9a9ba0}
+@media(max-width:700px){.fm .tok{display:none}.bub{max-width:200px}}
+/* chat */
+.chat{position:fixed;right:14px;bottom:72px;z-index:31;width:min(360px,calc(100vw - 28px));height:min(540px,calc(100dvh - 120px));display:none;grid-template-rows:auto minmax(0,1fr) auto auto;border-radius:20px;background:var(--bg);color:var(--ink);border:1px solid var(--line);box-shadow:0 20px 60px rgba(14,15,18,.25);overflow:hidden}
+.chat.on{display:grid}
+.chh{display:flex;align-items:center;gap:10px;padding:12px 12px 12px 16px;background:var(--dark);color:#fff}
+.chh svg{width:42px;height:30px;flex:none}.chh div{flex:1}.chh b{display:block;font-size:15px}.chh small{font-size:12px;color:#9EE6B0}
+.chh button{width:40px;height:40px;border:0;border-radius:10px;background:#ffffff14;color:#fff;font-size:16px;cursor:pointer}
+.msgs{overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.m{max-width:85%;padding:10px 13px;border-radius:14px;font-size:15px;line-height:1.4}
+.m.b{background:var(--card);border-bottom-left-radius:4px;align-self:flex-start}
+.m.u{background:var(--blue);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.m a{color:var(--blue);font-weight:600}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:0 12px 10px;scrollbar-width:none}
+.chips button{flex:none;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:8px 12px;font:500 13px Geist,system-ui,sans-serif;cursor:pointer;min-height:36px}
+.chat .chin{display:flex;gap:8px;padding:10px 12px 12px;border:0;border-top:1px solid var(--line);background:var(--bg);border-radius:0}
+.chin input{flex:1;min-height:44px}
+.chin button{width:44px;height:44px;flex:none;border:0;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center;cursor:pointer}
+.typing{display:flex;gap:4px;padding:14px}.typing i{width:6px;height:6px;border-radius:50%;background:var(--mute);animation:tp 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{50%{opacity:.25;transform:translateY(-3px)}}
+.totop{position:fixed;left:16px;bottom:16px;z-index:29;width:46px;height:58px;border-radius:23px;border:1px solid rgba(255,255,255,.55);background:rgba(142,147,204,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 24px rgba(14,15,18,.25);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .3s,transform .3s}
+.totop.on{opacity:1;transform:none;pointer-events:auto}.totop:hover svg{transform:translateY(-3px)}.totop svg{transition:transform .25s}.totop:active{transform:scale(.94)}
+@media(max-width:600px){.totop{width:40px;height:50px;left:12px;bottom:12px}}
+/* buddy duck */
+.buddy{position:fixed;right:14px;bottom:10px;z-index:30;display:grid;justify-items:end;gap:6px;pointer-events:none}
+.dk{pointer-events:auto;border:0;background:none;padding:0;width:76px;height:52px;cursor:pointer;transform-origin:50% 100%;filter:drop-shadow(0 6px 10px rgba(14,15,18,.2))}
+.dk svg{width:100%;height:100%;display:block;overflow:visible}
+.bub{pointer-events:auto;max-width:230px;padding:10px 14px;border-radius:14px 14px 4px 14px;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.35;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s,visibility .25s;visibility:hidden}
+.bub.on{opacity:1;transform:none;visibility:visible}
+.bub a{color:inherit;font-weight:600}
+.dk svg{transform-origin:50% 100%}.dk.quack svg{animation:hop .8s cubic-bezier(.3,.7,.4,1)}
+@keyframes hop{0%{transform:translateY(0) scale(1,1)}15%{transform:translateY(0) scale(1.08,.9)}40%{transform:translateY(-14px) scale(.95,1.06)}60%{transform:translateY(0) scale(1.06,.94)}75%{transform:translateY(-4px) scale(.98,1.02)}100%{transform:translateY(0) scale(1,1)}}
+.dk.wig{animation:wig .6s ease-in-out}
+@keyframes wig{25%{transform:rotate(-9deg)}75%{transform:rotate(9deg)}}
+.dk.jmp{animation:jmp .6s cubic-bezier(.3,1.6,.5,1) 2}
+@keyframes jmp{40%{transform:translateY(-22px) scale(1.06)}}
+@media(max-width:600px){.dk{width:60px;height:41px}}
+@keyframes glide2{0%,20%{transform:translate(0,0)}55%,70%{transform:translate(-50px,96px)}100%{transform:translate(0,0)}}
+.cursor2{animation:glide2 8s ease-in-out infinite}
+@keyframes glide2m{0%,15%{transform:translate(-36px,-14px) scale(1.45)}55%,70%{transform:translate(-130px,128px) scale(1.45)}100%{transform:translate(-36px,-14px) scale(1.45)}}
+@keyframes glidem{0%,12%{transform:translate(-30px,-10px) scale(1.45)}45%,60%{transform:translate(-170px,-128px) scale(1.45)}90%,100%{transform:translate(-30px,-10px) scale(1.45)}}
+@media(max-width:820px){.cursor2{transform-origin:470px 118px;animation-name:glide2m}.cursor{transform-origin:450px 380px;animation-name:glidem}}
+@keyframes glide{0%,12%{transform:translate(0,0)}45%,60%{transform:translate(-150px,-118px)}90%,100%{transform:translate(0,0)}}
+.cursor{animation:glide 7s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.ba.hint .hd span,.ba.hint .al,.ba.hint .ar{animation:none}.dk.quack svg{animation:none}.avail i{animation:none}.cursor2,.dk.wig,.dk.jmp,.cursor,.ok.on .okduck{animation:none}html{scroll-behavior:auto}}
+.shine{position:relative;overflow:hidden;isolation:isolate;animation:glow 4.5s ease-in-out infinite 1.2s}
+.shine::after{content:"";position:absolute;top:0;bottom:0;left:0;width:60%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.85) 45%,rgba(255,255,255,.85) 55%,transparent);transform:translateX(-160%) skewX(-12deg);animation:shine 4.5s ease-in-out infinite 1.2s;pointer-events:none;z-index:1}
+@keyframes shine{0%{transform:translateX(-160%) skewX(-12deg)}30%,100%{transform:translateX(260%) skewX(-12deg)}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(142,147,204,0)}15%{box-shadow:0 0 0 6px rgba(142,147,204,.25),0 8px 24px -8px rgba(142,147,204,.7)}35%{box-shadow:0 0 0 0 rgba(142,147,204,0)}}
+@media(prefers-reduced-motion:reduce){.shine,.shine::after{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="duck" viewBox="0 0 100 69"><image href="duck.png" width="100" height="69"/></symbol><defs><path id="dl" d="M93.0729 195.424C93.0634 195.163 92.8442 194.959 92.5832 194.968C92.3222 194.978 92.1182 195.197 92.1277 195.458L92.6003 195.441L93.0729 195.424ZM92.8869 203.361L93.3595 203.345L93.3595 203.343L92.8869 203.361ZM94.0269 237.387L93.5543 237.403L93.5543 237.403L94.0269 237.387ZM94.1065 239.66L94.5792 239.646L94.5791 239.644L94.1065 239.66ZM93.6466 240.095C93.6545 240.356 93.8725 240.561 94.1336 240.553C94.3946 240.546 94.5999 240.327 94.5919 240.066L94.1193 240.081L93.6466 240.095ZM48.6709 199.975C48.5787 200.219 48.7021 200.492 48.9465 200.584C49.1909 200.676 49.4637 200.553 49.5558 200.308L49.1134 200.141L48.6709 199.975ZM49.2598 199.753L49.7023 199.92L49.7027 199.919L49.2598 199.753ZM55.5112 184.414C55.6028 184.169 55.4788 183.896 55.2342 183.805C54.9896 183.713 54.7171 183.837 54.6255 184.082L55.0683 184.248L55.5112 184.414ZM166.679 183.517C166.557 183.286 166.271 183.198 166.04 183.32C165.809 183.442 165.72 183.728 165.842 183.959L166.26 183.738L166.679 183.517ZM173.187 196.848L172.769 197.069L172.769 197.07L173.187 196.848ZM174.241 198.832L174.661 198.615L174.658 198.611L174.241 198.832ZM174.012 199.419C174.132 199.651 174.417 199.742 174.649 199.622C174.881 199.502 174.972 199.217 174.852 198.985L174.432 199.202L174.012 199.419ZM130.038 240.278C130.04 240.539 130.253 240.75 130.514 240.748C130.776 240.746 130.986 240.533 130.984 240.272L130.511 240.275L130.038 240.278ZM130.694 196.087C130.693 195.826 130.48 195.616 130.218 195.617C129.957 195.619 129.747 195.832 129.749 196.093L130.222 196.09L130.694 196.087ZM154.969 134.196C154.866 133.956 154.588 133.845 154.348 133.948C154.108 134.051 153.997 134.329 154.1 134.569L154.535 134.382L154.969 134.196ZM162.821 153.581L163.253 153.39L163.253 153.389L162.821 153.581ZM173.686 179.086L174.114 178.884L174.114 178.884L173.686 179.086ZM170.26 188.263L170.102 187.818C170.096 187.82 170.09 187.822 170.084 187.824L170.26 188.263ZM170.209 188.279L170.059 187.831L170.052 187.833L170.209 188.279ZM161.094 191.171C160.849 191.263 160.726 191.536 160.818 191.78C160.91 192.025 161.183 192.148 161.427 192.056L161.26 191.613L161.094 191.171ZM59.5076 191.982L59.9794 192.016L59.9794 192.015L59.5076 191.982ZM49.5339 188.263L49.3763 188.709L49.3764 188.709L49.5339 188.263ZM46.1106 179.085L46.5383 179.287L46.5384 179.287L46.1106 179.085ZM56.976 153.581L57.4083 153.772L57.4083 153.772L56.976 153.581ZM66.0245 133.874C66.1276 133.634 66.0165 133.356 65.7765 133.253C65.5365 133.15 65.2585 133.261 65.1554 133.501L65.59 133.687L66.0245 133.874ZM67.3534 134.101C67.436 133.853 67.3021 133.586 67.0543 133.503C66.8066 133.42 66.5387 133.554 66.4562 133.802L66.9048 133.952L67.3534 134.101ZM59.4053 197.893L58.9544 198.035C59.0253 198.26 59.2507 198.398 59.4831 198.359L59.4053 197.893ZM59.52 197.867L59.4229 197.404C59.417 197.406 59.4112 197.407 59.4053 197.408L59.52 197.867ZM92.5971 194.883L92.6066 195.356H92.6069L92.5971 194.883ZM128.196 195.498L128.174 195.97H128.174L128.196 195.498ZM159.946 197.87L159.887 198.34L159.893 198.34L159.946 197.87ZM160.105 197.893L160.023 198.358C160.179 198.386 160.339 198.333 160.449 198.217L160.105 197.893ZM161.261 191.61L160.789 191.649L160.789 191.649L161.261 191.61ZM160.105 182.133L160.576 182.091V182.091L160.105 182.133ZM154.801 134.025C154.801 133.764 154.589 133.552 154.328 133.552C154.067 133.552 153.855 133.764 153.855 134.025H154.328H154.801ZM122.207 249.408L122.651 249.57L122.652 249.568L122.207 249.408ZM121.777 250.994L122.2 251.205L122.23 251.146L122.242 251.08L121.777 250.994ZM121.774 251.01L122.237 251.104L122.247 251.058V251.01H121.774ZM121.621 252.019L121.151 251.967L121.151 251.971L121.621 252.019ZM121.621 258.815L121.176 258.975L121.176 258.975L121.621 258.815ZM139.464 253.233L138.996 253.301L138.997 253.309L139.464 253.233ZM138.782 250.434L138.337 250.592L138.337 250.594L138.782 250.434ZM136.875 247.154L137.226 246.837L137.085 246.681H136.875V247.154ZM135.687 239.279L135.218 239.341L135.219 239.344L135.687 239.279ZM137.518 230.786L137.984 230.866L137.985 230.863L137.518 230.786ZM137.722 229.668L138.187 229.755L138.187 229.754L137.722 229.668ZM138.48 225.649L138.015 225.562L138.015 225.562L138.48 225.649ZM121.156 214.538L121.626 214.483L121.626 214.481L121.156 214.538ZM121.634 218.411L122.103 218.353L122.103 218.352L121.634 218.411ZM132.974 244.724L132.835 245.176L132.838 245.177L132.974 244.724ZM136.869 247.157L136.517 247.473L136.658 247.63H136.869V247.157ZM136.872 247.157V247.63H137.932L137.224 246.841L136.872 247.157ZM132.976 244.724L132.838 245.176L132.841 245.177L132.976 244.724ZM122.203 249.405L121.731 249.388L121.624 252.41L122.648 249.565L122.203 249.405ZM122.528 247.813L122.977 247.961L122.978 247.96L122.528 247.813ZM122.706 247.198L123.165 247.313L122.257 247.05L122.706 247.198ZM121.77 250.997L122.193 251.209L122.234 251.127L122.241 251.037L121.77 250.997ZM121.767 251.013L122.239 251.05L122.24 251.032V251.013H121.767ZM121.732 251.902H121.259V251.957L121.272 252.01L121.732 251.902ZM128.709 256.876V257.349L128.715 257.348L128.709 256.876ZM138.772 250.567L139.241 250.631L139.243 250.617L139.244 250.603L138.772 250.567ZM138.546 248.494L139.009 248.396L139.008 248.395L138.546 248.494ZM137.129 244.52L136.709 244.738L136.711 244.74L137.129 244.52ZM141.405 207.488V207.015H136.876L141.308 207.95L141.405 207.488ZM141.405 210.398L141.184 209.98L141.184 209.981L141.405 210.398ZM130.884 212.583L130.865 213.055L130.873 213.056L130.884 212.583ZM120.821 207.246L120.929 206.785L120.723 206.737L120.549 206.859L120.821 207.246ZM141.409 207.488L141.594 207.923L143.721 207.015H141.409V207.488ZM67.2756 133.876C67.2445 133.617 67.0091 133.432 66.7497 133.463C66.4904 133.494 66.3054 133.73 66.3366 133.989L66.8061 133.933L67.2756 133.876ZM67.7519 147.448L67.2795 147.469C67.2797 147.475 67.2801 147.481 67.2806 147.487L67.7519 147.448ZM109.574 150.591L109.981 150.831C110.024 150.758 110.046 150.675 110.046 150.591H109.574ZM110.046 136.964C110.046 136.703 109.835 136.491 109.574 136.491C109.312 136.491 109.101 136.703 109.101 136.964H109.574H110.046ZM110.047 137.388C110.047 137.127 109.835 136.915 109.574 136.915C109.313 136.915 109.101 137.127 109.101 137.388H109.574H110.047ZM109.574 150.941H109.101C109.101 151.025 109.123 151.108 109.166 151.181L109.574 150.941ZM153.039 147.448L153.51 147.487C153.51 147.481 153.511 147.475 153.511 147.469L153.039 147.448ZM154.433 134.169C154.458 133.909 154.267 133.678 154.007 133.653C153.747 133.628 153.516 133.819 153.491 134.079L153.962 134.124L154.433 134.169ZM154.354 134.022L154.235 133.564C154.203 133.573 154.172 133.584 154.142 133.599L154.354 134.022ZM154.331 134.028V133.556C154.291 133.556 154.251 133.561 154.212 133.571L154.331 134.028ZM153.965 134.124L154.082 134.582L154.085 134.582L153.965 134.124ZM109.574 136.968L109.602 136.496L109.601 136.496L109.574 136.968ZM101.45 136.372L101.491 135.901C101.478 135.9 101.464 135.899 101.45 135.899V136.372ZM66.9081 133.952L66.9982 133.488C66.9839 133.485 66.9696 133.483 66.9552 133.482L66.9081 133.952ZM66.8094 133.936L66.9021 133.472L66.8965 133.471L66.8094 133.936ZM65.5929 133.691L65.6913 133.228L65.6903 133.228L65.5929 133.691ZM36.0049 106.98C35.9542 106.724 35.7054 106.557 35.4492 106.608C35.193 106.659 35.0264 106.908 35.0772 107.164L35.541 107.072L36.0049 106.98ZM184.955 102.397C184.955 102.659 185.166 102.87 185.427 102.87C185.689 102.87 185.9 102.659 185.9 102.397H185.427H184.955ZM122.911 93.4617L123.244 93.7969L123.729 93.3143L123.106 93.0312L122.911 93.4617ZM100.69 93.0254L100.539 92.577L100.539 92.5772L100.69 93.0254ZM94.0626 97.6971L93.59 97.6833L93.5899 97.6838L94.0626 97.6971ZM98.7948 104.703L98.9316 104.25L98.9315 104.25L98.7948 104.703ZM102.581 107.04L102.513 107.508L102.514 107.508L102.581 107.04ZM122.455 107.04L122.568 107.5L122.569 107.499L122.455 107.04ZM122.908 93.4649L122.574 93.1297L122.12 93.5812L122.685 93.8822L122.908 93.4649ZM97.3235 97.8404L97.7883 97.9276L97.7883 97.9275L97.3235 97.8404ZM103.103 94.3374L102.945 93.8917L102.926 93.8984L102.908 93.9068L103.103 94.3374ZM121.261 94.3374L120.917 94.6617L120.95 94.6962L120.988 94.7236L121.261 94.3374ZM124.974 100.028L124.51 100.115L124.51 100.116L124.974 100.028ZM102.097 252.019V251.546H101.572L101.627 252.069L102.097 252.019ZM102.097 258.815L102.542 258.975L102.542 258.975L102.097 258.815ZM84.258 253.233L84.7248 253.309L84.726 253.3L84.258 253.233ZM102.101 252.019V252.492H102.625L102.571 251.97L102.101 252.019ZM85.2378 225.649L84.7731 225.737L84.7731 225.737L85.2378 225.649ZM85.9957 229.668L86.461 229.583L86.4608 229.582L85.9957 229.668ZM86.1963 230.786L85.7289 230.858L85.7303 230.866L86.1963 230.786ZM88.0274 239.279L87.5588 239.215L87.5586 239.217L88.0274 239.279ZM101.189 247.81L101.639 247.665L101.636 247.656L101.189 247.81ZM101.007 247.195H100.534V247.254L100.549 247.31L101.007 247.195ZM101.004 247.179H101.477V247.119L101.462 247.06L101.004 247.179ZM102.087 218.411L101.618 218.352L101.618 218.353L102.087 218.411ZM102.565 214.545L102.095 214.489L102.095 214.489L102.565 214.545ZM86.5889 244.514L87.008 244.733L87.0107 244.727L86.5889 244.514ZM85.1718 248.488L85.6339 248.588L85.6343 248.586L85.1718 248.488ZM84.9425 250.561H84.4696V250.593L84.4738 250.624L84.9425 250.561ZM95.0086 256.87L95.0029 257.342H95.0086V256.87ZM101.983 251.895L102.443 252.004L102.455 251.95V251.895H101.983ZM101.948 251.007H101.475V251.025L101.476 251.044L101.948 251.007ZM101.944 250.991H101.471V251.103L101.521 251.202L101.944 250.991ZM101.941 250.975H101.468V251.087L101.518 251.187L101.941 250.975ZM101.938 250.959L101.467 250.998L101.474 251.089L101.515 251.171L101.938 250.959ZM82.3115 207.488L82.4092 207.95L86.8409 207.015H82.3115V207.488ZM82.3115 210.398L82.5334 209.981L82.5328 209.98L82.3115 210.398ZM92.833 212.583L92.8436 213.056L92.8522 213.055L92.833 212.583ZM102.896 207.246L103.168 206.859L102.994 206.737L102.788 206.785L102.896 207.246ZM82.3083 207.488V207.015H79.996L82.1226 207.923L82.3083 207.488ZM109.306 10.0318L109.32 9.55895H109.306V10.0318ZM109.303 10.0318L109.287 10.5045L109.295 10.5047H109.303V10.0318ZM110.278 74.2848L110.275 74.7577L110.282 74.7577L110.29 74.7575L110.278 74.2848ZM176.894 90.0992H176.422V90.3915L176.683 90.5222L176.894 90.0992ZM27.8901 130.843C27.8829 130.582 27.6653 130.377 27.4043 130.384C27.1432 130.391 26.9375 130.609 26.9447 130.87L27.4174 130.857L27.8901 130.843ZM28.774 142.585L28.3198 142.717L28.3199 142.717L28.774 142.585ZM25.5694 151.61C25.3443 151.742 25.2692 152.032 25.4017 152.257C25.5342 152.482 25.8241 152.557 26.0491 152.425L25.8093 152.017L25.5694 151.61ZM186.588 133.614C186.57 133.353 186.344 133.156 186.084 133.174C185.823 133.192 185.627 133.418 185.645 133.679L186.116 133.646L186.588 133.614ZM181.988 151.607C181.763 151.739 181.688 152.029 181.821 152.254C181.953 152.479 182.243 152.554 182.468 152.422L182.228 152.014L181.988 151.607ZM176.914 90.1146L176.63 90.4929L177.24 89.7722L176.914 90.1146ZM186.116 133.649L186.07 134.12L186.075 134.121L186.116 133.649ZM27.4211 130.854L27.3718 130.383L27.3612 130.384L27.4211 130.854ZM35.5415 107.069L36.014 107.089L36.014 107.089L35.5415 107.069ZM192.434 107.231L192.216 107.651L193.252 108.19L192.882 107.082L192.434 107.231ZM189.307 105.375L189.568 104.981L189.567 104.98L189.307 105.375ZM178.588 96.2004L178.271 96.5514L178.272 96.552L178.588 96.2004ZM176.457 94.3152L176.148 94.6727L176.149 94.6735L176.457 94.3152ZM110.274 74.2817L110.271 74.7545L110.279 74.7546L110.287 74.7544L110.274 74.2817ZM38.1716 94.3757L37.9129 93.9798L37.9129 93.9798L38.1716 94.3757ZM35.6113 96.0794L35.8752 96.4717L35.8768 96.4707L35.6113 96.0794ZM34.5891 96.7736L34.3242 96.3818L34.3221 96.3832L34.5891 96.7736ZM25.6439 102.576L25.8537 102.999L25.8542 102.999L25.6439 102.576ZM23.6918 103.413L23.5316 102.968L23.5302 102.969L23.6918 103.413ZM11.1545 92.793L10.757 92.5369L10.7487 92.5497L10.7413 92.563L11.1545 92.793ZM39.6492 65.7536L39.4009 65.3512L39.4008 65.3512L39.6492 65.7536ZM48.8587 60.8273L49.0542 61.2578L49.0659 61.2525L49.0773 61.2466L48.8587 60.8273ZM166.91 60.6521L167.166 60.2542L167.166 60.2541L166.91 60.6521ZM175.158 66.5689L175.45 66.1967L175.45 66.1967L175.158 66.5689ZM204.121 98.0315L204.558 97.8513L204.558 97.8512L204.121 98.0315ZM192.431 107.222L192.648 106.802L191.613 106.265L191.982 107.372L192.431 107.222ZM159.953 197.928H159.48C159.48 197.978 159.46 198.067 159.339 198.204C159.216 198.343 159.011 198.503 158.701 198.677C158.083 199.024 157.14 199.374 155.883 199.715C153.376 200.395 149.726 201.013 145.191 201.534C136.127 202.574 123.591 203.219 109.737 203.219V203.692V204.165C123.616 204.165 136.189 203.519 145.299 202.473C149.851 201.951 153.555 201.327 156.13 200.628C157.414 200.279 158.445 199.905 159.164 199.502C159.523 199.3 159.828 199.079 160.048 198.831C160.27 198.579 160.426 198.276 160.426 197.928H159.953ZM109.737 203.692V203.219C95.8823 203.219 83.3471 202.574 74.2827 201.534C69.7474 201.013 66.0979 200.395 63.591 199.715C62.3338 199.374 61.391 199.024 60.7725 198.677C60.463 198.503 60.2575 198.343 60.1343 198.204C60.0137 198.067 59.9938 197.978 59.9938 197.928H59.5209H59.048C59.048 198.276 59.2037 198.579 59.426 198.831C59.6457 199.079 59.9503 199.3 60.3098 199.502C61.0291 199.905 62.0594 200.279 63.3433 200.628C65.9185 201.327 69.6229 201.951 74.1749 202.473C83.2851 203.519 95.858 204.165 109.737 204.165V203.692ZM59.5209 197.928H59.9938C59.9938 197.878 60.0137 197.788 60.1343 197.652C60.2575 197.513 60.463 197.352 60.7725 197.179C61.391 196.832 62.3338 196.482 63.591 196.141C66.0979 195.46 69.7474 194.843 74.2827 194.322C83.3471 193.282 95.8823 192.637 109.737 192.637V192.164V191.691C95.858 191.691 83.2851 192.337 74.1749 193.382C69.6229 193.905 65.9185 194.529 63.3433 195.228C62.0594 195.576 61.0291 195.95 60.3098 196.354C59.9503 196.555 59.6457 196.777 59.426 197.025C59.2037 197.276 59.048 197.58 59.048 197.928H59.5209ZM109.737 192.164V192.637C123.591 192.637 136.127 193.282 145.191 194.322C149.726 194.843 153.376 195.46 155.883 196.141C157.14 196.482 158.083 196.832 158.701 197.179C159.011 197.352 159.216 197.513 159.339 197.652C159.46 197.788 159.48 197.878 159.48 197.928H159.953H160.426C160.426 197.58 160.27 197.276 160.048 197.025C159.828 196.777 159.523 196.555 159.164 196.354C158.445 195.95 157.414 195.576 156.13 195.228C153.555 194.529 149.851 193.905 145.299 193.382C136.189 192.337 123.616 191.691 109.737 191.691V192.164ZM92.6003 195.441L92.1277 195.458L92.4143 203.378L92.8869 203.361L93.3595 203.343L93.0729 195.424L92.6003 195.441ZM94.0269 237.387L93.5543 237.403L93.6339 239.677L94.1065 239.66L94.5791 239.644L94.4995 237.37L94.0269 237.387ZM94.1065 239.66L93.6339 239.675L93.6466 240.095L94.1193 240.081L94.5919 240.066L94.5792 239.646L94.1065 239.66ZM49.1134 200.141L49.5558 200.308L49.7023 199.92L49.2598 199.753L48.8174 199.586L48.6709 199.975L49.1134 200.141ZM173.187 196.848L172.769 197.07L173.823 199.054L174.241 198.832L174.658 198.611L173.604 196.627L173.187 196.848ZM174.241 198.832L173.821 199.05L174.012 199.419L174.432 199.202L174.852 198.985L174.661 198.615L174.241 198.832ZM154.535 134.382L154.1 134.569C155.901 138.763 160.285 149.034 162.389 153.773L162.821 153.581L163.253 153.389C161.153 148.658 156.773 138.396 154.969 134.196L154.535 134.382ZM162.821 153.581L162.389 153.773C165.005 159.672 171.607 175.785 173.259 179.287L173.686 179.086L174.114 178.884C172.46 175.375 165.904 159.368 163.253 153.39L162.821 153.581ZM173.686 179.086L173.259 179.287C174.007 180.874 173.806 182.801 173.085 184.471C172.358 186.157 171.165 187.441 170.102 187.818L170.26 188.263L170.418 188.709C171.829 188.21 173.174 186.655 173.954 184.846C174.74 183.021 175.016 180.797 174.114 178.884L173.686 179.086ZM170.26 188.263L170.084 187.824C170.093 187.821 170.1 187.819 170.103 187.817C170.107 187.816 170.108 187.816 170.106 187.817C170.104 187.817 170.103 187.817 170.1 187.818C170.098 187.819 170.094 187.82 170.09 187.821C170.082 187.823 170.072 187.827 170.059 187.831L170.209 188.279L170.358 188.728C170.355 188.729 170.35 188.73 170.365 188.726C170.376 188.723 170.403 188.715 170.435 188.702L170.26 188.263ZM170.209 188.279L170.052 187.833C168.619 188.339 164.495 189.889 161.094 191.171L161.26 191.613L161.427 192.056C164.835 190.771 168.946 189.226 170.366 188.725L170.209 188.279ZM59.5076 191.982L59.6748 191.54C56.0949 190.188 51.2037 188.351 49.6913 187.817L49.5339 188.263L49.3764 188.709C50.8766 189.238 55.7554 191.07 59.3405 192.425L59.5076 191.982ZM49.5339 188.263L49.6915 187.817C48.6269 187.441 47.4346 186.157 46.7089 184.471C45.9898 182.801 45.7902 180.874 46.5383 179.287L46.1106 179.085L45.6828 178.884C44.7814 180.796 45.0547 183.02 45.8402 184.845C46.6192 186.655 47.9633 188.209 49.3763 188.709L49.5339 188.263ZM46.1106 179.085L46.5384 179.287C48.1863 175.787 54.7923 159.672 57.4083 153.772L56.976 153.581L56.5437 153.389C53.8925 159.368 47.334 175.377 45.6827 178.884L46.1106 179.085ZM56.976 153.581L57.4083 153.772C59.5656 148.907 64.3341 137.812 66.0245 133.874L65.59 133.687L65.1554 133.501C63.464 137.441 58.6982 148.53 56.5437 153.389L56.976 153.581ZM66.9048 133.952L66.4562 133.802C66.4333 133.871 66.4044 133.954 66.378 134.037L66.8284 134.181L67.2788 134.325C67.3032 134.249 67.3253 134.186 67.3534 134.101L66.9048 133.952ZM66.8284 134.181L66.3779 134.037C64.5089 139.883 62.2348 148.037 62.2348 153.234H62.7076H63.1805C63.1805 148.208 65.4029 140.192 67.2788 134.325L66.8284 134.181ZM62.7076 153.234H62.2348C62.2348 156.586 61.6225 163.596 60.9139 171.124C60.2068 178.634 59.4058 186.641 59.0359 191.949L59.5076 191.982L59.9794 192.015C60.3483 186.722 61.1473 178.735 61.8555 171.212C62.5622 163.706 63.1805 156.642 63.1805 153.234H62.7076ZM59.5076 191.982L59.0359 191.949C58.9259 193.515 58.8527 194.853 58.8309 195.877C58.8199 196.388 58.8217 196.828 58.8388 197.181C58.8553 197.521 58.8874 197.823 58.9544 198.035L59.4053 197.893L59.8563 197.75C59.8294 197.665 59.7998 197.47 59.7835 197.135C59.7679 196.813 59.7657 196.398 59.7764 195.897C59.7978 194.896 59.8697 193.577 59.9794 192.016L59.5076 191.982ZM59.4053 197.893L59.4831 198.359C59.5431 198.349 59.5998 198.335 59.6347 198.326L59.52 197.867L59.4053 197.408C59.3637 197.419 59.344 197.424 59.3276 197.426L59.4053 197.893ZM59.52 197.867L59.617 198.33C68.5187 196.464 80.2536 195.604 92.6066 195.356L92.5971 194.883L92.5876 194.411C80.2164 194.659 68.4116 195.52 59.4229 197.404L59.52 197.867ZM92.5971 194.883L92.6069 195.356C104.582 195.108 117.118 195.439 128.174 195.97L128.196 195.498L128.219 195.026C117.149 194.494 104.591 194.162 92.5873 194.411L92.5971 194.883ZM128.196 195.498L128.174 195.97C143.21 196.693 155.489 197.794 159.887 198.34L159.946 197.87L160.004 197.401C155.574 196.851 143.27 195.749 128.219 195.026L128.196 195.498ZM159.946 197.87L159.893 198.34C159.944 198.346 159.981 198.351 160.023 198.358L160.105 197.893L160.187 197.427C160.12 197.415 160.062 197.408 159.998 197.4L159.946 197.87ZM160.105 197.893L160.449 198.217C161.152 197.472 161.524 196.485 161.697 195.364C161.869 194.245 161.848 192.957 161.732 191.57L161.261 191.61L160.789 191.649C160.903 193.008 160.918 194.21 160.762 195.22C160.607 196.229 160.287 197.011 159.761 197.568L160.105 197.893ZM161.261 191.61L161.732 191.571C161.616 190.165 161.4 188.628 161.177 187.034C160.954 185.435 160.724 183.772 160.576 182.091L160.105 182.133L159.634 182.174C159.785 183.882 160.018 185.568 160.241 187.165C160.464 188.767 160.676 190.275 160.789 191.649L161.261 191.61ZM160.105 182.133L160.576 182.091C160.267 178.606 158.679 157.407 158.373 152.861L157.901 152.893L157.429 152.925C157.735 157.474 159.324 178.68 159.634 182.174L160.105 182.133ZM157.901 152.893L158.373 152.861C158.217 150.539 157.31 146.744 156.46 143.104C156.033 141.272 155.617 139.469 155.308 137.883C154.997 136.289 154.801 134.947 154.801 134.025H154.328H153.855C153.855 135.047 154.068 136.467 154.379 138.064C154.692 139.67 155.112 141.489 155.539 143.319C156.4 147.004 157.28 150.7 157.429 152.925L157.901 152.893ZM122.207 249.408L121.763 249.246C121.569 249.778 121.419 250.336 121.312 250.907L121.777 250.994L122.242 251.08C122.34 250.557 122.476 250.05 122.651 249.57L122.207 249.408ZM121.777 250.994L121.354 250.782C121.337 250.816 121.318 250.864 121.308 250.924C121.304 250.951 121.302 250.973 121.302 250.987C121.301 250.994 121.301 251 121.301 251.003C121.301 251.007 121.301 251.01 121.301 251.01H121.774H122.247C122.247 250.998 122.248 251.036 122.241 251.08C122.232 251.135 122.214 251.178 122.2 251.205L121.777 250.994ZM121.774 251.01L121.311 250.915C121.24 251.262 121.19 251.618 121.151 251.967L121.621 252.019L122.091 252.072C122.129 251.739 122.174 251.414 122.237 251.104L121.774 251.01ZM121.621 252.019L121.151 251.971C121.039 253.055 120.889 254.363 120.843 255.603C120.797 256.83 120.849 258.061 121.176 258.975L121.621 258.815L122.066 258.655C121.805 257.925 121.743 256.851 121.788 255.638C121.833 254.437 121.978 253.169 122.092 252.068L121.621 252.019ZM121.621 258.815L121.176 258.975C121.763 260.605 122.91 261.544 124.314 262.063C125.694 262.573 127.329 262.683 128.942 262.683V262.21V261.737C127.349 261.737 125.856 261.625 124.642 261.176C123.453 260.736 122.543 259.977 122.066 258.655L121.621 258.815ZM128.942 262.21V262.683C131.482 262.683 134.502 262.191 136.759 260.758C137.895 260.037 138.847 259.071 139.435 257.802C140.023 256.531 140.23 254.993 139.931 253.157L139.464 253.233L138.997 253.309C139.271 254.99 139.073 256.332 138.577 257.404C138.079 258.478 137.266 259.316 136.252 259.96C134.21 261.257 131.395 261.737 128.942 261.737V262.21ZM139.464 253.233L139.932 253.165C139.778 252.108 139.542 251.147 139.227 250.273L138.782 250.434L138.337 250.594C138.628 251.401 138.85 252.3 138.996 253.301L139.464 253.233ZM138.782 250.434L139.228 250.275C138.741 248.903 138.061 247.762 137.226 246.837L136.875 247.154L136.524 247.47C137.269 248.296 137.888 249.327 138.337 250.592L138.782 250.434ZM136.875 247.154V246.681H136.872V247.154V247.626H136.875V247.154ZM136.719 243.781L137.177 243.663C136.735 241.96 136.272 240.047 136.156 239.213L135.687 239.279L135.219 239.344C135.344 240.243 135.824 242.214 136.261 243.9L136.719 243.781ZM135.687 239.279L136.156 239.216C136.11 238.87 136.155 238.356 136.278 237.698C136.4 237.05 136.589 236.307 136.802 235.52C137.224 233.967 137.75 232.229 137.984 230.866L137.518 230.786L137.052 230.705C136.828 232.01 136.325 233.671 135.89 235.272C135.675 236.063 135.478 236.837 135.349 237.523C135.222 238.2 135.151 238.838 135.218 239.341L135.687 239.279ZM137.518 230.786L137.985 230.863C138.025 230.621 138.094 230.247 138.187 229.755L137.722 229.668L137.257 229.58C137.165 230.07 137.094 230.454 137.052 230.708L137.518 230.786ZM137.722 229.668L138.187 229.754C138.368 228.773 138.638 227.367 138.945 225.736L138.48 225.649L138.015 225.562C137.71 227.186 137.439 228.601 137.257 229.582L137.722 229.668ZM138.48 225.649L138.945 225.736C139.931 220.487 141.334 212.944 141.493 210.628L141.021 210.596L140.549 210.564C140.396 212.808 139.01 220.27 138.015 225.562L138.48 225.649ZM120.711 210.22L120.238 210.246C120.29 211.201 120.474 212.844 120.687 214.595L121.156 214.538L121.626 214.481C121.412 212.723 121.233 211.112 121.183 210.195L120.711 210.22ZM121.156 214.538L120.687 214.594C120.821 215.726 120.987 217.038 121.165 218.469L121.634 218.411L122.103 218.352C121.925 216.918 121.76 215.611 121.626 214.483L121.156 214.538ZM121.634 218.411L121.165 218.469C121.712 222.906 122.383 228.544 122.716 233.84C123.05 239.156 123.039 244.058 122.256 247.06L122.714 247.179L123.171 247.299C123.997 244.132 123.993 239.088 123.66 233.78C123.325 228.453 122.651 222.79 122.103 218.353L121.634 218.411ZM132.974 244.724L132.838 245.177C134.271 245.606 135.519 246.361 136.517 247.473L136.869 247.157L137.221 246.841C136.097 245.59 134.696 244.746 133.11 244.271L132.974 244.724ZM136.869 247.157V247.63H136.872V247.157V246.684H136.869V247.157ZM122.207 249.408L122.652 249.568C123.164 248.144 123.99 246.938 125.134 246.089C126.275 245.242 127.76 244.728 129.63 244.728V244.256V243.783C127.579 243.783 125.891 244.349 124.57 245.33C123.252 246.308 122.326 247.679 121.762 249.248L122.207 249.408ZM129.63 244.256V244.728C130.772 244.728 131.851 244.873 132.838 245.176L132.976 244.724L133.115 244.272C132.025 243.937 130.85 243.783 129.63 243.783V244.256ZM132.976 244.724L132.841 245.177C134.274 245.606 135.522 246.361 136.52 247.473L136.872 247.157L137.224 246.841C136.101 245.59 134.698 244.746 133.112 244.271L132.976 244.724ZM132.974 244.724L133.113 244.272C132.023 243.938 130.85 243.783 129.626 243.783V244.256V244.728C130.772 244.728 131.849 244.874 132.835 245.176L132.974 244.724ZM129.626 244.256V243.783C127.576 243.783 125.888 244.349 124.567 245.329C123.249 246.307 122.323 247.677 121.758 249.245L122.203 249.405L122.648 249.565C123.16 248.142 123.986 246.938 125.13 246.089C126.272 245.242 127.757 244.728 129.626 244.728V244.256ZM122.203 249.405L122.676 249.422C122.69 249.028 122.782 248.552 122.977 247.961L122.528 247.813L122.079 247.665C121.866 248.309 121.749 248.878 121.731 249.388L122.203 249.405ZM122.528 247.813L122.978 247.96C123.044 247.757 123.108 247.542 123.165 247.313L122.706 247.198L122.248 247.083C122.197 247.287 122.14 247.48 122.079 247.665L122.528 247.813ZM122.706 247.198L122.257 247.05C121.888 248.171 121.432 249.374 121.299 250.958L121.77 250.997L122.241 251.037C122.363 249.589 122.774 248.505 123.156 247.346L122.706 247.198ZM121.77 250.997L121.347 250.786C121.33 250.82 121.311 250.867 121.301 250.927C121.297 250.954 121.295 250.976 121.295 250.991C121.294 250.998 121.294 251.003 121.294 251.007C121.294 251.01 121.294 251.013 121.294 251.013H121.767H122.24C122.24 251 122.241 251.039 122.234 251.083C122.225 251.138 122.207 251.181 122.193 251.209L121.77 250.997ZM121.767 251.013L121.296 250.976C121.272 251.271 121.259 251.576 121.259 251.902H121.732H122.205C122.205 251.603 122.217 251.322 122.239 251.05L121.767 251.013ZM121.732 251.902L121.272 252.01C122.021 255.179 125.329 257.349 128.709 257.349V256.876V256.403C125.67 256.403 122.819 254.446 122.192 251.793L121.732 251.902ZM128.709 256.876L128.715 257.348C133.77 257.287 136.41 255.896 137.786 254.303C139.153 252.721 139.188 251.019 139.241 250.631L138.772 250.567L138.304 250.504C138.241 250.963 138.219 252.354 137.07 253.685C135.931 255.003 133.597 256.343 128.703 256.403L128.709 256.876ZM138.772 250.567L139.244 250.603C139.248 250.541 139.248 250.484 139.248 250.437H138.775H138.302C138.302 250.491 138.302 250.511 138.301 250.531L138.772 250.567ZM138.775 250.437H139.248C139.248 250.424 139.249 250.412 139.25 250.388C139.25 250.367 139.251 250.337 139.251 250.303H138.779H138.306C138.306 250.317 138.305 250.331 138.304 250.354C138.304 250.374 138.302 250.404 138.302 250.437H138.775ZM138.779 250.303H139.251C139.251 249.798 139.165 249.135 139.009 248.396L138.546 248.494L138.083 248.592C138.233 249.299 138.306 249.89 138.306 250.303H138.779ZM138.546 248.494L139.008 248.395C138.743 247.165 138.269 245.67 137.547 244.3L137.129 244.52L136.711 244.74C137.384 246.019 137.833 247.428 138.084 248.594L138.546 248.494ZM137.129 244.52L137.549 244.302C137.412 244.039 137.267 243.785 137.119 243.542L136.715 243.787L136.311 244.033C136.45 244.261 136.584 244.497 136.709 244.738L137.129 244.52ZM141.405 207.488L141.308 207.95C141.235 207.935 141.218 207.898 141.243 207.929C141.265 207.956 141.3 208.011 141.338 208.104C141.413 208.289 141.473 208.552 141.491 208.838C141.51 209.124 141.486 209.401 141.419 209.618C141.352 209.839 141.259 209.941 141.184 209.98L141.405 210.398L141.627 210.816C142.009 210.614 142.216 210.245 142.324 209.895C142.433 209.539 142.459 209.142 142.435 208.776C142.411 208.41 142.335 208.044 142.214 207.747C142.153 207.599 142.075 207.451 141.972 207.327C141.873 207.206 141.719 207.071 141.503 207.025L141.405 207.488ZM141.405 210.398L141.184 209.981C139.868 210.68 136.174 212.229 130.895 212.11L130.884 212.583L130.873 213.056C136.345 213.179 140.198 211.575 141.627 210.816L141.405 210.398ZM130.884 212.583L130.903 212.11C125.046 211.872 121.228 209.959 120.814 209.739L120.592 210.156L120.37 210.574C120.867 210.838 124.825 212.81 130.865 213.055L130.884 212.583ZM120.592 210.156L120.814 209.739C120.881 209.774 120.887 209.813 120.865 209.768C120.846 209.732 120.822 209.666 120.801 209.567C120.758 209.369 120.737 209.101 120.75 208.813C120.763 208.525 120.808 208.243 120.881 208.016C120.959 207.774 121.047 207.665 121.093 207.632L120.821 207.246L120.549 206.859C120.251 207.068 120.081 207.414 119.981 207.725C119.876 208.052 119.821 208.421 119.805 208.771C119.79 209.12 119.812 209.473 119.877 209.768C119.909 209.915 119.954 210.063 120.02 210.195C120.083 210.318 120.189 210.478 120.37 210.574L120.592 210.156ZM120.821 207.246L120.713 207.706C122.668 208.166 131.46 212.249 141.594 207.923L141.409 207.488L141.223 207.053C131.455 211.223 123.088 207.293 120.929 206.785L120.821 207.246ZM141.409 207.488V207.015H141.405V207.488V207.961H141.409V207.488ZM66.8061 133.933L66.3366 133.989C66.3446 134.056 66.3502 134.131 66.3569 134.217L66.8284 134.181L67.2999 134.145C67.2938 134.066 67.2866 133.968 67.2756 133.876L66.8061 133.933ZM66.8284 134.181L66.3576 134.226C66.6642 137.44 66.8947 140.75 67.0486 143.259C67.1255 144.513 67.1832 145.566 67.2217 146.305C67.241 146.675 67.2554 146.966 67.2651 147.165C67.2699 147.264 67.2735 147.34 67.2759 147.392C67.2771 147.417 67.278 147.437 67.2786 147.45C67.2789 147.456 67.2791 147.461 67.2792 147.464C67.2793 147.466 67.2794 147.467 67.2794 147.468C67.2794 147.468 67.2794 147.469 67.2794 147.469C67.2795 147.469 67.2795 147.469 67.2795 147.469C67.2795 147.469 67.2795 147.469 67.7519 147.448C68.2243 147.426 68.2243 147.426 68.2243 147.426C68.2243 147.426 68.2243 147.426 68.2243 147.426C68.2243 147.426 68.2242 147.425 68.2242 147.425C68.2242 147.424 68.2241 147.423 68.224 147.421C68.2239 147.418 68.2237 147.413 68.2234 147.406C68.2228 147.393 68.2218 147.373 68.2206 147.347C68.2182 147.296 68.2146 147.219 68.2097 147.119C68.2001 146.919 68.1856 146.627 68.1663 146.256C68.1276 145.514 68.0697 144.459 67.9926 143.201C67.8384 140.687 67.6071 137.365 67.2991 134.136L66.8284 134.181ZM67.7519 147.448L67.2806 147.487C68.0184 156.294 70.8677 161.322 74.9039 163.72C78.9231 166.107 83.97 165.794 88.8978 164.272C93.8377 162.746 98.752 159.978 102.593 157.315C104.515 155.982 106.176 154.67 107.443 153.545C108.695 152.434 109.605 151.469 109.981 150.831L109.574 150.591L109.166 150.351C108.874 150.847 108.068 151.726 106.816 152.838C105.579 153.935 103.949 155.224 102.054 156.538C98.2599 159.168 93.4344 161.881 88.6187 163.368C83.7908 164.859 79.0662 165.092 75.3869 162.907C71.7247 160.731 68.9486 156.067 68.2231 147.408L67.7519 147.448ZM109.574 150.591H110.046V136.964H109.574H109.101V150.591H109.574ZM109.574 137.388H109.101V150.941H109.574H110.047V137.388H109.574ZM109.574 150.941L109.166 151.181C109.545 151.825 110.486 152.787 111.781 153.887C113.094 155.002 114.819 156.3 116.819 157.616C120.814 160.246 125.933 162.968 131.077 164.448C136.209 165.925 141.455 166.19 145.624 163.776C149.814 161.349 152.771 156.3 153.51 147.487L153.039 147.448L152.567 147.408C151.842 156.059 148.967 160.746 145.149 162.958C141.31 165.182 136.374 164.988 131.339 163.539C126.317 162.094 121.286 159.424 117.339 156.826C115.367 155.529 113.674 154.254 112.394 153.166C111.095 152.063 110.27 151.192 109.981 150.701L109.574 150.941ZM153.039 147.448C153.511 147.469 153.511 147.469 153.511 147.469C153.511 147.469 153.511 147.469 153.511 147.469C153.511 147.469 153.511 147.468 153.511 147.468C153.511 147.467 153.511 147.466 153.511 147.464C153.511 147.461 153.512 147.456 153.512 147.45C153.513 147.436 153.513 147.417 153.515 147.391C153.517 147.339 153.521 147.263 153.525 147.163C153.535 146.963 153.549 146.67 153.569 146.298C153.607 145.555 153.665 144.496 153.742 143.235C153.896 140.714 154.126 137.389 154.433 134.169L153.962 134.124L153.491 134.079C153.183 137.314 152.952 140.651 152.798 143.178C152.721 144.441 152.663 145.503 152.624 146.249C152.605 146.622 152.59 146.916 152.581 147.117C152.576 147.218 152.572 147.295 152.57 147.347C152.569 147.373 152.568 147.393 152.567 147.406C152.567 147.413 152.567 147.418 152.566 147.421C152.566 147.423 152.566 147.424 152.566 147.425C152.566 147.426 152.566 147.426 152.566 147.426C152.566 147.426 152.566 147.426 152.566 147.426C152.566 147.427 152.566 147.427 153.039 147.448ZM179.237 119.198L178.858 118.915C174.228 125.118 166.546 130.362 154.235 133.564L154.354 134.022L154.473 134.48C166.937 131.237 174.827 125.896 179.616 119.481L179.237 119.198ZM154.354 134.022L154.142 133.599C154.135 133.603 154.161 133.589 154.194 133.578C154.234 133.565 154.28 133.556 154.331 133.556V134.028V134.501C154.461 134.501 154.555 134.45 154.565 134.445L154.354 134.022ZM154.331 134.028L154.212 133.571L153.846 133.666L153.965 134.124L154.085 134.582L154.451 134.486L154.331 134.028ZM153.965 134.124L153.848 133.666C142.988 136.433 128.58 137.618 109.602 136.496L109.574 136.968L109.546 137.44C128.584 138.566 143.097 137.381 154.082 134.582L153.965 134.124ZM109.574 136.968L109.601 136.496C106.985 136.346 104.283 136.146 101.491 135.901L101.45 136.372L101.409 136.843C104.209 137.089 106.92 137.29 109.547 137.44L109.574 136.968ZM101.45 136.372V135.899C88.2222 135.899 76.636 135.358 66.9982 133.488L66.9081 133.952L66.818 134.416C76.5482 136.304 88.2086 136.845 101.45 136.845V136.372ZM66.9081 133.952L66.9552 133.482C66.9473 133.481 66.9308 133.478 66.9021 133.472L66.8094 133.936L66.7166 134.4C66.7517 134.407 66.8053 134.417 66.861 134.423L66.9081 133.952ZM66.8094 133.936L66.8965 133.471C66.4939 133.396 66.0935 133.314 65.6913 133.228L65.5929 133.691L65.4946 134.153C65.9012 134.24 66.3096 134.324 66.7222 134.401L66.8094 133.936ZM65.5929 133.691L65.6903 133.228C57.5459 131.514 50.8904 128.797 45.8927 124.598C40.9046 120.407 37.5355 114.713 36.0049 106.98L35.541 107.072L35.0772 107.164C36.6451 115.086 40.1147 120.979 45.2843 125.322C50.4442 129.657 57.2654 132.422 65.4955 134.154L65.5929 133.691ZM185.427 102.397H185.9V102.394H185.427H184.955V102.397H185.427ZM122.911 93.4617L123.106 93.0312C120.124 91.6754 115.758 91.141 111.538 91.1478C107.312 91.1546 103.147 91.7047 100.539 92.577L100.69 93.0254L100.84 93.4739C103.315 92.6457 107.37 92.1003 111.539 92.0936C115.715 92.0868 119.918 92.6208 122.715 93.8922L122.911 93.4617ZM100.69 93.0254L100.539 92.5772C99.0964 93.0626 97.3803 93.491 96.0668 94.1724C94.7147 94.8739 93.6415 95.9144 93.59 97.6833L94.0626 97.6971L94.5353 97.7108C94.573 96.4194 95.3133 95.6288 96.5024 95.012C97.7301 94.375 99.2828 93.9978 100.84 93.4736L100.69 93.0254ZM94.0626 97.6971L93.5899 97.6838C93.5441 99.3183 94.4117 101.058 95.435 102.415C95.9531 103.102 96.5267 103.712 97.0778 104.184C97.6188 104.647 98.1744 105.01 98.658 105.156L98.7948 104.703L98.9315 104.25C98.6349 104.161 98.1986 103.898 97.6931 103.465C97.1977 103.041 96.6703 102.482 96.19 101.845C95.2166 100.555 94.4984 99.0278 94.5354 97.7103L94.0626 97.6971ZM98.7948 104.703L98.6579 105.156C99.4721 105.402 99.9896 105.864 100.524 106.352C101.041 106.824 101.627 107.379 102.513 107.508L102.581 107.04L102.649 106.572C102.095 106.491 101.715 106.158 101.162 105.654C100.627 105.165 99.9708 104.564 98.9316 104.25L98.7948 104.703ZM102.581 107.04L102.514 107.508C102.924 107.567 104.24 107.631 105.975 107.686C107.728 107.742 109.946 107.79 112.191 107.813C114.436 107.836 116.71 107.834 118.574 107.789C119.506 107.767 120.338 107.734 121.015 107.688C121.681 107.643 122.228 107.583 122.568 107.5L122.455 107.04L122.342 106.581C122.091 106.643 121.619 106.699 120.951 106.745C120.294 106.789 119.476 106.822 118.552 106.844C116.703 106.888 114.44 106.89 112.201 106.867C109.962 106.844 107.75 106.797 106.005 106.741C104.243 106.685 102.993 106.622 102.648 106.572L102.581 107.04ZM122.455 107.04L122.569 107.499C123.813 107.191 125.061 106.604 125.995 105.481C126.931 104.354 127.508 102.743 127.508 100.474H127.035H126.562C126.562 102.58 126.03 103.959 125.268 104.876C124.503 105.796 123.461 106.304 122.342 106.581L122.455 107.04ZM127.035 100.474H127.508C127.508 98.1892 126.858 96.5555 125.967 95.3736C125.082 94.1993 123.982 93.5016 123.13 93.0475L122.908 93.4649L122.685 93.8822C123.483 94.3071 124.446 94.9262 125.212 95.9428C125.972 96.9518 126.562 98.3831 126.562 100.474H127.035ZM122.908 93.4649L123.241 93.8001L123.244 93.7969L122.911 93.4617L122.577 93.1265L122.574 93.1297L122.908 93.4649ZM122.086 104.846L121.988 104.384C121.522 104.482 120.304 104.564 118.665 104.619C117.047 104.673 115.067 104.701 113.11 104.701C111.153 104.701 109.225 104.673 107.711 104.619C106.953 104.592 106.303 104.558 105.807 104.518C105.558 104.498 105.353 104.477 105.194 104.455C105.026 104.431 104.939 104.41 104.91 104.4L104.753 104.846L104.596 105.292C104.722 105.337 104.89 105.367 105.064 105.391C105.248 105.417 105.473 105.44 105.731 105.461C106.247 105.502 106.913 105.537 107.677 105.564C109.206 105.619 111.146 105.646 113.11 105.646C115.074 105.646 117.066 105.619 118.697 105.564C120.308 105.51 121.619 105.428 122.184 105.309L122.086 104.846ZM104.753 104.846L104.91 104.4C104.395 104.219 104.079 103.873 103.558 103.442C103.053 103.025 102.433 102.622 101.451 102.622V103.095V103.568C102.121 103.568 102.533 103.822 102.956 104.171C103.363 104.508 103.872 105.037 104.596 105.292L104.753 104.846ZM101.451 103.095V102.622C101.169 102.622 100.771 102.484 100.308 102.185C99.8556 101.892 99.3872 101.472 98.9749 100.983C98.127 99.9771 97.6229 98.8083 97.7883 97.9276L97.3235 97.8404L96.8588 97.7531C96.6133 99.0602 97.3465 100.519 98.2516 101.593C98.7158 102.144 99.2529 102.628 99.7936 102.978C100.324 103.322 100.906 103.568 101.451 103.568V103.095ZM97.3235 97.8404L97.7883 97.9275C97.8734 97.4736 98.0594 97.1507 98.3244 96.8909C98.5986 96.6221 98.9754 96.4036 99.4679 96.1946C99.963 95.9846 100.533 95.8008 101.19 95.578C101.838 95.3582 102.554 95.1062 103.299 94.7681L103.103 94.3374L102.908 93.9068C102.207 94.2247 101.529 94.4646 100.886 94.6823C100.253 94.897 99.6355 95.0962 99.0985 95.324C98.5588 95.5529 98.0584 95.8272 97.6623 96.2155C97.2568 96.613 96.979 97.1117 96.8587 97.7532L97.3235 97.8404ZM103.103 94.3374L103.261 94.7832C104.13 94.4755 105.601 94.2325 107.376 94.0685C109.139 93.9057 111.162 93.8239 113.11 93.8239C115.06 93.8239 116.924 93.9058 118.371 94.0676C119.096 94.1487 119.704 94.2485 120.162 94.3643C120.39 94.4223 120.571 94.4817 120.706 94.54C120.847 94.6015 120.904 94.6476 120.917 94.6617L121.261 94.3374L121.605 94.0132C121.464 93.8629 121.272 93.7549 121.082 93.6725C120.885 93.587 120.652 93.5128 120.394 93.4475C119.877 93.3167 119.222 93.211 118.476 93.1277C116.983 92.9607 115.081 92.8782 113.11 92.8782C111.138 92.8782 109.086 92.9608 107.289 93.1268C105.505 93.2915 103.933 93.5418 102.945 93.8917L103.103 94.3374ZM121.261 94.3374L120.988 94.7236C122.185 95.5697 122.962 96.4004 123.489 97.2654C124.017 98.131 124.311 99.0561 124.51 100.115L124.974 100.028L125.439 99.9408C125.227 98.8123 124.903 97.7679 124.297 96.773C123.689 95.7774 122.815 94.8566 121.534 93.9513L121.261 94.3374ZM124.974 100.028L124.51 100.116C124.885 102.104 123.753 104.01 121.988 104.384L122.086 104.846L122.184 105.309C124.546 104.81 125.891 102.334 125.439 99.9403L124.974 100.028ZM157.987 90.6146H157.514C157.514 93.1608 155.576 95.1763 153.242 95.1763V95.6492V96.1221C156.15 96.1221 158.46 93.6295 158.46 90.6146H157.987ZM153.242 95.6492V95.1763C150.909 95.1763 148.97 93.1608 148.97 90.6146H148.498H148.025C148.025 93.6295 150.335 96.1221 153.242 96.1221V95.6492ZM148.498 90.6146H148.97C148.97 88.0684 150.909 86.0528 153.242 86.0528V85.5799V85.107C150.335 85.107 148.025 87.5997 148.025 90.6146H148.498ZM153.242 85.5799V86.0528C155.576 86.0528 157.514 88.0684 157.514 90.6146H157.987H158.46C158.46 87.5997 156.15 85.107 153.242 85.107V85.5799ZM79.5732 88.8633H79.1003C79.1003 91.4095 77.1617 93.425 74.8283 93.425V93.8979V94.3708C77.736 94.3708 80.0461 91.8782 80.0461 88.8633H79.5732ZM74.8283 93.8979V93.425C72.495 93.425 70.5564 91.4095 70.5564 88.8633H70.0835H69.6106C69.6106 91.8782 71.9206 94.3708 74.8283 94.3708V93.8979ZM70.0835 88.8633H70.5564C70.5564 86.3171 72.495 84.3015 74.8283 84.3015V83.8286V83.3557C71.9206 83.3557 69.6106 85.8483 69.6106 88.8633H70.0835ZM74.8283 83.8286V84.3015C77.1617 84.3015 79.1003 86.3171 79.1003 88.8633H79.5732H80.0461C80.0461 85.8483 77.736 83.3557 74.8283 83.3557V83.8286ZM102.097 252.019L101.627 252.069C101.743 253.169 101.887 254.438 101.932 255.639C101.976 256.853 101.914 257.927 101.652 258.655L102.097 258.815L102.542 258.975C102.87 258.063 102.922 256.832 102.877 255.604C102.831 254.363 102.682 253.055 102.568 251.97L102.097 252.019ZM102.097 258.815L101.652 258.655C101.176 259.979 100.266 260.738 99.0778 261.179C97.8653 261.628 96.3729 261.74 94.7795 261.74V262.213V262.686C96.3928 262.686 98.0275 262.576 99.4064 262.066C100.809 261.546 101.955 260.606 102.542 258.975L102.097 258.815ZM94.7795 262.213V261.74C92.328 261.74 89.5147 261.26 87.4723 259.963C86.4584 259.319 85.6448 258.48 85.147 257.406C84.6499 256.333 84.4516 254.99 84.7247 253.309L84.258 253.233L83.7912 253.157C83.4927 254.994 83.7001 256.533 84.2888 257.804C84.877 259.073 85.8295 260.04 86.9652 260.761C89.2218 262.194 92.2409 262.686 94.7795 262.686V262.213ZM84.258 253.233L84.726 253.3C85.1702 250.234 86.3389 248.104 87.9533 246.738C89.5698 245.37 91.6834 244.725 94.0948 244.725V244.252V243.78C91.5161 243.78 89.1682 244.471 87.3424 246.016C85.5144 247.563 84.2596 249.923 83.7899 253.165L84.258 253.233ZM94.0948 244.252V244.725C96.4692 244.725 98.231 245.554 99.4569 246.861C100.692 248.176 101.415 250.012 101.63 252.069L102.101 252.019L102.571 251.97C102.34 249.763 101.556 247.715 100.147 246.213C98.7286 244.702 96.7104 243.78 94.0948 243.78V244.252ZM102.101 252.019V251.546H102.097V252.019V252.492H102.101V252.019ZM82.6934 210.593L82.2217 210.626C82.3834 212.945 83.7866 220.493 84.7731 225.737L85.2378 225.649L85.7025 225.562C84.7083 220.277 83.3219 212.808 83.1652 210.56L82.6934 210.593ZM85.2378 225.649L84.7731 225.737C85.0793 227.364 85.3493 228.771 85.5307 229.754L85.9957 229.668L86.4608 229.582C86.2791 228.597 86.0077 227.183 85.7025 225.562L85.2378 225.649ZM85.9957 229.668L85.5304 229.753C85.6214 230.253 85.692 230.618 85.7289 230.858L86.1963 230.786L86.6637 230.714C86.6242 230.457 86.5483 230.064 86.461 229.583L85.9957 229.668ZM86.1963 230.786L85.7303 230.866C85.9646 232.23 86.491 233.967 86.9135 235.521C87.1274 236.307 87.3163 237.05 87.4377 237.698C87.5611 238.356 87.6054 238.87 87.5588 239.215L88.0274 239.279L88.496 239.342C88.564 238.839 88.4941 238.2 88.3673 237.524C88.2385 236.837 88.0413 236.063 87.8261 235.272C87.3904 233.671 86.8866 232.01 86.6624 230.706L86.1963 230.786ZM88.0274 239.279L87.5586 239.217C87.4486 240.047 86.9802 241.958 86.5379 243.663L86.9956 243.782L87.4534 243.9C87.8899 242.217 88.3769 240.242 88.4962 239.341L88.0274 239.279ZM101.514 249.415L101.986 249.395C101.965 248.884 101.848 248.315 101.639 247.665L101.189 247.81L100.739 247.955C100.931 248.553 101.024 249.035 101.041 249.435L101.514 249.415ZM101.189 247.81L101.636 247.656C101.574 247.475 101.517 247.284 101.466 247.081L101.007 247.195L100.549 247.31C100.606 247.539 100.67 247.756 100.742 247.964L101.189 247.81ZM101.007 247.195H101.48C101.48 247.175 101.479 247.157 101.477 247.141C101.476 247.125 101.473 247.112 101.471 247.101C101.469 247.089 101.467 247.08 101.465 247.073C101.463 247.065 101.461 247.06 101.46 247.056C101.46 247.054 101.459 247.053 101.459 247.052C101.459 247.052 101.459 247.052 101.459 247.052C101.459 247.052 101.459 247.052 101.459 247.052C101.459 247.052 101.461 247.057 101.462 247.063C101.463 247.066 101.464 247.071 101.466 247.077C101.467 247.082 101.468 247.089 101.47 247.098C101.471 247.107 101.473 247.118 101.474 247.131C101.476 247.144 101.477 247.16 101.477 247.179H101.004H100.531C100.531 247.199 100.532 247.216 100.534 247.229C100.535 247.243 100.537 247.254 100.539 247.263C100.54 247.272 100.542 247.28 100.543 247.286C100.545 247.293 100.546 247.298 100.547 247.302C100.549 247.309 100.551 247.315 100.551 247.316C100.551 247.317 100.552 247.319 100.552 247.318C100.552 247.318 100.551 247.317 100.551 247.316C100.55 247.314 100.549 247.31 100.548 247.304C100.546 247.298 100.544 247.29 100.543 247.281C100.541 247.271 100.539 247.259 100.537 247.245C100.536 247.231 100.534 247.214 100.534 247.195H101.007ZM101.004 247.179L101.462 247.06C100.679 244.058 100.668 239.155 101.002 233.839C101.336 228.542 102.007 222.905 102.556 218.469L102.087 218.411L101.618 218.353C101.068 222.789 100.394 228.451 100.058 233.779C99.7244 239.087 99.721 244.132 100.547 247.299L101.004 247.179ZM102.087 218.411L102.556 218.469C102.734 217.038 102.9 215.73 103.034 214.601L102.565 214.545L102.095 214.489C101.961 215.615 101.796 216.918 101.618 218.352L102.087 218.411ZM102.565 214.545L103.034 214.601C103.244 212.852 103.431 211.207 103.483 210.249L103.01 210.224L102.538 210.198C102.488 211.119 102.306 212.729 102.095 214.489L102.565 214.545ZM86.9996 243.781L86.5941 243.538C86.4487 243.78 86.3019 244.034 86.167 244.3L86.5889 244.514L87.0107 244.727C87.1306 244.491 87.264 244.26 87.4052 244.025L86.9996 243.781ZM86.5889 244.514L86.1698 244.295C85.4525 245.667 84.9714 247.157 84.7092 248.39L85.1718 248.488L85.6343 248.586C85.8817 247.424 86.3368 246.017 87.0079 244.733L86.5889 244.514ZM85.1718 248.488L84.7097 248.388C84.5456 249.142 84.4664 249.817 84.4664 250.322H84.9393H85.4122C85.4122 249.904 85.4795 249.298 85.6339 248.588L85.1718 248.488ZM84.9393 250.322H84.4664V250.427H84.9393H85.4122V250.322H84.9393ZM84.9393 250.427H84.4664C84.4664 250.462 84.4675 250.493 84.4683 250.515C84.4692 250.539 84.4696 250.551 84.4696 250.561H84.9425H85.4154C85.4154 250.53 85.4142 250.5 85.4135 250.481C85.4127 250.459 85.4122 250.443 85.4122 250.427H84.9393ZM84.9425 250.561L84.4738 250.624C84.5264 251.014 84.5617 252.716 85.929 254.298C87.3061 255.891 89.9463 257.281 95.0029 257.342L95.0086 256.87L95.0144 256.397C90.1194 256.337 87.7839 254.998 86.6445 253.68C85.4952 252.35 85.4732 250.958 85.4111 250.498L84.9425 250.561ZM95.0086 256.87V257.342C98.3854 257.342 101.698 255.173 102.443 252.004L101.983 251.895L101.522 251.787C100.898 254.439 98.0454 256.397 95.0086 256.397V256.87ZM101.983 251.895H102.455C102.455 251.57 102.442 251.265 102.419 250.97L101.948 251.007L101.476 251.044C101.498 251.316 101.51 251.596 101.51 251.895H101.983ZM101.948 251.007H102.42C102.42 251.007 102.42 251.004 102.42 251.001C102.42 250.997 102.42 250.991 102.42 250.985C102.42 250.97 102.418 250.948 102.414 250.921C102.404 250.861 102.384 250.813 102.367 250.779L101.944 250.991L101.521 251.202C101.508 251.175 101.49 251.132 101.481 251.077C101.473 251.033 101.475 250.994 101.475 251.007H101.948ZM101.944 250.991H102.417C102.417 250.991 102.417 250.988 102.417 250.985C102.417 250.981 102.417 250.976 102.417 250.969C102.416 250.954 102.415 250.932 102.41 250.905C102.4 250.845 102.381 250.798 102.364 250.764L101.941 250.975L101.518 251.187C101.504 251.159 101.487 251.116 101.478 251.061C101.47 251.017 101.471 250.978 101.471 250.991H101.944ZM101.941 250.975H102.414C102.414 250.975 102.414 250.972 102.414 250.969C102.414 250.965 102.414 250.959 102.414 250.952C102.413 250.938 102.412 250.916 102.407 250.889C102.397 250.829 102.378 250.781 102.361 250.748L101.938 250.959L101.515 251.171C101.501 251.143 101.484 251.1 101.474 251.045C101.467 251.002 101.468 250.963 101.468 250.975H101.941ZM101.938 250.959L102.409 250.92C102.279 249.352 101.826 248.161 101.456 247.047L101.007 247.195L100.558 247.344C100.94 248.497 101.348 249.567 101.467 250.998L101.938 250.959ZM82.3115 207.488L82.2138 207.025C81.998 207.071 81.8442 207.206 81.7448 207.327C81.6423 207.451 81.5637 207.599 81.5033 207.747C81.3821 208.044 81.3058 208.41 81.2819 208.776C81.258 209.142 81.2843 209.539 81.3931 209.895C81.5005 210.245 81.7082 210.614 82.0901 210.816L82.3115 210.398L82.5328 209.98C82.4578 209.941 82.3653 209.839 82.2975 209.618C82.2311 209.401 82.207 209.124 82.2257 208.838C82.2444 208.552 82.3037 208.289 82.379 208.104C82.4168 208.011 82.4518 207.956 82.4741 207.929C82.4994 207.898 82.4817 207.935 82.4092 207.95L82.3115 207.488ZM82.3115 210.398L82.0896 210.816C83.519 211.575 87.3722 213.179 92.8436 213.056L92.833 212.583L92.8223 212.11C87.543 212.229 83.849 210.68 82.5334 209.981L82.3115 210.398ZM92.833 212.583L92.8522 213.055C98.8921 212.81 102.85 210.838 103.347 210.574L103.125 210.156L102.903 209.739C102.489 209.959 98.671 211.872 92.8138 212.11L92.833 212.583ZM103.125 210.156L103.347 210.574C103.528 210.478 103.634 210.318 103.696 210.195C103.763 210.063 103.808 209.915 103.84 209.768C103.905 209.473 103.927 209.12 103.912 208.771C103.896 208.421 103.841 208.052 103.736 207.725C103.635 207.414 103.465 207.068 103.168 206.859L102.896 207.246L102.624 207.632C102.67 207.665 102.758 207.774 102.836 208.016C102.909 208.243 102.954 208.525 102.967 208.813C102.98 209.101 102.959 209.369 102.916 209.567C102.894 209.666 102.871 209.732 102.852 209.768C102.83 209.813 102.836 209.774 102.903 209.739L103.125 210.156ZM102.896 207.246L102.788 206.785C100.629 207.293 92.2623 211.223 82.4939 207.053L82.3083 207.488L82.1226 207.923C92.2572 212.249 101.049 208.166 103.004 207.706L102.896 207.246ZM82.3083 207.488V207.961H82.3115V207.488V207.015H82.3083V207.488ZM175.164 66.5785L175.625 66.4733C168.325 34.4783 141.548 10.5184 109.32 9.55916L109.306 10.0318L109.292 10.5045C141.047 11.4496 167.489 35.0657 174.703 66.6837L175.164 66.5785ZM109.306 10.0318V9.55895H109.303V10.0318V10.5047H109.306V10.0318ZM109.303 10.0318L109.319 9.55922C108.651 9.53672 107.98 9.52711 107.31 9.52711V10V10.4729C107.971 10.4729 108.631 10.4824 109.287 10.5045L109.303 10.0318ZM107.31 10V9.52711C74.4722 9.52711 46.9158 33.4082 39.1893 65.6467L39.6492 65.7569L40.1091 65.8672C47.7445 34.0086 74.9547 10.4729 107.31 10.4729V10ZM38.175 94.3788L38.4337 94.7747C51.6265 86.1518 73.5317 74.5133 110.275 74.7577L110.278 74.2848L110.281 73.8119C73.3034 73.5659 51.2183 85.2887 37.9163 93.983L38.175 94.3788ZM110.278 74.2848L110.29 74.7575C129.026 74.2748 142.681 76.8288 153.05 80.7093C163.416 84.5888 170.521 89.8029 176.151 94.6759L176.461 94.3183L176.77 93.9607C171.086 89.0415 163.885 83.7547 153.381 79.8235C142.88 75.8933 129.1 73.3267 110.266 73.8121L110.278 74.2848ZM176.894 90.0992H177.367V90.0957H176.894H176.422V90.0992H176.894ZM27.4174 130.857L26.9447 130.87C27.0562 134.877 27.4034 139.551 28.3198 142.717L28.774 142.585L29.2283 142.454C28.3486 139.415 28.0016 134.848 27.8901 130.843L27.4174 130.857ZM28.774 142.585L28.3199 142.717C28.9596 144.92 28.9465 146.74 28.4502 148.197C27.9557 149.649 26.9669 150.787 25.5694 151.61L25.8093 152.017L26.0491 152.425C27.6164 151.503 28.7691 150.195 29.3455 148.502C29.9199 146.815 29.9068 144.791 29.2282 142.453L28.774 142.585ZM186.116 133.646L185.645 133.679C185.864 136.858 186.035 140.128 186.035 142.582H186.508H186.981C186.981 140.094 186.808 136.797 186.588 133.614L186.116 133.646ZM186.508 142.582H186.035C186.035 145.348 185.707 147.186 185.053 148.533C184.407 149.863 183.419 150.763 181.988 151.607L182.228 152.014L182.468 152.422C183.998 151.52 185.15 150.498 185.904 148.946C186.65 147.41 186.981 145.404 186.981 142.582H186.508ZM176.914 90.1146C177.197 89.7363 177.197 89.7363 177.197 89.7363C177.197 89.7363 177.197 89.7362 177.197 89.7362C177.197 89.7362 177.197 89.7362 177.197 89.7362C177.197 89.7362 177.197 89.7361 177.197 89.7361C177.197 89.736 177.197 89.736 177.197 89.7359C177.197 89.7357 177.196 89.7356 177.196 89.7354C177.196 89.7351 177.195 89.7347 177.195 89.7343C177.194 89.7335 177.192 89.7324 177.191 89.7312C177.187 89.729 177.183 89.7257 177.178 89.722C177.176 89.7211 177.145 89.6982 177.106 89.6788L176.894 90.1018L176.683 90.5248C176.662 90.5141 176.647 90.5044 176.644 90.5029C176.639 90.4998 176.636 90.4975 176.635 90.4968C176.634 90.4959 176.633 90.4952 176.632 90.4949C176.632 90.4946 176.632 90.4944 176.631 90.4941C176.631 90.4939 176.631 90.4937 176.631 90.4935C176.631 90.4934 176.63 90.4933 176.63 90.4932C176.63 90.4932 176.63 90.4931 176.63 90.4931C176.63 90.493 176.63 90.493 176.63 90.493C176.63 90.493 176.63 90.493 176.63 90.493C176.63 90.4929 176.63 90.4929 176.63 90.4929C176.63 90.4929 176.63 90.4929 176.914 90.1146ZM176.914 90.1146C177.24 89.7722 177.24 89.7722 177.24 89.7722C177.24 89.7722 177.24 89.7722 177.24 89.7722C177.24 89.7721 177.24 89.7721 177.24 89.7721C177.24 89.772 177.24 89.772 177.24 89.7719C177.239 89.7718 177.239 89.7717 177.239 89.7716C177.239 89.7713 177.239 89.7711 177.238 89.7708C177.238 89.7703 177.237 89.7697 177.236 89.769C177.235 89.7677 177.233 89.7661 177.231 89.7643C177.228 89.7608 177.222 89.7557 177.215 89.75C177.209 89.7447 177.199 89.7359 177.186 89.7262C177.178 89.7204 177.148 89.6973 177.106 89.6762L176.894 90.0992L176.683 90.5222C176.644 90.5027 176.618 90.4823 176.614 90.4797C176.606 90.4732 176.6 90.4681 176.598 90.4662C176.595 90.4639 176.593 90.4621 176.592 90.461C176.591 90.4604 176.59 90.4597 176.59 90.4591C176.589 90.4588 176.589 90.4584 176.589 90.4581C176.588 90.4579 176.588 90.4577 176.588 90.4575C176.588 90.4574 176.588 90.4573 176.588 90.4572C176.588 90.4572 176.588 90.4571 176.588 90.4571C176.588 90.4571 176.587 90.457 176.587 90.457C176.587 90.457 176.587 90.457 176.587 90.457C176.587 90.457 176.587 90.4569 176.914 90.1146ZM178.588 96.2033L178.117 96.2427C178.368 99.2437 178.381 103.03 178.405 107.06C178.429 111.08 178.465 115.333 178.766 119.235L179.237 119.198L179.709 119.162C179.411 115.3 179.375 111.079 179.351 107.054C179.327 103.04 179.315 99.2101 179.06 96.1638L178.588 96.2033ZM179.237 119.198L178.766 119.235C179.064 123.093 179.626 126.652 180.719 129.317C181.813 131.983 183.492 133.866 186.07 134.12L186.116 133.649L186.163 133.179C184.091 132.975 182.629 131.479 181.594 128.958C180.559 126.435 180.006 122.997 179.709 119.162L179.237 119.198ZM186.116 133.649L186.075 134.121C186.262 134.137 186.462 134.151 186.674 134.151V133.678V133.205C186.503 133.205 186.334 133.194 186.158 133.178L186.116 133.649ZM186.674 133.678V134.151C187.369 134.151 187.944 133.747 188.407 133.177C188.87 132.607 189.271 131.809 189.625 130.871C190.335 128.989 190.898 126.418 191.346 123.618C192.243 118.01 192.696 111.379 192.91 107.259L192.438 107.234L191.965 107.21C191.752 111.322 191.301 117.912 190.412 123.468C189.967 126.251 189.416 128.747 188.74 130.537C188.402 131.435 188.043 132.124 187.672 132.582C187.3 133.04 186.967 133.205 186.674 133.205V133.678ZM23.6953 103.419L23.2276 103.349C22.3059 109.484 21.1479 116.399 21.2142 121.773C21.2473 124.456 21.5845 126.823 22.4547 128.534C22.8936 129.398 23.4751 130.108 24.2333 130.601C24.9938 131.095 25.9033 131.352 26.9657 131.352V130.879V130.406C26.0618 130.406 25.3365 130.19 24.7488 129.808C24.1587 129.424 23.6787 128.855 23.2978 128.106C22.5283 126.593 22.1925 124.404 22.1599 121.761C22.0949 116.484 23.2345 109.669 24.1629 103.49L23.6953 103.419ZM26.9657 130.879V131.352C27.1343 131.352 27.3052 131.345 27.481 131.323L27.4211 130.854L27.3612 130.384C27.2377 130.4 27.1092 130.406 26.9657 130.406V130.879ZM27.4211 130.854L27.4705 131.324C29.1347 131.149 30.4628 130.119 31.5134 128.603C32.5614 127.091 33.367 125.051 33.9907 122.741C35.2389 118.118 35.7906 112.285 36.014 107.089L35.5415 107.069L35.0691 107.048C34.8466 112.224 34.2981 117.974 33.0776 122.494C32.4668 124.757 31.696 126.679 30.736 128.064C29.7787 129.446 28.6675 130.247 27.3718 130.383L27.4211 130.854ZM35.5415 107.069L36.014 107.089C36.2089 102.546 36.1513 98.4673 36.0875 96.0697L35.6148 96.0823L35.142 96.0949C35.2056 98.4804 35.2627 102.535 35.0691 107.048L35.5415 107.069ZM192.434 107.231L192.652 106.812C191.694 106.314 190.667 105.708 189.568 104.981L189.307 105.375L189.046 105.769C190.169 106.513 191.225 107.136 192.216 107.651L192.434 107.231ZM189.307 105.375L189.567 104.98C188.303 104.145 187.038 103.151 185.735 102.035L185.427 102.394L185.12 102.753C186.441 103.885 187.737 104.905 189.046 105.769L189.307 105.375ZM185.427 102.394L185.735 102.035C183.615 100.216 181.421 98.1128 178.904 95.8488L178.588 96.2004L178.272 96.552C180.754 98.7845 182.992 100.928 185.12 102.753L185.427 102.394ZM178.588 96.2004L178.905 95.8494C178.215 95.2272 177.505 94.594 176.766 93.9569L176.457 94.3152L176.149 94.6735C176.88 95.3038 177.584 95.9316 178.271 96.5514L178.588 96.2004ZM176.457 94.3152L176.767 93.9576C171.083 89.0383 163.882 83.7516 153.378 79.8204C142.876 75.8902 129.097 73.3236 110.262 73.8089L110.274 74.2817L110.287 74.7544C129.022 74.2716 142.677 76.8257 153.046 80.7062C163.412 84.5857 170.517 89.7998 176.148 94.6727L176.457 94.3152ZM110.274 74.2817L110.278 73.8088C73.3 73.5628 51.2149 85.2888 37.9129 93.9798L38.1716 94.3757L38.4303 94.7716C51.6231 86.1518 73.5283 74.5101 110.271 74.7545L110.274 74.2817ZM38.1716 94.3757L37.9129 93.9798C37.0191 94.5639 36.1603 95.1355 35.3458 95.688L35.6113 96.0794L35.8768 96.4707C36.6864 95.9214 37.5407 95.3529 38.4303 94.7715L38.1716 94.3757ZM35.6113 96.0794L35.3473 95.687C34.9993 95.9211 34.6512 96.1607 34.3242 96.3818L34.5891 96.7736L34.854 97.1653C35.1956 96.9343 35.5227 96.7089 35.8752 96.4717L35.6113 96.0794ZM34.5891 96.7736L34.3221 96.3832C30.5306 98.9761 27.659 101.047 25.4336 102.152L25.6439 102.576L25.8542 102.999C28.1571 101.856 31.1131 99.7235 34.856 97.1639L34.5891 96.7736ZM25.6439 102.576L25.434 102.152C24.7863 102.473 24.15 102.746 23.5316 102.968L23.6918 103.413L23.852 103.858C24.5074 103.622 25.1768 103.335 25.8537 102.999L25.6439 102.576ZM23.6918 103.413L23.5302 102.969C18.8713 104.663 14.9288 103.806 12.6471 101.758C10.3824 99.7247 9.66358 96.4441 11.5677 93.023L11.1545 92.793L10.7413 92.563C8.63623 96.3452 9.40139 100.115 12.0153 102.461C14.6122 104.793 18.9429 105.644 23.8534 103.858L23.6918 103.413ZM11.1545 92.793C11.5521 93.049 11.5521 93.0491 11.5521 93.0491C11.5521 93.049 11.5522 93.0489 11.5523 93.0487C11.5525 93.0484 11.5529 93.0478 11.5534 93.047C11.5545 93.0453 11.5562 93.0427 11.5585 93.0392C11.5631 93.0321 11.5701 93.0213 11.5796 93.0069C11.5986 92.9779 11.6274 92.9342 11.6659 92.8765C11.7429 92.761 11.8589 92.5892 12.0133 92.366C12.3223 91.9195 12.7853 91.2674 13.3987 90.4485C14.6256 88.8107 16.4539 86.5068 18.8552 83.8488C23.659 78.5313 30.7491 71.8042 39.8976 66.156L39.6492 65.7536L39.4008 65.3512C30.1558 71.0589 22.9986 77.8515 18.1534 83.2147C15.7302 85.8971 13.8836 88.2238 12.6418 89.8815C12.0208 90.7104 11.5509 91.3722 11.2356 91.8278C11.078 92.0556 10.959 92.2318 10.8791 92.3517C10.8391 92.4116 10.8089 92.4574 10.7885 92.4885C10.7784 92.504 10.7706 92.5159 10.7654 92.524C10.7627 92.528 10.7607 92.5311 10.7593 92.5333C10.7586 92.5344 10.7581 92.5352 10.7577 92.5358C10.7575 92.5361 10.7573 92.5364 10.7572 92.5366C10.7571 92.5368 10.757 92.5369 11.1545 92.793ZM39.6492 65.7536L39.8975 66.1561C42.7516 64.3948 45.807 62.7327 49.0542 61.2578L48.8587 60.8273L48.6631 60.3967C45.3758 61.8898 42.2852 63.5713 39.4009 65.3512L39.6492 65.7536ZM48.8587 60.8273L49.0773 61.2466C96.1819 36.696 140.125 44.0223 166.655 61.0501L166.91 60.6521L167.166 60.2541C140.349 43.0424 96.0443 35.7011 48.6401 60.4079L48.8587 60.8273ZM166.91 60.6521L166.655 61.05C169.267 62.7282 172.048 64.7318 174.866 66.9411L175.158 66.5689L175.45 66.1967C172.613 63.9732 169.808 61.9516 167.166 60.2542L166.91 60.6521ZM175.158 66.5689L174.866 66.941C181.089 71.8206 187.502 77.708 192.761 83.351C198.033 89.0079 202.101 94.3733 203.684 98.2117L204.121 98.0315L204.558 97.8512C202.905 93.8431 198.733 88.3717 193.453 82.7062C188.16 77.0268 181.71 71.1062 175.45 66.1967L175.158 66.5689ZM204.121 98.0315L203.684 98.2116C204.189 99.4377 204.465 100.98 204.409 102.508C204.353 104.038 203.967 105.513 203.19 106.632C202.423 107.736 201.262 108.517 199.58 108.67C197.878 108.824 195.607 108.336 192.648 106.802L192.431 107.222L192.213 107.642C195.259 109.222 197.717 109.789 199.666 109.612C201.635 109.433 203.045 108.497 203.966 107.172C204.877 105.861 205.294 104.194 205.354 102.542C205.415 100.889 205.118 99.211 204.558 97.8513L204.121 98.0315ZM192.431 107.222L191.982 107.372L191.985 107.381L192.434 107.231L192.882 107.082L192.879 107.072L192.431 107.222ZM109.287 10.0028C108.876 10.2356 108.875 10.2354 108.875 10.2353C108.875 10.2354 108.875 10.2353 108.875 10.2353C108.875 10.2354 108.876 10.2357 108.876 10.2362C108.876 10.2371 108.877 10.2388 108.879 10.2412C108.881 10.2461 108.886 10.2539 108.892 10.2647C108.903 10.2863 108.921 10.3197 108.945 10.3649C108.992 10.4554 109.062 10.593 109.151 10.7775C109.328 11.1463 109.58 11.7022 109.871 12.4417C110.454 13.9208 111.198 16.1345 111.83 19.0556C113.095 24.8967 113.915 33.5717 112.113 44.8651L112.58 44.9396L113.047 45.0142C114.869 33.5991 114.043 24.8057 112.755 18.8555C112.111 15.881 111.352 13.6183 110.751 12.0949C110.451 11.3332 110.19 10.7563 110.003 10.3677C109.91 10.1734 109.835 10.0261 109.783 9.92639C109.757 9.87651 109.736 9.83849 109.722 9.81241C109.715 9.79936 109.71 9.7893 109.706 9.78223C109.704 9.77869 109.702 9.7759 109.701 9.77385C109.7 9.77283 109.7 9.772 109.7 9.77135C109.699 9.77103 109.699 9.77068 109.699 9.77052C109.699 9.77022 109.699 9.76997 109.287 10.0028ZM92.8869 203.361L92.4143 203.376L93.5543 237.403L94.0269 237.387L94.4995 237.371L93.3595 203.345L92.8869 203.361ZM49.2598 199.753L49.7027 199.919L55.5112 184.414L55.0683 184.248L54.6255 184.082L48.817 199.587L49.2598 199.753ZM166.26 183.738L165.842 183.959L172.769 197.069L173.187 196.848L173.605 196.628L166.679 183.517L166.26 183.738ZM130.511 240.275L130.984 240.272L130.694 196.087L130.222 196.09L129.749 196.093L130.038 240.278L130.511 240.275Z" fill="currentColor" stroke="currentColor" style="stroke-width:var(--dlw,5)" stroke-linejoin="round"/></defs></svg>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 100 69" aria-hidden="true"><use href="#duck"/></svg><span>Liubov Shumakova<small>Web &amp; Brand Design</small></span></a>
+  <div class="links"><span class="pill" aria-hidden="true"></span><a href="#servizi" data-k="n1">Servizi</a><a href="#progetti" data-k="n2">Progetti</a><a href="#chi" data-k="n3">Chi sono</a><a href="#contatti" data-k="n4">Contatti</a></div>
+  <a class="wah" href="https://wa.me/393917985610" rel="noopener" data-wa aria-label="Scrivimi su WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path class="b" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path class="w" d="M17.2 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a7.6 7.6 0 0 1-3.8-3.3c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3z"/></svg></a>
+  <button class="thm" id="thm" aria-label="Tema chiaro / scuro" title="Giorno / notte"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
+  <div class="lang" role="group" aria-label="Lingua"><button id="it" aria-pressed="true">it</button><button id="en" aria-pressed="false">en</button></div>
+</div></nav>
+
+<header class="band" id="top"><div class="wrap hero">
+  <div class="txt">
+    <h1 data-k="h1" data-html>Siti web e brand che portano <em>clienti</em> alla tua attività.</h1>
+    <p class="lead" data-k="h2">Siti vetrina, landing page, loghi e cataloghi per aziende, professionisti e attività locali. Progetto da zero o rinnovo ciò che hai già: moderno, veloce e pensato per farsi trovare su Google e dall’AI.</p>
+    <div class="cta"><a class="btn" href="#progetti" data-k="b1">Vedi i progetti</a><a class="btn ghost shine" href="#contatti" data-k="b2">Parliamo del tuo progetto</a></div>
+  </div>
+  <div class="board" aria-label="Illustrazione: un sito datato trasformato in un layout moderno">
+    <svg viewBox="0 0 590 500" role="img">
+      <defs>
+        <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="currentColor" opacity=".13"/></pattern>
+        <linearGradient id="hg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#2F5BFF"/><stop offset="1" stop-color="#6E8BFF"/></linearGradient>
+        <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0E0F12" flood-opacity=".14"/></filter>
+      </defs>
+      <rect width="590" height="500" fill="url(#dots)"/>
+      <!-- old site -->
+      <text x="34" y="44" font-size="12" fill="currentColor" opacity=".5" font-family="Geist,sans-serif">Home — prima</text>
+      <g opacity=".75" transform="translate(34,54) rotate(-3)">
+        <rect width="200" height="250" rx="4" fill="#D9DBE0"/>
+        <rect x="10" y="10" width="180" height="22" fill="#9EA3AD"/>
+        <rect x="10" y="40" width="70" height="200" fill="#C4C7CE"/>
+        <rect x="88" y="40" width="102" height="60" fill="#B3B7BF"/>
+        <g fill="#9EA3AD"><rect x="88" y="110" width="100" height="6"/><rect x="88" y="122" width="90" height="6"/><rect x="88" y="134" width="96" height="6"/><rect x="88" y="146" width="70" height="6"/><rect x="88" y="168" width="100" height="6"/><rect x="88" y="180" width="84" height="6"/></g>
+      </g>
+      <!-- new site -->
+      <text x="232" y="84" font-size="12" fill="#2F5BFF" font-family="Geist,sans-serif" font-weight="600">Home — redesign</text>
+      <g transform="translate(232,94)" filter="url(#sh)">
+        <rect width="320" height="370" rx="14" fill="#fff"/>
+        <rect x="20" y="20" width="26" height="26" rx="7" fill="#0E0F12"/>
+        <g fill="#C9CDD6"><rect x="170" y="30" width="30" height="6" rx="3"/><rect x="210" y="30" width="30" height="6" rx="3"/></g>
+        <rect x="252" y="22" width="48" height="22" rx="7" fill="#0E0F12"/>
+        <rect x="20" y="70" width="280" height="140" rx="12" fill="url(#hg)"/>
+        <rect x="38" y="96" width="150" height="14" rx="4" fill="#fff"/>
+        <rect x="38" y="118" width="110" height="14" rx="4" fill="#fff"/>
+        <rect x="38" y="146" width="120" height="6" rx="3" fill="#fff" opacity=".7"/>
+        <rect x="38" y="172" width="72" height="22" rx="7" fill="#FF5C39"/>
+        <circle cx="240" cy="150" r="38" fill="#fff" opacity=".18"/><circle cx="252" cy="140" r="20" fill="#fff" opacity=".3"/>
+        <g><rect x="20" y="226" width="86" height="80" rx="10" fill="#F2F4F8"/><rect x="117" y="226" width="86" height="80" rx="10" fill="#F2F4F8"/><rect x="214" y="226" width="86" height="80" rx="10" fill="#F2F4F8"/></g>
+        <g fill="#2F5BFF"><rect x="32" y="240" width="18" height="18" rx="5"/><rect x="129" y="240" width="18" height="18" rx="5"/><rect x="226" y="240" width="18" height="18" rx="5"/></g>
+        <g fill="#C9CDD6"><rect x="32" y="270" width="56" height="6" rx="3"/><rect x="32" y="282" width="40" height="6" rx="3"/><rect x="129" y="270" width="56" height="6" rx="3"/><rect x="129" y="282" width="40" height="6" rx="3"/><rect x="226" y="270" width="56" height="6" rx="3"/><rect x="226" y="282" width="40" height="6" rx="3"/></g>
+        <rect x="20" y="322" width="280" height="28" rx="8" fill="#F2F4F8"/>
+      </g>
+      <!-- selection -->
+      <g fill="none" stroke="#2F5BFF" stroke-width="1.5"><rect x="252" y="164" width="280" height="140"/></g>
+      <g fill="#fff" stroke="#2F5BFF" stroke-width="1.5"><rect x="248" y="160" width="8" height="8"/><rect x="528" y="160" width="8" height="8"/><rect x="248" y="300" width="8" height="8"/><rect x="528" y="300" width="8" height="8"/></g>
+      <rect x="470" y="310" width="62" height="18" rx="4" fill="#2F5BFF"/><text x="501" y="323" font-size="10.5" fill="#fff" text-anchor="middle" font-family="Geist,sans-serif">280 × 140</text>
+      <!-- client cursor -->
+      <g class="cursor2"><g transform="translate(470,118)">
+        <path d="M0 0 L0 22 L6 16 L11 27 L15 25 L10 14 L18 14 Z" fill="#2F5BFF" stroke="#fff" stroke-width="1.5"/>
+        <rect x="16" y="24" width="60" height="22" rx="6" fill="#2F5BFF"/><text x="46" y="39" font-size="11.5" fill="#fff" text-anchor="middle" font-family="Geist,sans-serif" font-weight="600" data-k="cl">Cliente</text>
+      </g></g>
+      <!-- cursor -->
+      <g class="cursor" transform-origin="0 0"><g transform="translate(450,380)">
+        <path d="M0 0 L0 22 L6 16 L11 27 L15 25 L10 14 L18 14 Z" fill="#FF5C39" stroke="#fff" stroke-width="1.5"/>
+        <rect x="16" y="24" width="84" height="30" rx="8" fill="#FF5C39"/><rect x="19" y="27" width="28" height="24" rx="6" fill="#fff"/><use href="#duck" x="20" y="29" width="26" height="20"/><text x="72" y="44" font-size="12" fill="#fff" text-anchor="middle" font-family="Geist,sans-serif" font-weight="600">Liubov</text>
+      </g></g>
+    </svg>
+  </div>
+</div></header>
+
+<section class="band" id="servizi" style="background:var(--card)"><div class="wrap">
+  <div class="head"><span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5c.6 3.9 2.6 5.9 6.5 6.5-3.9.6-5.9 2.6-6.5 6.5-.6-3.9-2.6-5.9-6.5-6.5 3.9-.6 5.9-2.6 6.5-6.5z"/><path d="M18 14.5c.3 1.8 1.2 2.7 3 3-1.8.3-2.7 1.2-3 3-.3-1.8-1.2-2.7-3-3 1.8-.3 2.7-1.2 3-3z"/></svg><span data-k="sv0">Servizi</span></span><h2 data-k="sv1">Cosa posso fare per la tua attività</h2></div>
+  <div class="grid4">
+    <article class="svc main">
+      <svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#2F5BFF"/><rect x="11" y="13" width="22" height="18" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M11 18h22" stroke="#fff" stroke-width="2"/></svg>
+      <h3 data-k="a1">Siti web e landing page</h3><p data-k="a2">Siti vetrina, landing page per campagne e prodotti, redesign di siti esistenti. Ogni pagina guida il visitatore verso un’azione: chiamare, scrivere, prenotare.</p>
+      <ul><li data-k="sv9">Siti vetrina</li><li>Landing page</li><li>Redesign</li><li>Mobile first</li><li data-k="sv8">Sviluppo</li></ul>
+    </article>
+    <article class="svc">
+      <svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" style="fill:var(--ink)"/><rect x="15" y="10" width="14" height="24" rx="3" fill="none" style="stroke:var(--bg)" stroke-width="2"/><circle cx="22" cy="29" r="1.5" style="fill:var(--bg)"/></svg>
+      <h3 data-k="b1h">UI di app e piattaforme</h3><p data-k="b2h">Interfacce chiare per app e servizi web: flussi utente, prototipi cliccabili e un design system pronto per lo sviluppo.</p>
+      <ul><li data-k="tg0">Prototipi</li><li>Design system</li><li data-k="tg1">Componenti</li></ul>
+    </article>
+    <article class="svc">
+      <svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#FF5C39"/><g transform="translate(10 10)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.6 7.6"/><circle cx="11" cy="11" r="2"/></g></svg>
+      <h3 data-k="c1">Brand identity e grafica</h3><p data-k="c2">Logo nuovo o rebranding, e un’immagine coerente ovunque: cataloghi, biglietti da visita, calendari, materiali stampati e gadget.</p>
+      <ul><li>Logo</li><li>Rebranding</li><li data-k="tg2">Cataloghi</li><li data-k="tg3">Stampa</li></ul>
+    </article>
+    <article class="svc">
+      <svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="var(--blue2)"/><circle cx="20" cy="20" r="7" fill="none" stroke="#2F5BFF" stroke-width="2.2"/><path d="M25 25l7 7" stroke="#2F5BFF" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <h3 data-k="d1">SEO e GEO</h3><p data-k="d2">Struttura e testi pensati per farti trovare su Google e citare nelle risposte dell’AI, come ChatGPT, Gemini e Perplexity.</p>
+      <ul><li>SEO on-page</li><li>GEO</li><li data-k="tg4">Contenuti</li></ul>
+    </article>
+  </div>
+</div></section>
+
+
+
+<section class="band" id="progetti" style="background:var(--card)"><div class="wrap">
+  <div class="head"><span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg><span data-k="i0">Progetti</span></span><h2 data-k="i1">Lavori recenti e idee per la tua attività</h2><p data-k="i2" style="color:var(--mute);max-width:62ch;margin:12px 0 0">Un progetto reale appena completato e due siti concept con brand inventati, per mostrare stili diversi.</p></div>
+  <div class="cpvs">
+    <div class="cpv skio" role="button" tabindex="0" aria-label="Apri il progetto SKIO Macchine">
+      <div class="sbar"><i></i><i></i><i></i><em>skio.net</em><span class="lbl real" data-k="lr">Progetto reale</span></div>
+      <div class="sview"><img src="media/skio/home-after.jpg" alt="SKIO Macchine: la nuova home page" loading="lazy"></div>
+      <div class="smeta"><div><b>SKIO Macchine</b><span data-k="ls">Rebranding completo · sito, catalogo, logo</span></div><span class="go" data-k="lo">Apri ↗</span></div>
+      <div class="ctags"><button type="button" data-v="0" data-k="p5">Sito web</button><button type="button" data-v="1" data-k="p6">Catalogo</button></div>
+    </div>
+    <a class="cpv" href="cases/hair.html" target="_blank" rel="noopener">
+      <div class="sbar"><i></i><i></i><i></i><em>hairpuntodibellezza.it</em><span class="lbl" data-k="lc">Concept</span></div>
+      <div class="sview"><img src="cases/img/prev-hair.jpg" alt="Anteprima del sito HAIR · Punto di Bellezza" loading="lazy"></div>
+      <div class="smeta"><div><b>HAIR · Punto di Bellezza</b><span data-k="i5">Parrucchiere · stile chiaro ed elegante</span></div><span class="go" data-k="i6">Apri il sito ↗</span></div>
+    </a>
+    <a class="cpv" href="cases/kaffe.html" target="_blank" rel="noopener">
+      <div class="sbar"><i></i><i></i><i></i><em>kaffenord.it</em><span class="lbl" data-k="lc2">Concept</span></div>
+      <div class="sview"><img src="cases/img/prev-kaffe.jpg" alt="Anteprima del sito Kaffe Nord" loading="lazy"></div>
+      <div class="smeta"><div><b>Kaffe Nord</b><span data-k="i4">Caffetteria · stile grafico e colorato</span></div><span class="go" data-k="i3">Apri il sito ↗</span></div>
+    </a>
+  </div>
+  <div style="display:flex;justify-content:flex-end;align-items:center;gap:16px;flex-wrap:wrap;margin-top:22px"><a class="btn" href="#contatti" data-k="i8">Vuoi un sito così? Parliamone</a></div>
+</div></section>
+<div class="cxo" id="cxo" role="dialog" aria-modal="true" aria-label="SKIO Macchine — progetto" hidden>
+  <div class="cxpanel">
+    <div class="cxhead"><div><span class="lbl real" data-k="lr2">Progetto reale</span><b>SKIO Macchine — rebranding completo</b></div><a class="btn ghost" href="https://www.skio.net/" rel="noopener" data-k="live">Visita skio.net</a><button class="cvox" id="cxx" aria-label="Chiudi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <p class="caseline" data-k="p3">Nuovo logo, redesign di tutte le pagine del sito, catalogo di 16 pagine e biglietti da visita per un rivenditore di macchine CNC.</p>
+    <div class="cview">
+    <div class="seg" role="tablist" aria-label="Parti del progetto"><span class="segbg"></span><button role="tab" aria-selected="true" data-v="0" data-k="cv1">Sito web</button><button role="tab" aria-selected="false" data-v="1" data-k="cv2">Catalogo · 16 pagine</button></div>
+    <div class="cvwin"><div class="cvtrack">
+      <div class="cvp">
+  <div class="shots baw" data-dir="media/skio">
+    <div class="batabs" role="tablist" aria-label="Pagine">
+      <button role="tab" aria-selected="true" data-p="home" data-k="t1">Home</button><button role="tab" aria-selected="false" data-p="catalogo" data-k="t2">Gamma prodotti</button><button role="tab" aria-selected="false" data-p="prodotto" data-k="t3">Scheda prodotto</button><button role="tab" aria-selected="false" data-p="azienda" data-k="t4">Azienda</button><button role="tab" aria-selected="false" data-p="devices" data-single="media/skio/skio-devices.jpg" data-k="t5">Tutti i dispositivi</button>
+    </div>
+    <figure class="shot wide" style="margin:0"><div class="ba hint">
+      <img class="bb" src="media/skio/home-before.jpg" alt="SKIO — sito prima del redesign" width="1600" height="1000">
+      <img class="after" src="media/skio/home-after.jpg" alt="SKIO — sito dopo il redesign" width="1600" height="1000">
+      <span class="lb l1" data-k="bef">Prima</span><span class="lb l2" data-k="aft">Dopo</span>
+      <div class="hd"><span><svg width="18" height="10" viewBox="0 0 26 14" style="overflow:visible"><path class="al" d="M7 1 1 7l6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path class="ar" d="M19 1l6 6-6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><em data-k="drag">Trascina per confrontare</em></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Prima / dopo">
+    </div></figure>
+  </div>
+      </div>
+      <div class="cvp" aria-hidden="true"><div class="catp baw" data-dir="media/catalogo">
+        <div class="batabs" role="tablist" aria-label="Pagine del catalogo">
+        <button role="tab" aria-selected="true" data-p="copertina" data-k="k3">Copertina</button><button role="tab" aria-selected="false" data-p="marchi" data-k="k4">I nostri marchi</button><button role="tab" aria-selected="false" data-p="azienda" data-k="k5">La nostra azienda</button><button role="tab" aria-selected="false" data-p="prodotto" data-k="k6">Scheda prodotto</button><button role="tab" aria-selected="false" data-p="usate" data-k="k7">Macchine usate</button><button role="tab" aria-selected="false" data-p="retro" data-k="k8">Retro</button>
+      </div>
+        <div class="ba hint port">
+      <img class="bb" src="media/catalogo/copertina-before.jpg" alt="Catalogo SKIO — prima" width="760" height="1075" loading="lazy">
+      <img class="after" src="media/catalogo/copertina-after.jpg" alt="Catalogo SKIO — dopo" width="760" height="1075" loading="lazy">
+      <span class="lb l1" data-k="bef">Prima</span><span class="lb l2" data-k="aft">Dopo</span>
+      <div class="hd"><span><svg width="18" height="10" viewBox="0 0 26 14" style="overflow:visible"><path class="al" d="M7 1 1 7l6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path class="ar" d="M19 1l6 6-6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><em data-k="drag">Trascina per confrontare</em></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Prima / dopo">
+    </div>
+      </div></div>
+    </div></div>
+  </div>
+  </div>
+</div>
+<dialog class="pdlg" id="pdlg" aria-labelledby="pdh">
+  <button class="cvox x" type="button" id="pdx" aria-label="Chiudi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <h3 id="pdh" data-k="pvh">Informativa privacy</h3>
+  <div data-k="pvb" data-html><p><b>Titolare del trattamento:</b> Liubov Shumakova, Vicenza (Italia) · luba28shumakova@gmail.com</p>
+  <ul><li><b>Dati raccolti:</b> nome o azienda, e-mail o telefono e il messaggio che scrivi nel modulo.</li>
+  <li><b>Finalità:</b> rispondere alla tua richiesta e, se lo desideri, inviarti un preventivo.</li>
+  <li><b>Base giuridica:</b> il tuo consenso e le misure precontrattuali richieste da te (art. 6.1 a, b GDPR).</li>
+  <li><b>Conservazione:</b> per il tempo necessario a gestire la richiesta e comunque non oltre 24 mesi.</li>
+  <li><b>Strumenti:</b> le richieste sono salvate in un foglio Google (Google Ireland Ltd.). I dati non vengono venduti né usati per pubblicità.</li>
+  <li><b>I tuoi diritti:</b> puoi chiedere accesso, rettifica, cancellazione o revocare il consenso scrivendo all’indirizzo sopra, e presentare reclamo al Garante per la protezione dei dati personali.</li></ul></div>
+</dialog>
+<div class="cvo" id="cvo" role="dialog" aria-modal="true" aria-label="Anteprima sito concept" hidden>
+  <div class="cvobar"><span class="cvot" id="cvot"></span><span class="cvon" data-k="cvn">Progetto concept</span><button class="cvox" id="cvox" aria-label="Chiudi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <iframe id="cvof" title="Sito concept"></iframe>
+</div>
+
+
+
+<section class="band"><div class="wrap">
+  <div class="head"><span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h6a3 3 0 0 1 0 6h-2a3 3 0 0 0 0 6h6"/></svg><span data-k="w0">Come lavoro</span></span><h2 data-k="w1">Un processo chiaro, dal primo incontro al sito online</h2></div>
+  <div class="proc">
+    <div><em data-k="w2">Fase 1</em><h3 data-k="w3">Analisi</h3><p data-k="w4">Studio l’azienda, i clienti, i concorrenti e il sito attuale.</p></div>
+    <div><em data-k="w5">Fase 2</em><h3 data-k="w6">Wireframe</h3><p data-k="w7">Definisco pagine, contenuti e percorso dell’utente.</p></div>
+    <div><em data-k="w8">Fase 3</em><h3 data-k="w9">Interfaccia in Figma</h3><p data-k="w10">Disegno le schermate desktop e mobile con revisioni condivise.</p></div>
+    <div><em data-k="w11">Fase 4</em><h3 data-k="w12">Sito online</h3><p data-k="w13">Sviluppo e pubblico il sito, oppure consegno i file e affianco il tuo sviluppatore.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="chi" style="background:var(--card)"><div class="wrap about">
+  <img class="photo" src="media/liubov.jpg" alt="Liubov Shumakova" width="720" height="900" loading="lazy">
+  <div class="txt">
+    <span class="tag"><span data-k="ab0">Chi sono</span></span>
+    <h2 data-k="ab1">Ciao, sono Liubov</h2>
+    <p class="lead" data-k="ab2">Sono una web e brand designer con base a Vicenza. Da oltre 4 anni progetto siti responsive, redesign e identità visive per aziende e attività locali. Unisco estetica e strategia: ogni scelta di design aiuta i clienti a trovarti, capirti e sceglierti. Mi occupo anche di SEO e GEO e porto il tuo brand sulla carta, dai cataloghi ai biglietti da visita. Lavoro direttamente con le aziende e con le agenzie, in italiano, inglese e russo.</p>
+    <div class="tools"><span>Figma</span><span>Illustrator</span><span>Photoshop</span><span>After Effects</span><span>UI/UX</span><span>Branding</span><span>SEO</span><span>AI tools</span></div>
+    <h3 style="margin-top:8px" data-k="ab3">Certificazioni</h3>
+    <div class="certs">
+      <button class="cert" data-img="certs/google-ux-design.jpg" data-verify="https://coursera.org/verify/professional-cert/PCFK2EPBHRCS"><svg viewBox="0 0 28 28"><circle cx="14" cy="12" r="8" fill="none" stroke="#2F5BFF" stroke-width="2"/><path d="M9 18l-2 8 7-3 7 3-2-8" fill="none" stroke="#2F5BFF" stroke-width="2"/></svg><span>Google UX Design Professional Certificate<small>Google · Coursera · 2023</small></span><em data-k="see">Vedi</em></button>
+      <button class="cert" data-img="certs/memorisely-ai-prototyping.jpg"><svg viewBox="0 0 28 28"><circle cx="14" cy="12" r="8" fill="none" stroke="#2F5BFF" stroke-width="2"/><path d="M9 18l-2 8 7-3 7 3-2-8" fill="none" stroke="#2F5BFF" stroke-width="2"/></svg><span>AI Prototyping Workshop<small>Memorisely · 2025</small></span><em data-k="see">Vedi</em></button>
+          </div>
+  </div>
+</div></section>
+
+
+<!-- Recensioni: nascoste finché non arrivano recensioni reali -->
+<section class="band" hidden><div class="wrap">
+  <div class="head"><span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></svg><span data-k="r0">Recensioni</span></span><h2 data-k="r1">Cosa dicono i clienti</h2></div>
+  <div class="revs">
+    <div class="rev"><q data-k="r2">Qui andrà la recensione di un cliente reale.</q><span data-k="r3">Nome · Ruolo, Azienda</span></div>
+    <div class="rev"><q data-k="r2">Qui andrà la recensione di un cliente reale.</q><span data-k="r3">Nome · Ruolo, Azienda</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="test" style="background:var(--blue2)"><div class="wrap quiz">
+  <div class="txt">
+    <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l2 2 3-3M4 14l2 2 3-3M12 7h8M12 15h8"/></svg><span data-k="q0">Test gratuito · 1 minuto</span></span>
+    <h2 data-k="q1">Il tuo sito ha bisogno di un redesign?</h2>
+    <p class="lead" data-k="q2">Cinque domande veloci. Scopri se il tuo sito aiuta la tua azienda o la sta frenando.</p>
+  </div>
+  <div class="qcard" id="quiz" aria-live="polite"></div>
+</div></section>
+
+<section class="band dark" id="contatti"><div class="wrap contact">
+  <div class="txt">
+    <span class="tag" style="color:#8EA6FF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-k="ct0">Contatti</span></span>
+    <h2 data-k="ct1">Hai un progetto in mente? Parliamone.</h2>
+    <p class="lead" data-k="ct2">Rispondo entro un giorno lavorativo. La prima consulenza è gratuita.</p>
+    <div class="crow">
+      <div class="ch">
+        <a href="https://wa.me/393917985610" rel="noopener" data-wa><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3z"/></svg><span data-k="wam">Scrivimi su WhatsApp</span></a>
+        <a href="mailto:luba28shumakova@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>luba28shumakova@gmail.com</span></a>
+        <a href="https://www.behance.net/liubovshumakova" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.2 11.4c.9-.4 1.4-1.1 1.4-2.1C9.6 7.4 8.2 6.6 6.4 6.6H2v10.8h4.5c2 0 3.7-.9 3.7-3.1 0-1.4-.7-2.5-2-2.9zM4.3 8.4h1.9c.7 0 1.4.2 1.4 1.1 0 .8-.5 1.1-1.3 1.1h-2zm2.1 7.2H4.3v-3h2.2c.9 0 1.5.4 1.5 1.4s-.7 1.6-1.6 1.6zM15.5 7.2h4.4v1.1h-4.4zM17.8 10c-2.4 0-4 1.8-4 4.1 0 2.4 1.5 4 4 4 1.9 0 3.1-.8 3.7-2.6h-1.9c-.2.6-1 1-1.7 1-1.2 0-1.9-.7-1.9-2h5.6c.1-2.6-1.3-4.5-3.8-4.5zm-1.8 3.2c.1-1 .7-1.7 1.8-1.7s1.6.6 1.7 1.7z"/></svg><span>Behance</span></a>
+      </div>
+      <svg class="lduck" viewBox="0 0 215 273" aria-hidden="true"><use href="#dl"/></svg>
+    </div>
+  </div>
+  <form id="f" novalidate>
+    <div class="frow">
+    <label><span data-k="l1">Nome o azienda</span><input name="name" id="i-name" required autocomplete="name"></label>
+    <label><span data-k="l2">E-mail o telefono</span><input name="contact" id="i-contact" required autocomplete="email"></label>
+    </div>
+    <label><span data-k="l3">Di cosa hai bisogno?</span><select name="service" id="i-service">
+      <option data-k="o1">Sito web o landing page</option><option data-k="o2">UI di app o piattaforma</option><option data-k="o3">Logo e brand identity</option><option data-k="o4">SEO</option><option data-k="o5">Collaborazione con agenzia</option></select></label>
+    <label><span data-k="l4">Raccontami il progetto</span><textarea name="msg" id="i-msg" rows="3"></textarea></label>
+    <input type="text" name="website" id="i-hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+    <label class="cons"><input type="checkbox" id="i-cons" name="consent" required><span data-k="cs" data-html>Acconsento al trattamento dei miei dati personali per ricevere una risposta alla mia richiesta, ai sensi del Regolamento UE 2016/679 (GDPR). <button type="button" class="plink">Leggi l’informativa privacy</button></span></label>
+    <p class="cerr" id="cerr" data-k="ce" hidden>Per inviare la richiesta serve il tuo consenso al trattamento dei dati.</p>
+    <button class="btn" type="submit" data-k="send">Invia richiesta</button>
+    <div class="ok" id="ok" role="status"><svg class="okduck" viewBox="0 0 100 69"><use href="#duck"/></svg><span data-k="okt">Grazie! Ho ricevuto la tua richiesta: ti rispondo entro un giorno lavorativo.</span></div>
+  </form>
+</div></section>
+
+<footer><span>© 2026 Liubov Shumakova · Web &amp; Brand Design</span><a href="#top" id="fml" class="fml" data-k="fm">Come è fatto questo sito</a><span data-k="ft">Base a Vicenza · lavoro in tutta Italia e all’estero</span></footer>
+
+<div class="lbx" id="lbx" role="dialog" aria-label="Certificato"><figure style="margin:0;display:grid;gap:12px;justify-items:center"><img id="lbi" alt=""><video id="lbvid" controls playsinline muted loop style="display:none"></video><a id="lbv" class="btn" href="#" rel="noopener" style="background:#fff;color:#0E0F12;border-color:#fff" data-k="ver">Verifica su Coursera</a></figure><button id="lbc" aria-label="Chiudi">✕</button></div>
+<div class="cols" aria-hidden="true"><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="sel" id="sel"><b></b></div>
+<div class="tok" aria-hidden="true">
+  <h4 data-k="tk">Stili del progetto</h4>
+  <div class="row"><i style="background:#24212F"></i>Ink<span>#24212F</span></div>
+  <div class="row"><i style="background:#1E1C29"></i>Night<span>#1E1C29</span></div>
+  <div class="row"><i style="background:#2F5BFF"></i>Blue<span>#2F5BFF</span></div>
+  <div class="row"><i style="background:#FF5C39"></i>Coral<span>#FF5C39</span></div>
+  <div class="row"><i style="background:#8E93CC"></i>Duck hat<span>#8E93CC</span></div>
+  <div class="row">Geist 600 · H1<span>60 / 62</span></div>
+  <div class="row">Grid<span>12 col · 24 gap</span></div>
+</div>
+<button class="fmt" id="fmt" aria-pressed="false"><span class="sw"></span><span data-k="fmx">Esci dalla vista tecnica</span></button>
+<div class="chat" id="chat" role="dialog" aria-label="Chat">
+  <div class="chh"><svg viewBox="0 0 100 69"><use href="#duck"/></svg><div><b data-k="ch1">Chatbot</b><small data-k="ch2">Risponde subito</small></div><button id="chx" aria-label="Chiudi">✕</button></div>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <form class="chin" id="chin"><input id="chq" autocomplete="off" placeholder="Scrivi una domanda…" data-kp="chp"><button aria-label="Invia"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M3 11.5 21 3l-8.5 18-2-7.5z" fill="currentColor"/></svg></button></form>
+</div>
+<button class="totop" id="totop" aria-label="Torna su" title="Torna su"><svg viewBox="0 0 20 12" width="16" height="10"><path d="M2 10l8-8 8 8" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="buddy"><div class="bub" id="bub" role="status"></div>
+  <button class="dk" id="dk" aria-label="Duck"><svg viewBox="0 0 100 69"><image href="duck.png" width="100" height="69"/><circle cx="32.24" cy="42.9" r="2.9" fill="#DCD5CF"/><circle cx="72.25" cy="43.74" r="2.9" fill="#DCD5CF"/><g id="pp" fill="#4A3012"><circle cx="32.24" cy="42.9" r="2.35"/><circle cx="72.25" cy="43.74" r="2.35"/></g></svg></button>
+</div>
+<script>
+{
+const EN={i0:"Projects",i1:"Recent work and ideas for your business",i2:"A recently completed real project and two concept sites with made-up brands, to show different styles.",tg0:"Prototypes",tg1:"Components",tg2:"Catalogues",tg3:"Print",tg4:"Content",cvn:"Concept project",i3:"Open site ↗",i4:"Café · bold, graphic style",i5:"Hair salon · light, elegant style",i6:"Open site ↗",i7:"Concept projects: names, photos and prices are examples.",i8:"Want a site like this? Let’s talk",n1:"Services",n2:"Work",n3:"About",n4:"Contact",h0:"SKIO Macchine",h0x:" · redesign & rebranding",h0n:"Latest project",
+h1:"Websites and branding that bring <em>clients</em> to your business.",
+h2:"Showcase websites, landing pages, logos and catalogues for companies, professionals and local businesses. Built from scratch or refreshed: modern, fast and made to be found on Google and by AI.",
+b1:"See my work",b2:"Let’s talk about your project",s2:"UI, graphics and motion",s3:"working languages",
+sv0:"Services",sv1:"What I can do for your business",
+a1:"Websites & landing pages",a2:"Showcase websites, landing pages for campaigns and products, redesigns of existing sites. Every page guides visitors to act: call, write, book.",
+b1h:"App & platform UI",b2h:"Clear interfaces for apps and web services: user flows, clickable prototypes and a design system ready for development.",
+c1:"Brand identity & graphics",c2:"A new logo or a rebrand, and one consistent look everywhere: catalogues, business cards, calendars, print and merchandise.",
+d1:"SEO & GEO",d2:"Structure and copy built to get you found on Google and cited in AI answers from ChatGPT, Gemini and Perplexity.",
+po:"View the project",pc:"Close",lr:"Real project",lr2:"Real project",lc:"Concept",lc2:"Concept",ls:"Complete rebrand · website, catalogue, logo",lo:"Open ↗",cs:"I agree to the processing of my personal data in order to receive a reply to my request, under EU Regulation 2016/679 (GDPR). <button type=\"button\" class=\"plink\">Read the privacy notice</button>",ce:"To send your request, please give your consent to data processing.",pvh:"Privacy notice",pvb:"<p><b>Data controller:</b> Liubov Shumakova, Vicenza (Italy) · luba28shumakova@gmail.com</p><ul><li><b>Data collected:</b> name or company, e-mail or phone and the message you write in the form.</li><li><b>Purpose:</b> to reply to your request and, if you wish, send you a quote.</li><li><b>Legal basis:</b> your consent and pre-contractual steps taken at your request (art. 6.1 a, b GDPR).</li><li><b>Retention:</b> as long as needed to handle your request and no longer than 24 months.</li><li><b>Tools:</b> requests are stored in a Google Sheet (Google Ireland Ltd.). Your data is never sold or used for advertising.</li><li><b>Your rights:</b> you can ask for access, correction or deletion, or withdraw consent by writing to the address above, and lodge a complaint with the Italian Data Protection Authority (Garante).</li></ul>",cv1:"Website",cv2:"Catalogue · 16 pages",p0:"Latest completed project",p1:"SKIO Macchine — complete rebrand",p2:"The problem",p3:"New logo, a redesign of every page of the website, a 16-page catalogue and business cards for a CNC machine dealer.",
+p4:"Logo",p5:"Website",t1:"Home",t2:"Product range",t3:"Product page",t4:"About page",t5:"All devices",drag:"Drag to compare",k0:"Printed catalogue",k1:"The catalogue: before and after",k3:"Cover",k4:"Our brands",k5:"Our company",k6:"Product sheet",k7:"Used machines",k8:"Back cover",f4:"The new website on desktop, tablet and smartphone",
+p6:"Catalogue",p7:"Business cards",pn:"Draft: copy and images to be replaced with real project materials.",
+live:"Visit skio.net",f1:"Drag to compare the website before and after the redesign",f2:"Product catalogue",f3:"Business cards and mouse pad",
+c0:"Concept",cc1:"Concepts & micro-interactions",cc2:"Personal projects in Figma: interface animations, transitions and the details that make a site feel alive. Tap a video to pause it, or open it full screen.",v1:"Website · animated hero",v2:"Mobile app · onboarding",v3:"Skincare e-commerce · intro and products",v4:"Fingerprint login · concept",wam:"Message me on WhatsApp",sv8:"Development",sv9:"Showcase sites",v5:"Redesign of the app login with fingerprint · animated concept presentation",v6:"Motion typography · After Effects",lt0:"Case study · Concept",id0:"Ideas for your business",id1:"A tailor-made showcase website for every kind of business",id2:"Three concept projects for sample brands: a nail studio, a café and a hair salon. They are real websites: scroll them here or open them on your phone.",id3:"Nail studio",id4:"Scandinavian café",id5:"Salon",id6:"Open the site ↗",id7:"Concept projects with sample brands and content, created to show what I can build for your business.",id8:"Want a site like this? Let’s talk",lt1:"Lucky Tail: from an animated logo to a responsive website",lt2:"A personal project for a dog-walking service in Luxembourg. I did it all: UX research, user journeys, logo and animated mascot, design system and interfaces for smartphone, tablet and desktop.",lt3:"Research",lt4:"An analysis of the dog-walking market in Luxembourg and of owners’ needs: trust, transparency and their dog’s safety.",lt5:"Brand",lt6:"The dachshund in the logo is hand-drawn in Illustrator and animated in After Effects.",lt7:"Product",lt8:"Booking, dog profile, payment, real-time walk tracking, a blog and dog-walker sign-up.",lt9:"See the full case on Behance",lt10:"One design for smartphone, tablet and laptop",lt11:"The homepage in three responsive versions",lk1:"Booking a walk",lk2:"Owner and dog profile",lk3:"Payment method",lk4:"Walk tracking",lk5:"Blog",lk6:"Become a dog walker",cc3:"Open on Behance",
+w0:"How I work",w1:"A clear process, from first call to a live website",w2:"Step 1",w3:"Analysis",w4:"I study the company, its clients, competitors and current website.",
+w5:"Step 2",w6:"Wireframes",w7:"I define pages, content and the user journey.",w8:"Step 3",w9:"Figma interface",w10:"I design desktop and mobile screens with shared review rounds.",
+w11:"Step 4",w12:"Site goes live",w13:"I build and publish the site, or hand off the files and support your developer.",
+ph:"Your photo goes here",ab0:"About",ab1:"Hi, I’m Liubov",
+ab2:"I’m a web and brand designer based in Vicenza. For over 4 years I’ve designed responsive websites, redesigns and visual identities for companies and local businesses. I combine aesthetics and strategy: every design choice helps customers find you, understand you and choose you. I also handle SEO and GEO and take your brand into print, from catalogues to business cards. I work directly with businesses and with agencies, in Italian, English and Russian.",
+ab3:"Certifications",ce1:"Course name",see:"View",ver:"Verify on Coursera",cv:"Download CV (PDF)",r0:"Testimonials",r1:"What clients say",r2:"A real client review will go here.",r3:"Name · Role, Company",
+ct0:"Contact",ct1:"Got a project in mind? Let’s talk.",ct2:"I reply within one working day. The first consultation is free.",
+l1:"Name or company",l2:"E-mail or phone",l3:"What do you need?",l4:"Tell me about the project",o1:"Website or landing page",o2:"App or platform UI",o3:"Logo and brand identity",o4:"SEO",o5:"Agency collaboration",
+send:"Send request",okt:"Thank you! I’ve got your request and will reply within one working day.",ft:"Based in Vicenza · working across Italy and abroad",cl:"Client",bef:"Before",aft:"After",
+q0:"Free test · 1 minute",q1:"Does your website need a redesign?",q2:"Five quick questions. Find out whether your website helps your business or holds it back.",tk:"Project styles",fm:"How this site is built",fmx:"Exit technical view",ch1:"Chatbot",ch2:"Answers right away",chp:"Write a question…"};
+
+let L='it';
+const T={it:{q:["Il sito è stato rifatto più di 3 anni fa?","Da smartphone è scomodo da usare?","Esiti un po’ prima di mandare il link a un cliente?","Logo, catalogo e sito sembrano di tre aziende diverse?","Dal sito arrivano poche richieste di contatto?"],
+ y:"Sì",n:"No",of:(i,t)=>`Domanda ${i} di ${t}`,
+ r:[["Il tuo sito è in buona forma","Bastano piccoli ritocchi. Se vuoi, ti mando un controllo veloce gratuito."],["È il momento di un rinfresco","Il sito funziona, ma frena l’immagine dell’azienda. Un redesign mirato può fare la differenza."],["Il sito ti sta facendo perdere clienti","Un redesign completo lo trasformerà in uno strumento di vendita. Parliamone."]],
+ cta:"Richiedi l’analisi gratuita",again:"Rifai il test",msg:"Risultato del test",
+ hi:"Ciao! Hai una domanda sul tuo sito? <b>Chiedi a me</b>",tap:"",cta2:"Ottima idea!",thx:"Grazie! Qua qua!",qq:"Qua qua! <b>Clicca qui</b> per farmi una domanda",fmOn:"Ecco come è costruito il sito: griglia, componenti e misure."},
+en:{q:["Was your website last redesigned more than 3 years ago?","Is it awkward to use on a smartphone?","Do you hesitate before sending the link to a client?","Do your logo, catalogue and website look like three different companies?","Does the website bring in few contact requests?"],
+ y:"Yes",n:"No",of:(i,t)=>`Question ${i} of ${t}`,
+ r:[["Your website is in good shape","A few touch-ups will do. If you like, I’ll send you a quick free check."],["Time for a refresh","The site works, but it holds back your company’s image. A focused redesign can make the difference."],["Your website is costing you clients","A full redesign will turn it into a sales tool. Let’s talk."]],
+ cta:"Get a free review",again:"Retake the test",msg:"Test result",
+ hi:"Hi! Got a question about your website? <b>Ask me</b>",tap:"",cta2:"Great idea!",thx:"Thank you! Quack!",qq:"Quack! <b>Click me</b> to ask a question",fmOn:"This is how the site is built: grid, components and sizes."}};
+/* quiz */
+const qz=document.getElementById('quiz');let qi=0,qy=0;
+const quiz=()=>{const t=T[L],n=t.q.length;
+  if(qi<n){qz.innerHTML=`<div class="qbar"><i style="width:${qi/n*100}%"></i></div><span class="qn">${t.of(qi+1,n)}</span><p class="qq">${t.q[qi]}</p><div class="qa"><button class="btn" data-a="1">${t.y}</button><button class="btn ghost" data-a="0">${t.n}</button></div>`}
+  else{const r=t.r[qy<2?0:qy<4?1:2];qz.innerHTML=`<div class="qbar"><i style="width:100%"></i></div><div class="qres"><b>${qy}/${n}</b><h3>${r[0]}</h3><p>${r[1]}</p></div><div class="qa"><button class="btn" data-a="go">${t.cta}</button><button class="btn ghost" data-a="re">${t.again}</button></div>`}};
+qz.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,t=T[L];
+  if(a==='re'){qi=qy=0}else if(a==='go'){const r=t.r[qy<2?0:qy<4?1:2];document.getElementById('i-service').selectedIndex=0;document.getElementById('i-msg').value=`${t.msg}: ${qy}/5 — ${r[0]}`;document.getElementById('contatti').scrollIntoView({behavior:'smooth'});return}
+  else{qy+=+a;qi++}quiz()});
+/* before/after */
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+{const o=document.getElementById('cxo'),card=document.querySelector('.cpv.skio'),x=document.getElementById('cxx');let last=null;
+ const open=v=>{last=document.activeElement;o.hidden=false;document.documentElement.style.overflow='hidden';const b=o.querySelector('.seg button[data-v="'+v+'"]');requestAnimationFrame(()=>{o.classList.add('on');b&&b.click();dispatchEvent(new Event('resize'))});x.focus()};
+ const close=()=>{o.classList.remove('on');document.documentElement.style.overflow='';setTimeout(()=>o.hidden=true,300);last&&last.focus&&last.focus()};
+ card.addEventListener('click',e=>{const t=e.target.closest('.ctags button');open(t?t.dataset.v:'0')});
+ card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open('0')}});
+ x.addEventListener('click',close);o.addEventListener('click',e=>{if(e.target===o)close()});addEventListener('keydown',e=>{if(e.key==='Escape'&&!o.hidden)close()});}
+/* SKIO: sito / catalogo switch */
+{const cv=document.querySelector('.cview');if(cv){const sb=[...cv.querySelectorAll('.seg button')],bg=cv.querySelector('.segbg'),win=cv.querySelector('.cvwin'),tr=cv.querySelector('.cvtrack'),ps=[...cv.querySelectorAll('.cvp')];let cur=0;
+ const fit=()=>{win.style.height=ps[cur].offsetHeight+'px';const b=sb[cur];bg.style.width=b.offsetWidth+'px';bg.style.transform=`translateX(${b.offsetLeft}px)`};
+ const go=i=>{cur=i;tr.style.transform=`translateX(${-i*100}%)`;sb.forEach((b,j)=>b.setAttribute('aria-selected',j===i));ps.forEach((p,j)=>p.setAttribute('aria-hidden',j!==i));fit()};
+ sb.forEach((b,i)=>b.addEventListener('click',()=>go(i)));
+ new ResizeObserver(fit).observe(ps[0]);new ResizeObserver(fit).observe(ps[1]);addEventListener('resize',fit);
+ document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setTimeout(fit,50)));
+ cv.addEventListener('keydown',e=>{if(e.target.closest('.seg')&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){go(e.key==='ArrowRight'?1:0);sb[cur].focus()}});fit()}}
+document.querySelectorAll('.baw').forEach(w=>{const ba=w.querySelector('.ba'),bar=ba.querySelector('input'),bb=ba.querySelector('.bb'),aa=ba.querySelector('.after'),dir=w.dataset.dir;
+  let demo=0,touched=false,vis=false,tm=0;
+  const setX=v=>{bar.value=v;ba.style.setProperty('--x',v+'%')};
+  const stop=()=>{touched=true;cancelAnimationFrame(demo);clearTimeout(tm);ba.classList.remove('hint','demo')};
+  bar.addEventListener('input',()=>{if(!touched)stop();ba.style.setProperty('--x',bar.value+'%')});
+  bar.addEventListener('pointerdown',()=>{if(!touched)stop()});
+  const sweep=()=>{if(touched||RM||!vis)return;ba.classList.add('demo');const t0=performance.now(),D=2400;
+    const step=t=>{if(touched)return;const k=Math.min(1,(t-t0)/D);setX(50-Math.sin(k*Math.PI*2)*14);if(k<1)demo=requestAnimationFrame(step);else{setX(50);ba.classList.remove('demo');tm=setTimeout(sweep,6000)}};demo=requestAnimationFrame(step)};
+  new IntersectionObserver(es=>es.forEach(en=>{vis=en.isIntersecting;clearTimeout(tm);if(vis&&!touched)tm=setTimeout(sweep,500)}),{threshold:.6}).observe(ba);
+  ba.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=ba.getBoundingClientRect(),hx=r.left+r.width*bar.value/100;ba.classList.toggle('near',Math.abs(e.clientX-hx)<60)});
+  ba.addEventListener('pointerleave',()=>ba.classList.remove('near'));
+  const tabs=[...w.querySelectorAll('.batabs button')];
+  tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-selected',x===b));const k=b.dataset.p,one=b.dataset.single;ba.classList.toggle('single',!!one);if(one){aa.src=one;return}bb.src=`${dir}/${k}-before.jpg`;aa.src=`${dir}/${k}-after.jpg`}));
+  tabs.slice(1).forEach(b=>{if(b.dataset.single){new Image().src=b.dataset.single;return}['before','after'].forEach(v=>{const i=new Image();i.src=`${dir}/${b.dataset.p}-${v}.jpg`})});
+});
+/* duck */
+const dk=document.getElementById('dk'),pp=document.getElementById('pp'),bub=document.getElementById('bub');let bt;
+const say=(h,ms=4500)=>{bub.innerHTML=h;bub.classList.add('on');clearTimeout(bt);bt=setTimeout(()=>bub.classList.remove('on'),ms)};
+const anim=c=>{dk.classList.remove('wig','jmp');void dk.offsetWidth;dk.classList.add(c)};
+const quack=()=>{dk.classList.remove('quack');void dk.getBoundingClientRect();dk.classList.add('quack')};
+dk.addEventListener('animationend',e=>{if(e.animationName==='hop')dk.classList.remove('quack')});
+dk.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){quack();if(!chat.classList.contains('on'))say(T[L].qq,3500)}});
+const look=(x,y)=>{const r=dk.getBoundingClientRect(),dx=x-(r.left+r.width/2),dy=y-(r.top+r.height*.6),d=Math.hypot(dx,dy)||1,m=Math.min(1.3,d/60);pp.setAttribute('transform',`translate(${dx/d*m} ${dy/d*m})`)};
+addEventListener('pointermove',e=>look(e.clientX,e.clientY),{passive:true});
+addEventListener('touchstart',e=>{const t=e.touches[0];if(t)look(t.clientX,t.clientY)},{passive:true});
+dk.addEventListener('click',()=>{anim('wig');quack();chat.classList.contains('on')?closeChat():openChat()});
+bub.addEventListener('click',e=>{if(!e.target.closest('a'))openChat()});
+document.querySelectorAll('a[href="#contatti"]').forEach(a=>a.addEventListener('pointerenter',()=>{anim('wig');say(T[L].cta2,1800)}));
+{const hello=()=>{if(!chat.classList.contains('on')){quack();say(T[L].hi,7000)}};if(innerWidth>820)setTimeout(hello,3000);else{const h=document.querySelector('.hero'),f=()=>{if(h.getBoundingClientRect().bottom<innerHeight*.35){removeEventListener('scroll',f);setTimeout(hello,600)}};addEventListener('scroll',f,{passive:true})}}
+/* periodic nudges */
+{const NUD={it:['Hai qualche domanda? Sono qui!','Facciamo due chiacchiere?','Vuoi sapere quanto costa un sito? <b>Chiedimelo</b>','Vuoi vedere <a href="#" class="fmgo"><b>come è fatto questo sito</b></a>?','Curioso di come lavora Liubov? <b>Chiedi a me</b>'],en:['Got a question? I’m here!','Fancy a quick chat?','Want to know what a website costs? <b>Ask me</b>','Want to see <a href="#" class="fmgo"><b>how this site is built</b></a>?','Curious how Liubov works? <b>Ask me</b>']};
+ let n=0,opened=false,last=Date.now();
+ ['pointermove','keydown','scroll','touchstart'].forEach(ev=>addEventListener(ev,()=>{last=Date.now()},{passive:true}));
+ dk.addEventListener('click',()=>{opened=true});
+ const tick=()=>{if(opened||n>=4)return;const busy=chat.classList.contains('on')||bub.classList.contains('on')||document.hidden||document.documentElement.classList.contains('fm');
+   if(!busy){quack();say(NUD[L][n%NUD[L].length],5000);n++}setTimeout(tick,45000)};
+ setTimeout(tick,40000);}
+/* theme */
+const root0=document.documentElement;
+const thm=(t,save)=>{root0.dataset.mode=t;document.querySelector('meta[name=theme-color]').content=t==='dark'?'#121119':'#ffffff';if(save)try{localStorage.setItem('theme',t)}catch(e){}};
+let st=null;try{st=localStorage.getItem('theme')}catch(e){}
+thm(st||root0.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+document.getElementById('thm').addEventListener('click',()=>{const t=root0.dataset.mode==='dark'?'light':'dark';thm(t,1);try{say(t==='dark'?(L==='en'?'Good night! Zzz…':'Buonanotte! Zzz…'):(L==='en'?'Good morning!':'Buongiorno!'),1800)}catch(e){}});
+
+/* certificate lightbox */
+const lbx=document.getElementById('lbx'),lbi=document.getElementById('lbi');
+document.querySelectorAll('.cert[data-img]').forEach(c=>c.addEventListener('click',()=>{lbi.style.display='';lbi.src=c.dataset.img;lbi.alt=c.querySelector('span').firstChild.nodeValue;const v=document.getElementById('lbv');if(c.dataset.verify){v.href=c.dataset.verify;v.style.display=''}else v.style.display='none';lbx.classList.add('on')}));
+const lbvid=document.getElementById('lbvid');
+const closeLb=()=>{lbx.classList.remove('on');lbvid.pause();lbvid.removeAttribute('src');lbvid.load();lbvid.style.display='none';lbi.style.display=''};
+lbx.addEventListener('click',e=>{if(e.target!==lbi&&e.target!==lbvid&&!e.target.closest('#lbv'))closeLb()});
+
+/* nav pill */
+{const nav=document.querySelector('.links'),pill=nav.querySelector('.pill'),as=[...nav.querySelectorAll('a')];let act=null,hov=null;
+ const place=a=>{if(!a){pill.style.opacity=0;return}pill.style.opacity=1;pill.style.width=a.offsetWidth+'px';pill.style.transform=`translateX(${a.offsetLeft}px)`};
+ as.forEach(a=>a.addEventListener('pointerenter',()=>{hov=a;place(a)}));
+ nav.addEventListener('pointerleave',()=>{hov=null;place(act)});
+ const secs=as.map(a=>document.querySelector(a.getAttribute('href')));
+ const spy=()=>{const y=innerHeight*.4,bottom=innerHeight+scrollY>=document.documentElement.scrollHeight-4;let i=-1;secs.forEach((x,k)=>{if(x&&x.getBoundingClientRect().top<=y)i=k});if(bottom)i=secs.length-1;const n=i<0?null:as[i];if(n!==act){act=n;as.forEach(x=>x.classList.toggle('on',x===act));if(!hov)place(act)}};
+ addEventListener('scroll',()=>requestAnimationFrame(spy),{passive:true});spy();
+ addEventListener('resize',()=>place(hov||act));
+ new MutationObserver(()=>place(hov||act)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});}
+
+/* whatsapp prefilled text */
+const WA=()=>'https://wa.me/393917985610?text='+encodeURIComponent(L==='en'?'Hi Liubov, I saw your website and I’d like to talk about a project.':'Ciao Liubov, ho visto il tuo sito e vorrei parlarti di un progetto.');
+const waSync=()=>document.querySelectorAll('[data-wa]').forEach(a=>a.href=WA());
+new MutationObserver(waSync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-wa]');if(a)a.href=WA()},true);
+waSync();
+/* back to top */
+{const tt=document.getElementById('totop');addEventListener('scroll',()=>tt.classList.toggle('on',scrollY>innerHeight*.9),{passive:true});tt.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));}
+/* concept ideas */
+{const o=document.getElementById('cvo'),fr=document.getElementById('cvof'),t=document.getElementById('cvot'),x=document.getElementById('cvox');let last=null;
+ const close=()=>{o.classList.remove('on');document.documentElement.style.overflow='';setTimeout(()=>{o.hidden=true;fr.src='about:blank'},300);last&&last.focus()};
+ document.querySelectorAll('a.cpv').forEach(c=>c.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();last=c;t.textContent=c.querySelector('.smeta b').textContent;fr.src=c.getAttribute('href');o.hidden=false;document.documentElement.style.overflow='hidden';requestAnimationFrame(()=>o.classList.add('on'));x.focus()}));
+ x.addEventListener('click',close);o.addEventListener('click',e=>{if(e.target===o)close()});addEventListener('keydown',e=>{if(e.key==='Escape'&&!o.hidden)close()});addEventListener('message',e=>{if(e.data==='closeConcept'&&!o.hidden)close()});}
+{document.querySelectorAll('a.cpv').forEach(c=>{const v=c.querySelector('.sview'),im=v.querySelector('img');c.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse')return;const d=Math.max(0,im.offsetHeight-v.offsetHeight);im.style.transitionDuration=Math.max(2,d/260)+'s';im.style.transform=`translateY(${-d}px)`});c.addEventListener('pointerleave',()=>{im.style.transitionDuration='.9s';im.style.transform=''})})}
+/* carousels */
+const vids=[...document.querySelectorAll('.vw video')];
+document.querySelectorAll('.car').forEach(car=>{const track=car.querySelector('.track'),slides=[...track.children],dots=car.querySelector('.dots'),prev=car.querySelector('.prev'),next=car.querySelector('.next');
+ let cur=0,vis=false;
+ const sync=()=>slides.forEach((sl,i)=>{const v=sl.querySelector('video');if(!v)return;const w=v.parentElement;if(i===cur&&vis&&!w.classList.contains('paused')){if(v.preload==='none')v.preload='auto';v.play().catch(()=>w.classList.add('paused'))}else v.pause()});
+ dots.innerHTML=slides.map((_,i)=>`<button aria-label="${i+1}"></button>`).join('');const dbs=[...dots.children];
+ const mark=()=>{dbs.forEach((d,i)=>d.setAttribute('aria-current',i===cur));prev.disabled=cur===0;next.disabled=cur===slides.length-1;sync()};
+ const go=i=>{i=Math.max(0,Math.min(slides.length-1,i));track.scrollTo({left:slides[i].offsetLeft-track.offsetLeft,behavior:'smooth'})};
+ prev.addEventListener('click',()=>go(cur-1));next.addEventListener('click',()=>go(cur+1));dbs.forEach((d,i)=>d.addEventListener('click',()=>go(i)));
+ track.addEventListener('scroll',()=>{const i=Math.round(track.scrollLeft/track.clientWidth);if(i!==cur){cur=i;mark()}},{passive:true});
+ track.tabIndex=0;track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+ new IntersectionObserver(es=>es.forEach(en=>{vis=en.isIntersecting;sync()}),{threshold:.3}).observe(track);
+ mark()});
+vids.forEach(v=>{const w=v.parentElement;
+  w.addEventListener('click',e=>{if(e.target.closest('.xp'))return;if(v.paused){v.play();w.classList.remove('paused')}else{v.pause();w.classList.add('paused')}});
+  w.querySelector('.xp').addEventListener('click',()=>{v.pause();lbi.style.display='none';document.getElementById('lbv').style.display='none';lbvid.src=v.currentSrc||v.src;lbvid.style.display='block';lbx.classList.add('on');lbvid.currentTime=v.currentTime;lbvid.play().catch(()=>{})})});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)vids.forEach(v=>v.parentElement.classList.add('paused'));
+addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
+/* chat bot */
+const KB={it:{hello:"Ciao! Sono il chatbot di Liubov. Rispondo alle domande più frequenti. Cosa vuoi sapere?",
+ chips:[["price","Quanto costa?"],["time","Quanto tempo serve?"],["how","Come lavori?"],["dev","Fai anche lo sviluppo?"],["seo","Ti occupi anche della SEO?"],["agency","Disponibile per agenzie?"],["site","Come è fatto questo sito?"],["contact","Parlare con Liubov"]],
+ a:{price:"Ogni progetto è diverso. Dopo una breve call gratuita ricevi un preventivo chiaro e senza sorprese. <a href=\"#contatti\">Richiedi il preventivo</a>",
+ site:"Questo sito l’ha progettato e sviluppato Liubov. Vuoi vedere la sua struttura come in Figma, con griglie, colori e caratteri? <a href=\"#\" class=\"fmgo\">Mostrami la vista tecnica →</a>",
+ time:"Un redesign di un sito aziendale richiede di solito 3–6 settimane, in base al numero di pagine. Un logo circa 2 settimane.",
+ how:"Quattro tappe: analisi del sito e dei concorrenti, struttura (wireframe), interfaccia in Figma con revisioni insieme, consegna dei file allo sviluppatore.",
+ dev:"Realizzo siti vetrina e landing page moderni e veloci, come questo, e posso modificare o aggiornare singole pagine di un sito esistente. Per progetti più complessi ti consiglio la soluzione migliore. <a href=\"#contatti\">Raccontami il progetto</a>",
+ seo:"Sì, e non solo per Google. Lavoro su SEO e GEO (Generative Engine Optimization): oggi molti clienti cercano con l’intelligenza artificiale, quindi struttura, testi e dati del sito sono pensati perché la tua azienda venga trovata su Google e citata nelle risposte di ChatGPT, Gemini, Perplexity e delle AI Overview di Google. Ci penso fin dal primo wireframe.",
+ brand:"Certo: logo, rebranding e tutti i materiali — cataloghi, biglietti da visita, gadget. Come ho fatto per SKIO. <a href=\"#progetti\">Vedi il progetto</a>",
+ remote:"Sono a Vicenza. Lavoro con aziende in tutta Italia e all’estero, anche completamente da remoto. In italiano, inglese o russo.",
+ agency:"Sì, collaboro con agenzie come designer esterna per siti, UI e grafica. <a href=\"#contatti\">Scrivimi</a>.",
+ contact:"Perfetto! Lascia i tuoi dati nel modulo: Liubov ti risponde entro un giorno lavorativo. <a href=\"#contatti\">Vai al modulo</a> oppure <a href=\"https://wa.me/393917985610\" data-wa rel=\"noopener\">scrivi su WhatsApp</a>",
+ thanks:"Figurati! Quack!",
+ none:"Bella domanda! Su questo ti risponde meglio Liubov in persona. <a href=\"#contatti\">Scrivile qui</a>"}},
+en:{hello:"Hi! I’m Liubov’s chatbot. I answer the most common questions. What would you like to know?",
+ chips:[["price","How much does it cost?"],["time","How long does it take?"],["how","How do you work?"],["dev","Do you also develop?"],["seo","Do you also do SEO?"],["agency","Open to agency work?"],["site","How is this site built?"],["contact","Talk to Liubov"]],
+ a:{price:"Every project is different. After a short free call you get a clear quote with no surprises. <a href=\"#contatti\">Ask for a quote</a>",
+ site:"Liubov designed and built this website. Want to see its structure like in Figma, with grids, colours and fonts? <a href=\"#\" class=\"fmgo\">Show me the technical view →</a>",
+ time:"A company website redesign usually takes 3–6 weeks, depending on the number of pages. A logo takes about 2 weeks.",
+ how:"Four steps: analysis of your site and competitors, structure (wireframes), Figma interface with shared reviews, handoff to the developer.",
+ dev:"I build modern, fast showcase websites and landing pages, like this one, and I can edit or update individual pages of an existing site. For more complex projects I’ll recommend the best solution. <a href=\"#contatti\">Tell me about your project</a>",
+ seo:"Yes, and not just for Google. I work on SEO and GEO (Generative Engine Optimization): more and more people search with AI, so your site’s structure, copy and data are built to get your company found on Google and cited in answers from ChatGPT, Gemini, Perplexity and Google’s AI Overviews. I plan for it from the first wireframe.",
+ brand:"Of course: logo, rebranding and all materials — catalogues, business cards, merchandise. Like I did for SKIO. <a href=\"#progetti\">See the project</a>",
+ remote:"I’m based in Vicenza. I work with companies across Italy and abroad, fully remote too. In Italian, English or Russian.",
+ agency:"Yes, I work with agencies as an external designer for websites, UI and graphics. <a href=\"#contatti\">Write to me</a>.",
+ contact:"Great! Leave your details in the form — Liubov replies within one working day. <a href=\"#contatti\">Go to the form</a> or <a href=\"https://wa.me/393917985610\" data-wa rel=\"noopener\">message her on WhatsApp</a>",
+ thanks:"You’re welcome! Quack!",
+ none:"Good question! Liubov can answer that better in person. <a href=\"#contatti\">Write to her here</a>"}}};
+const KW={price:/cost|prezz|quant|preventiv|budget|tariff|price|euro|€/,time:/temp|quando|settiman|giorn|durat|how long|time|week|deadline|veloc/,how:/come lavor|process|metod|how do you|step|fasi|tapp/,
+ dev:/svilupp|wordpress|codic|program|develop|code|webflow|shopify/,seo:/seo|geo\b|google|posizion|ranking|chatgpt|gemini|perplexity|intelligenza artificiale|\bai\b/,brand:/logo|brand|catalog|biglietti|stamp|print|card/,
+ agency:/agenzi|agency|job|hire|assun|cv|curricul/,remote:/remot|distanz|dove|vicenza|where|online|lingu|language|english|inglese/,
+ contact:/contatt|email|mail|whatsapp|telefon|chiam|call|parlare|talk|scriv|write|contact/,thanks:/grazie|thank|thx|^ciao|^hello|^hi\b/};
+const chat=document.getElementById('chat'),msgs=document.getElementById('msgs'),chips=document.getElementById('chips'),chin=document.getElementById('chin'),chq=document.getElementById('chq');
+const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const add=(h,who)=>{const d=document.createElement('div');d.className='m '+who;d.innerHTML=h;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight};
+const reply=k=>{const t=document.createElement('div');t.className='m b typing';t.innerHTML='<i></i><i></i><i></i>';msgs.appendChild(t);msgs.scrollTop=msgs.scrollHeight;
+  setTimeout(()=>{t.remove();add(KB[L].a[k],'b')},650)};
+const drawChips=()=>{chips.innerHTML=KB[L].chips.map(([k,t])=>`<button type="button" data-q="${k}">${t}</button>`).join('')};
+const openChat=()=>{bub.classList.remove('on');chat.classList.add('on');if(!msgs.children.length)add(KB[L].hello,'b');drawChips();if(matchMedia('(hover:hover)').matches)setTimeout(()=>chq.focus({preventScroll:true}),50)};
+const closeChat=()=>chat.classList.remove('on');
+chips.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;add(esc(b.textContent),'u');reply(b.dataset.q)});
+chin.addEventListener('submit',e=>{e.preventDefault();e.stopPropagation();const q=chq.value.trim();if(!q)return;chq.value='';add(esc(q),'u');const l=q.toLowerCase();
+  reply(Object.keys(KW).find(k=>KW[k].test(l))||'none')});
+msgs.addEventListener('click',e=>{if(e.target.closest('a[href^="#"]'))closeChat()});
+document.getElementById('chx').addEventListener('click',closeChat);
+addEventListener('keydown',e=>{if(e.key==='Escape')closeChat()});
+/* figma mode js */
+const C=[['.logo','Logo'],['h1','Heading / H1'],['.hero .btn','Button'],['.board','Frame / Hero',1],['.svc','Card / Service'],['.ba','Slider / Before–After',1],['.catrow','Section / Catalogue'],['.shot:not(.wide)','Card / Image',1],['.concept','Banner / Concept',1],['.scr','Video / Prototype',1],['.lk-hero','Video / Logo animation',1],['.browser','Frame / Live preview',1],['.proc>div','Card / Step'],['.cert','List item'],['.qcard','Quiz',1],['#f','Form / Contact',1],['.rev','Card / Review']];
+C.forEach(([q,n,i])=>document.querySelectorAll(q).forEach(el=>{el.dataset.c=n;if(i)el.dataset.in=''}));
+const fmt=document.getElementById('fmt'),sel=document.getElementById('sel'),root=document.documentElement;
+const pick=e=>{if(!root.classList.contains('fm'))return;const el=e.target.closest('[data-c],h1,h2,h3,p,.btn,input,textarea,select,figure,.svc li,.tools span');
+  if(!el||el.closest('.fmt,.tok,.buddy,.chat')){sel.classList.remove('on');return}const r=el.getBoundingClientRect();
+  Object.assign(sel.style,{left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px'});sel.firstChild.textContent=`${Math.round(r.width)} × ${Math.round(r.height)}`;sel.classList.add('on')};
+addEventListener('pointermove',pick,{passive:true});
+addEventListener('scroll',()=>sel.classList.remove('on'),{passive:true});
+addEventListener('click',e=>{if(root.classList.contains('fm')&&!e.target.closest('.fmt,.buddy,.chat,.lang,.links,.fml')){e.preventDefault();pick(e)}},true);
+fmt.addEventListener('click',()=>{const on=root.classList.toggle('fm');fmt.setAttribute('aria-pressed',on);sel.classList.remove('on');});
+document.getElementById('fml').addEventListener('click',e=>{e.preventDefault();root.classList.add('fm');fmt.setAttribute('aria-pressed',true);scrollTo({top:0})});
+addEventListener('click',e=>{if(e.target.closest('.fmgo')){e.preventDefault();e.stopPropagation();chat.classList.remove('on');bub.classList.remove('on');root.classList.add('fm');fmt.setAttribute('aria-pressed',true);scrollTo({top:0,behavior:'smooth'})}},true);
+const IT={};
+document.querySelectorAll('[data-k]').forEach(el=>{const k=el.dataset.k;if(!(k in IT))IT[k]=el.hasAttribute('data-html')?el.innerHTML:(el.childNodes[0]?.nodeValue??el.textContent)});
+const set=l=>{const d=l==='en'?EN:IT;
+  document.querySelectorAll('[data-k]').forEach(el=>{const v=d[el.dataset.k];if(v==null)return;if(el.hasAttribute('data-html')){el.innerHTML=v;return}const n=el.childNodes[0];if(n&&n.nodeType===3)n.nodeValue=v;else el.textContent=v});
+  document.documentElement.lang=l;L=l;quiz();document.querySelectorAll('[data-kp]').forEach(el=>el.placeholder=l==='en'?EN[el.dataset.kp]:'Scrivi una domanda…');if(typeof drawChips==='function')drawChips();
+  document.getElementById('it').setAttribute('aria-pressed',l==='it');document.getElementById('en').setAttribute('aria-pressed',l==='en');
+  try{localStorage.setItem('lang',l)}catch(e){}};
+document.getElementById('it').onclick=()=>set('it');document.getElementById('en').onclick=()=>set('en');
+let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+set(saved||((navigator.language||'it').startsWith('it')?'it':'en'));
+{const d=document.getElementById('pdlg');document.addEventListener('click',e=>{if(e.target.closest('.plink')){e.preventDefault();d.showModal()}});document.getElementById('pdx').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()});document.getElementById('i-cons').addEventListener('change',e=>{if(e.target.checked)document.getElementById('cerr').hidden=true})}
+/* ⚙️ Incolla qui l'URL dell'app web di Google Apps Script (vedi guida, passo 2) */
+const FORM_URL='';
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+  const n=document.getElementById('i-name'),c=document.getElementById('i-contact');
+  if(!n.value.trim()){n.focus();return}if(!c.value.trim()){c.focus();return}
+  const cs=document.getElementById('i-cons'),ce=document.getElementById('cerr');if(!cs.checked){ce.hidden=false;cs.focus();return}ce.hidden=true;
+  const fd=new URLSearchParams({name:n.value.trim(),contact:c.value.trim(),service:document.getElementById('i-service').value,message:document.getElementById('i-msg').value.trim(),consent:'si',lang:L,page:location.href,website:document.getElementById('i-hp').value});
+  if(FORM_URL)fetch(FORM_URL,{method:'POST',mode:'no-cors',body:fd}).catch(()=>{});
+  document.getElementById('ok').classList.add('on');e.target.reset();anim('jmp');quack();say(T[L].thx,3000)});
+}
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hair — Punto di Bellezza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--stone:#FBF1EF;--paper:#FFF9F8;--esp:#3B1E26;--mute:#8D6E74;--cu:#A8324F;--line:#F0D9DA;--sand:#F3DCDD;--rose:#F4D3D8;--rose2:#D9A3AE;--wine:#8E2C44;--wine2:#5E1A2C}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--stone);color:var(--esp);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+.serif{font-family:"Bodoni Moda",serif;font-weight:400}
+.k{font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--cu);font-weight:600}
+/* buttons: soft 3D, press on hover */
+.bt{position:relative;display:inline-flex;align-items:center;gap:12px;padding:15px 28px;border-radius:99px;border:0;background:var(--rose);color:var(--wine);font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;cursor:pointer;font-family:inherit;box-shadow:0 5px 0 var(--rose2),0 12px 22px -10px rgba(142,44,68,.45);transform:translateY(0);transition:transform .18s ease,box-shadow .18s ease,background .25s}
+.bt:hover{transform:translateY(4px);box-shadow:0 1px 0 var(--rose2),0 4px 10px -6px rgba(142,44,68,.45),inset 0 2px 6px rgba(142,44,68,.12)}
+.bt:active{transform:translateY(5px);box-shadow:0 0 0 var(--rose2),inset 0 3px 8px rgba(142,44,68,.2)}
+.bt.full{background:var(--wine);color:#FFF4F5;box-shadow:0 5px 0 var(--wine2),0 12px 22px -10px rgba(94,26,44,.6)}
+.bt.full:hover{box-shadow:0 1px 0 var(--wine2),0 4px 10px -6px rgba(94,26,44,.6),inset 0 2px 6px rgba(0,0,0,.18)}
+.bt svg{width:16px;height:16px}
+/* header */
+header{position:absolute;top:0;left:0;right:0;z-index:10}
+header .wrap{display:flex;align-items:center;gap:32px;padding-top:28px}
+.logo{margin-right:auto;line-height:1}
+.logo b{display:block;font-family:"Bodoni Moda",serif;font-weight:400;font-size:34px;letter-spacing:.14em}
+.logo small{display:block;font-size:9.5px;letter-spacing:.42em;text-transform:uppercase;color:var(--mute);margin-top:4px}
+.nav{display:flex;gap:30px;font-size:13px;letter-spacing:.06em}
+.nav a{position:relative;padding:4px 0}.nav a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .4s}.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+@media(max-width:860px){.nav{display:none}header .bt{display:none}}
+/* hero */
+.hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,64px);align-items:center;padding-top:130px;padding-bottom:60px}
+.hero h1{font-family:"Bodoni Moda",serif;font-weight:400;font-size:clamp(64px,10vw,164px);line-height:.88;letter-spacing:-.02em;margin:18px 0 28px}
+.hero h1 em{display:block;font-style:italic;color:var(--wine);font-size:.52em;letter-spacing:0;margin-top:10px;line-height:1}
+.hero p{max-width:40ch;color:var(--mute);font-size:17px;margin:0 0 34px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.hph{position:relative;overflow:hidden;height:min(78svh,760px);min-height:460px}
+.hph .a{position:absolute;right:0;top:0;width:78%;height:88%;border-radius:999px 999px 0 0;overflow:hidden}
+.hph .a img{object-position:50% 25%;transform:scale(1.12);transition:transform 2.2s cubic-bezier(.2,.7,.2,1)}
+.hph.on .a img{transform:scale(1)}
+.hph .b{position:absolute;left:0;bottom:0;width:42%;aspect-ratio:3/4;border-radius:18px;overflow:hidden;border:8px solid var(--stone)}
+.hph .b img{object-position:40% 50%}
+.vt{position:absolute;right:0;bottom:6%;writing-mode:vertical-rl;font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--mute)}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);padding-top:120px}.hph{height:560px}}
+section{padding:clamp(70px,9vw,140px) 0}
+h2{font-family:"Bodoni Moda",serif;font-weight:400;font-size:clamp(42px,5.6vw,84px);line-height:1;letter-spacing:-.015em;margin:16px 0 0}
+h2 em{font-style:italic;color:var(--cu)}
+/* features */
+.feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line)}
+.feat div{padding:26px 22px;border-right:1px solid var(--line);display:flex;gap:14px;align-items:center;font-size:14.5px}
+.feat div:last-child{border:0}
+.feat svg{flex:none;width:30px;height:30px;stroke:var(--cu)}
+@media(max-width:860px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}.feat div:nth-child(2){border-right:0}.feat div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+/* colour studio */
+.studio{padding:clamp(40px,6vw,80px) 0}
+.sbox{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr);gap:clamp(20px,3.5vw,56px);align-items:center;background:linear-gradient(135deg,#F8E1E3,#F3D2D7);border-radius:28px;padding:clamp(20px,3vw,40px)}
+.swbox{position:relative;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#fff 0,#FCEFF0 60%,rgba(255,255,255,0) 72%);border-radius:24px;padding:6px}
+.swbox svg{width:100%;max-width:230px;height:auto;display:block;filter:drop-shadow(0 18px 18px rgba(142,44,68,.18))}
+.code{position:absolute;right:6px;bottom:6px;padding:6px 12px;border-radius:99px;background:#FFF9F8;font-family:"Bodoni Moda",serif;font-size:15px;color:var(--wine)}
+.swbox stop{transition:stop-color .8s ease}
+.studio h2{font-size:clamp(32px,3.4vw,50px)}
+.shade{font-family:"Bodoni Moda",serif;font-size:clamp(22px,2.2vw,30px);margin:12px 0 4px;line-height:1.1;color:var(--wine)}
+.sdesc{color:var(--mute);max-width:52ch;margin:0 0 16px;min-height:3.2em;font-size:15px}
+.swatches{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.swatches button{width:48px;height:48px;border-radius:50%;border:2px solid transparent;padding:3px;background:none;cursor:pointer;transition:border-color .3s,transform .3s}
+.swatches button i{display:block;width:100%;height:100%;border-radius:50%;box-shadow:inset 0 -6px 10px rgba(0,0,0,.15)}
+.swatches button:hover{transform:translateY(-2px)}
+.swatches button[aria-pressed=true]{border-color:var(--wine)}
+.tech{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tech span{padding:7px 13px;border-radius:99px;background:rgba(255,249,248,.7);font-size:13px;color:var(--esp)}
+@media(max-width:860px){.sbox{grid-template-columns:minmax(0,1fr)}.swbox svg{max-width:170px}}
+/* services */
+.shead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.shead p{max-width:36ch;color:var(--mute);margin:0}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.sc{background:var(--paper);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.sc:hover{transform:translateY(-8px);box-shadow:0 30px 60px -36px rgba(42,33,29,.5)}
+.sc .im{aspect-ratio:4/5;overflow:hidden}
+.sc .im img{transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}.sc:hover .im img{transform:scale(1.07)}
+.sc .tx{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.sc h3{font-family:"Bodoni Moda",serif;font-weight:400;font-size:27px;margin:0;line-height:1.05}
+.sc p{margin:0;color:var(--mute);font-size:14.5px;flex:1}
+.sc .pr{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:14px;margin-top:10px;font-size:13px;color:var(--mute)}
+.sc .pr b{font-family:"Bodoni Moda",serif;font-weight:400;font-size:24px;color:var(--wine)}
+@media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+/* products */
+.prod{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,80px);align-items:center}
+.prod .ph{aspect-ratio:1;border-radius:24px;overflow:hidden}
+.plist{margin-top:30px;border-top:1px solid var(--line)}
+.plist div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.plist b{display:block;font-weight:600;margin-bottom:2px}.plist span{color:var(--mute);font-size:14.5px}
+.plist i{font-family:"Bodoni Moda",serif;font-style:italic;font-size:26px;color:var(--cu);line-height:1}
+@media(max-width:860px){.prod{grid-template-columns:minmax(0,1fr)}}
+/* booking */
+.book{background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px)}
+.lab{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chips button{padding:10px 16px;border-radius:99px;border:1px solid var(--line);background:none;font:500 14px Manrope,sans-serif;color:var(--esp);cursor:pointer;transition:.3s}
+.chips button:hover{border-color:var(--esp)}
+.chips button[aria-pressed=true]{background:var(--wine);color:#FFF4F5;border-color:var(--wine)}
+.msg{background:var(--rose);border-radius:20px 20px 20px 4px;padding:20px 22px;font-size:15px;line-height:1.55;margin-bottom:22px;position:relative}
+.msg::before{content:"Anteprima messaggio";display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+.hrs div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+@media(max-width:860px){.book{grid-template-columns:minmax(0,1fr)}}
+footer{padding:40px 0 60px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--mute);font-size:13px}
+.badge{position:fixed;right:16px;bottom:16px;z-index:30;padding:8px 16px;border-radius:99px;background:rgba(247,243,238,.8);border:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:12px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s,transform 1.1s cubic-bezier(.2,.8,.2,1)}.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#"><b>HAIR</b><small>Punto di Bellezza</small></a>
+  <nav class="nav"><a href="#colore">Colore</a><a href="#servizi">Servizi</a><a href="#prodotti">Prodotti</a><a href="#prenota">Prenota</a></nav>
+  <a class="bt" href="#prenota">Prenota</a>
+</div></header>
+
+<div class="wrap hero">
+  <div class="rv"><span class="k">Salone di bellezza · Donna e uomo</span>
+    <h1>Hair<em>il tuo colore, la tua luce</em></h1>
+    <p>Taglio, colore e trattamenti su misura. Ti ascoltiamo, studiamo il tono giusto per la tua pelle e creiamo un look che resta bello anche il giorno dopo.</p>
+    <div class="acts"><a class="bt full" href="#prenota">Prenota su WhatsApp <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a><a class="bt" href="#colore">Scopri i colori</a></div></div>
+  <div class="hph" id="hph">
+    <div class="a"><img src="img/hair-model.jpg" alt="Ragazza sorridente con lunghi capelli biondi mossi"></div>
+    <div class="b"><img src="img/hair-color.jpg" alt="Applicazione del colore in salone"></div>
+    <span class="vt">Colore · Taglio · Cura</span>
+  </div>
+</div>
+
+<div class="wrap"><div class="feat rv">
+  <div><svg viewBox="0 0 30 30" fill="none" stroke-width="1.3"><path d="M15 4c4 6 8 10 8 15a8 8 0 0 1-16 0c0-5 4-9 8-15z"/><path d="M11 19a4 4 0 0 0 4 4"/></svg>Colori senza ammoniaca</div>
+  <div><svg viewBox="0 0 30 30" fill="none" stroke-width="1.3"><path d="M6 24C6 12 14 6 25 5c0 11-6 19-18 19z"/><path d="M6 24l11-11"/></svg>Prodotti vegan e cruelty-free</div>
+  <div><svg viewBox="0 0 30 30" fill="none" stroke-width="1.3"><circle cx="15" cy="15" r="10"/><path d="M15 9v6l4 3"/></svg>Consulenza colore gratuita</div>
+  <div><svg viewBox="0 0 30 30" fill="none" stroke-width="1.3"><rect x="5" y="7" width="20" height="18" rx="3"/><path d="M5 12h20M10 4v5M20 4v5"/></svg>Solo su appuntamento</div>
+</div></div>
+
+<section class="studio" id="colore"><div class="wrap"><div class="sbox rv">
+  <div class="swbox"><svg viewBox="0 0 320 440" aria-label="Ciocca di capelli del colore scelto">
+    <defs>
+      <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop id="s0" offset="0" stop-color="#7A4A2E"/><stop id="s1" offset=".5" stop-color="#B9773F"/><stop id="s2" offset="1" stop-color="#E7B57A"/></linearGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+      <linearGradient id="cuff" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7D9D6"/><stop offset=".5" stop-color="#E0A9A4"/><stop offset="1" stop-color="#F3CFC9"/></linearGradient>
+    </defs>
+    <g id="lock"></g>
+  </svg><span class="code" id="code">7.43</span></div>
+  <div><span class="k">Colour studio</span><h2>Scegli il tuo <em>colore.</em></h2>
+    <div class="shade" id="shn"></div><p class="sdesc" id="shd"></p>
+    <div class="swatches" id="sws"></div>
+    <div class="tech" id="tch"></div>
+    <a class="bt full" href="#prenota">Prenota una consulenza colore</a></div>
+</div></div></section>
+
+<section id="servizi"><div class="wrap">
+  <div class="shead"><div><span class="k">Servizi e prezzi</span><h2>Ogni servizio, <em>su misura.</em></h2></div><p>Prezzi indicativi: il preventivo finale dipende da lunghezza e quantità dei capelli. La consulenza è sempre inclusa.</p></div>
+  <div class="svc">
+    <a class="sc rv" href="#prenota"><div class="im"><img src="img/hair-blow.jpg" alt="Taglio e piega" style="object-position:60% 40%"></div><div class="tx"><h3>Taglio &amp; piega</h3><p>Studio della forma del viso, taglio e styling finale.</p><div class="pr"><span>60 min</span><b>da € 38</b></div></div></a>
+    <a class="sc rv" href="#prenota"><div class="im"><img src="img/hair-waves.jpg" alt="Balayage con onde morbide" style="object-position:50% 40%"></div><div class="tx"><h3>Colore &amp; balayage</h3><p>Tinta senza ammoniaca, gloss, schiariture a mano libera.</p><div class="pr"><span>90–180 min</span><b>da € 48</b></div></div></a>
+    <a class="sc rv" href="#prenota"><div class="im"><img src="img/hair-wash.jpg" alt="Trattamento al lavatesta"></div><div class="tx"><h3>Rituali di cura</h3><p>Cheratina, ricostruzione, scrub e massaggio della cute.</p><div class="pr"><span>45 min</span><b>da € 28</b></div></div></a>
+    <a class="sc rv" href="#prenota"><div class="im"><img src="img/hair-room.jpg" alt="Salone con specchi ad arco"></div><div class="tx"><h3>Sposa &amp; eventi</h3><p>Prova acconciatura e servizio anche a domicilio.</p><div class="pr"><span>su richiesta</span><b>preventivo</b></div></div></a>
+  </div>
+</div></section>
+
+<section id="prodotti" style="padding-top:0"><div class="wrap prod">
+  <div class="ph rv"><img src="img/hair-brush.jpg" alt="Colore applicato con pennello e cartine"></div>
+  <div class="rv"><span class="k">Cosa usiamo</span><h2>Prodotti professionali, <em>scelti con cura.</em></h2>
+    <div class="plist">
+      <div><i>01</i><span><b>Colori a base di oli</b>Senza ammoniaca, coprono il bianco e lasciano i capelli morbidi e brillanti.</span></div>
+      <div><i>02</i><span><b>Trattamenti ricostruttori</b>Proteggono la fibra durante schiariture e decolorazioni.</span></div>
+      <div><i>03</i><span><b>Gloss e tonalizzanti</b>Correggono i riflessi e ravvivano il colore tra un appuntamento e l’altro.</span></div>
+      <div><i>04</i><span><b>Linea vegan per la casa</b>Shampoo e maschere consigliati in base al tuo tipo di capello.</span></div>
+    </div></div>
+</div></section>
+
+<section id="prenota" style="padding-top:0"><div class="wrap"><div class="book rv">
+  <div><span class="k">Prenota</span><h2 style="font-size:clamp(38px,4.4vw,64px)">Il tuo posto <em>ti aspetta.</em></h2>
+    <div class="hrs" style="margin-top:30px"><div><span>Martedì – Venerdì</span><span>9:00 – 19:30</span></div><div><span>Sabato</span><span>8:30 – 18:00</span></div><div><span>Domenica – Lunedì</span><span>chiuso</span></div></div></div>
+  <div>
+    <p class="lab">Servizio</p>
+    <div class="chips" id="cs"><button aria-pressed="true">Taglio &amp; piega</button><button aria-pressed="false">Colore</button><button aria-pressed="false">Balayage</button><button aria-pressed="false">Trattamento</button><button aria-pressed="false">Sposa</button></div>
+    <p class="lab">Quando preferisci?</p>
+    <div class="chips" id="cd"><button aria-pressed="true">Mattina</button><button aria-pressed="false">Pomeriggio</button><button aria-pressed="false">Sabato</button></div>
+    <div class="msg" id="msg"></div>
+    <a class="bt full" href="#prenota">Invia su WhatsApp <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+  </div>
+</div></div></section>
+
+<footer><div class="wrap"><span class="serif" style="font-size:22px;letter-spacing:.14em;color:var(--esp)">HAIR</span><span>Progetto concept · brand e contenuti di esempio · design di Liubov Shumakova</span></div></footer>
+<a class="badge" href="../index.html#progetti" target="_top">← Torna al portfolio · Liubov Shumakova</a>
+<script>{
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv,#hph').forEach(el=>io.observe(el));
+/* glossy hair lock */
+{const B=(p,t)=>{const u=1-t;return[u*u*u*p[0][0]+3*u*u*t*p[1][0]+3*u*t*t*p[2][0]+t*t*t*p[3][0],u*u*u*p[0][1]+3*u*u*t*p[1][1]+3*u*t*t*p[2][1]+t*t*t*p[3][1]]};
+ const S1=[[60,52],[300,40],[285,215],[160,226]],S2=[[160,226],[30,238],[40,410],[275,412]],N=160,C=[];
+ for(let k=0;k<=N;k++){const t=k/N;C.push(t<.5?B(S1,t*2):B(S2,(t-.5)*2))}
+ const W=t=>6+78*Math.pow(1-t,.55)*Math.min(1,t*14+.35),pts=o=>C.map((c,k)=>{const a=C[Math.max(0,k-1)],b=C[Math.min(N,k+1)],dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy)||1,w=W(k/N)/2;return[c[0]-dy/l*w*o,c[1]+dx/l*w*o]});
+ const pl=a=>a.map((p,k)=>(k?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' ');
+ const L=pts(1),R=pts(-1);let h=`<path d="${pl(L)} ${pl(R.slice().reverse()).replace('M','L')} Z" fill="url(#hg)"/>`;
+ for(let o=-.92;o<=.93;o+=.08){h+=`<path d="${pl(pts(o))}" fill="none" stroke="${Math.round(o*100)%16?'#2a0a12':'#fff'}" stroke-opacity="${Math.round(o*100)%16?.10:.16}" stroke-width=".9"/>`}
+ h+=`<path d="${pl(pts(-.35))}" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="18" stroke-linecap="round" filter="url(#soft)"/><path d="${pl(pts(-.32))}" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="5" stroke-linecap="round" filter="url(#soft)"/><path d="${pl(pts(.3))}" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="10" filter="url(#soft)"/><path d="${pl(pts(.55))}" fill="none" stroke="#2a0a12" stroke-opacity=".18" stroke-width="10" filter="url(#soft)"/>`;
+ const c0=C[0],c1=C[3],ang=Math.atan2(c1[1]-c0[1],c1[0]-c0[0])*180/Math.PI;
+ h+=`<g transform="translate(${c0[0]+6} ${c0[1]}) rotate(${ang})"><rect x="-14" y="-40" width="30" height="80" rx="10" fill="url(#cuff)" stroke="#C98C8F" stroke-width="1.2"/><path d="M-6 -36v72M6 -36v72" stroke="#fff" stroke-opacity=".6"/></g>`;
+ document.getElementById('lock').innerHTML=h}
+const S=[
+ {n:'Rosé gold',k:'9.26',c:['#C98B86','#E2AFA6','#F3D2C6'],d:'Biondo chiaro con riflessi rosati: delicato, luminoso e molto romantico.',t:['Decolorazione delicata','Tonalizzante rosé','2–3 ore']},
+ {n:'Biondo miele',k:'8.3',c:['#9C6B34','#C9954F','#EBC98E'],d:'Un biondo caldo e dorato che illumina il viso, perfetto per pelli chiare e olivastre.',t:['Colpi di sole','Gloss dorato','2–3 ore']},
+ {n:'Caramello',k:'7.43',c:['#7A4A2E','#B9773F','#E7B57A'],d:'Castano chiaro con riflessi rame-dorati: morbido e naturale, cresce senza segni.',t:['Balayage a mano libera','Gloss','3 ore']},
+ {n:'Rame',k:'7.44',c:['#7A2E14','#B9542A','#E08A57'],d:'Un rosso caldo e vibrante, di tendenza e sorprendentemente facile da portare.',t:['Colore diretto','Trattamento protettivo','2 ore']},
+ {n:'Bordeaux',k:'5.62',c:['#3E0F1C','#6E1F33','#A33A52'],d:'Profondo e seducente, con riflessi vino che brillano alla luce.',t:['Colore senza ammoniaca','Gloss intenso','90 min']},
+ {n:'Castano cioccolato',k:'4.5',c:['#2B1712','#4E2C20','#7A4A35'],d:'Profondo e brillante, copre il bianco in modo naturale senza appesantire.',t:['Colore senza ammoniaca','Gloss','90 min']},
+ {n:'Biondo cenere',k:'9.1',c:['#8A8378','#B9B1A3','#E5DED0'],d:'Freddo, chic e luminoso: neutralizziamo i riflessi gialli con tonalizzanti dedicati.',t:['Decolorazione con protettore','Tonalizzante','3–4 ore']}];
+const st=[0,1,2].map(i=>document.getElementById('s'+i)),sws=document.getElementById('sws'),shn=document.getElementById('shn'),shd=document.getElementById('shd'),tch=document.getElementById('tch'),cd0=document.getElementById('code');
+const pick=i=>{const s=S[i];st.forEach((x,j)=>x.setAttribute('stop-color',s.c[j]));shn.textContent=s.n;shd.textContent=s.d;cd0.textContent=s.k;tch.innerHTML=s.t.map(x=>`<span>${x}</span>`).join('');[...sws.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i))};
+S.forEach((s,i)=>{const b=document.createElement('button');b.setAttribute('aria-label',s.n);b.innerHTML=`<i style="background:linear-gradient(150deg,${s.c[2]},${s.c[1]} 50%,${s.c[0]})"></i>`;b.onclick=()=>pick(i);sws.appendChild(b)});pick(2);
+/* booking message */
+const msg=document.getElementById('msg'),cs=document.getElementById('cs'),cd=document.getElementById('cd');
+const upd=()=>{const a=cs.querySelector('[aria-pressed=true]').textContent,b=cd.querySelector('[aria-pressed=true]').textContent.toLowerCase();msg.textContent=`Ciao! Vorrei prenotare: ${a}. Preferisco ${b==='sabato'?'il sabato':'di '+b}. Quali orari avete disponibili?`};
+[cs,cd].forEach(c=>c.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{c.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));upd()})));upd();
+}</script>
+<script>{const b=document.querySelector('a.badge');if(b&&window.top!==window)b.addEventListener('click',e=>{e.preventDefault();try{parent.postMessage('closeConcept','*')}catch(_){}})}</script>
+</body>
+</html>
