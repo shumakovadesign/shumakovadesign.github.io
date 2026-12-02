@@ -383,8 +383,6 @@ textarea{min-height:120px;resize:vertical}
 .bub.on{opacity:1;transform:none;visibility:visible}
 .bub{transition:opacity .45s ease,transform .45s cubic-bezier(.3,1.4,.5,1),visibility .45s;cursor:pointer}
 .dk.sway{animation:sway 1.8s ease-in-out}
-.typ{display:inline-flex;gap:4px;padding:3px 2px}.typ i{width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.35;animation:typ 1s infinite}.typ i:nth-child(2){animation-delay:.15s}.typ i:nth-child(3){animation-delay:.3s}
-@keyframes typ{0%,60%,100%{opacity:.35;transform:none}30%{opacity:1;transform:translateY(-3px)}}
 @keyframes sway{0%,100%{transform:rotate(0)}20%{transform:rotate(-5deg)}40%{transform:rotate(4deg)}60%{transform:rotate(-3deg)}80%{transform:rotate(1.5deg)}}
 .bub a{color:inherit;font-weight:600}
 .dk svg{transform-origin:50% 100%}.dk.quack svg{animation:hop .8s cubic-bezier(.3,.7,.4,1)}
@@ -817,7 +815,7 @@ addEventListener('touchstart',e=>{const t=e.touches[0];if(t)look(t.clientX,t.cli
 dk.addEventListener('click',()=>{anim('wig');quack();chat.classList.contains('on')?closeChat():openChat()});
 bub.addEventListener('click',e=>{if(!e.target.closest('a'))openChat()});
 document.querySelectorAll('a[href="#contatti"]').forEach(a=>a.addEventListener('pointerenter',()=>{anim('wig');say(T[L].cta2,1800)}));
-{const hello=()=>{if(chat.classList.contains('on'))return;quack();say('<span class="typ" aria-hidden="true"><i></i><i></i><i></i></span>',11900);setTimeout(()=>{if(!bub.classList.contains('on')||chat.classList.contains('on'))return;bub.innerHTML=T[L].hi;quack()},900);setTimeout(()=>{if(bub.classList.contains('on'))anim('sway')},2300)};setTimeout(hello,2000)}
+{const hello=()=>{if(chat.classList.contains('on'))return;quack();say(T[L].hi,7000);setTimeout(()=>{if(bub.classList.contains('on'))anim('sway')},1000)};setTimeout(hello,2000)}
 /* periodic nudges */
 {const NUD={it:['Hai qualche domanda? Sono qui!','Facciamo due chiacchiere?','Vuoi sapere quanto costa un sito? <b>Chiedimelo</b>','Vuoi vedere <a href="#" class="fmgo"><b>come è fatto questo sito</b></a>?','Curioso di come lavora Liubov? <b>Chiedi a me</b>'],en:['Got a question? I’m here!','Fancy a quick chat?','Want to know what a website costs? <b>Ask me</b>','Want to see <a href="#" class="fmgo"><b>how this site is built</b></a>?','Curious how Liubov works? <b>Ask me</b>']};
  let n=0,opened=false,last=Date.now();
