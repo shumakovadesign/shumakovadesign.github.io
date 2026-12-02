@@ -815,15 +815,14 @@ addEventListener('touchstart',e=>{const t=e.touches[0];if(t)look(t.clientX,t.cli
 dk.addEventListener('click',()=>{anim('wig');quack();chat.classList.contains('on')?closeChat():openChat()});
 bub.addEventListener('click',e=>{if(!e.target.closest('a'))openChat()});
 document.querySelectorAll('a[href="#contatti"]').forEach(a=>a.addEventListener('pointerenter',()=>{anim('wig');say(T[L].cta2,1800)}));
-{const hello=()=>{if(chat.classList.contains('on'))return;quack();say(T[L].hi,7000);setTimeout(()=>{if(bub.classList.contains('on'))anim('sway')},1000)};setTimeout(hello,2000)}
+{const hello=()=>{if(chat.classList.contains('on'))return;quack();say(T[L].hi,4500);setTimeout(()=>{if(bub.classList.contains('on'))anim('sway')},1000)};setTimeout(hello,2000)}
 /* periodic nudges */
-{const NUD={it:['Hai qualche domanda? Sono qui!','Facciamo due chiacchiere?','Vuoi sapere quanto costa un sito? <b>Chiedimelo</b>','Vuoi vedere <a href="#" class="fmgo"><b>come è fatto questo sito</b></a>?','Curioso di come lavora Liubov? <b>Chiedi a me</b>'],en:['Got a question? I’m here!','Fancy a quick chat?','Want to know what a website costs? <b>Ask me</b>','Want to see <a href="#" class="fmgo"><b>how this site is built</b></a>?','Curious how Liubov works? <b>Ask me</b>']};
- let n=0,opened=false,last=Date.now();
- ['pointermove','keydown','scroll','touchstart'].forEach(ev=>addEventListener(ev,()=>{last=Date.now()},{passive:true}));
- dk.addEventListener('click',()=>{opened=true});
- const tick=()=>{if(opened||n>=4)return;const busy=chat.classList.contains('on')||bub.classList.contains('on')||document.hidden||document.documentElement.classList.contains('fm');
-   if(!busy){quack();say(NUD[L][n%NUD[L].length],5000);n++}setTimeout(tick,45000)};
- setTimeout(tick,40000);}
+{const NUD={it:[()=>T.it.qq,'Hai un’idea per il tuo sito? <b>Ottima idea!</b> Parliamone','Hai qualche domanda? Sono qui!','Vuoi sapere quanto costa un sito? <b>Chiedimelo</b>','Vuoi vedere <a href="#" class="fmgo"><b>come è fatto questo sito</b></a>?','Curioso di come lavora Liubov? <b>Chiedi a me</b>'],en:[()=>T.en.qq,'Got an idea for your website? <b>Great idea!</b> Let’s talk','Got a question? I’m here!','Want to know what a website costs? <b>Ask me</b>','Want to see <a href="#" class="fmgo"><b>how this site is built</b></a>?','Curious how Liubov works? <b>Ask me</b>']};
+ let n=0;const GAP=12000,SHOW=4500;
+ const tick=()=>{const busy=chat.classList.contains('on')||bub.classList.contains('on')||document.hidden||document.documentElement.classList.contains('fm');
+   if(busy){setTimeout(tick,3000);return}
+   const p=NUD[L][n%NUD[L].length];quack();say(typeof p==='function'?p():p,SHOW);n++;setTimeout(()=>{if(bub.classList.contains('on'))anim('sway')},900);setTimeout(tick,SHOW+GAP)};
+ setTimeout(tick,2000+4500+GAP);}
 /* theme */
 const root0=document.documentElement;
 const thm=(t,save)=>{root0.dataset.mode=t;document.querySelector('meta[name=theme-color]').content=t==='dark'?'#121119':'#ffffff';if(save)try{localStorage.setItem('theme',t)}catch(e){}};
