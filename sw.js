@@ -1,5 +1,5 @@
 // Service worker: rende il sito installabile come app e veloce anche offline.
-const V='ls-v7';
+const V='ls-v8';
 const CORE=['./','index.html','duck.png','media/icon-192.png','media/icon-512.png','media/liubov.jpg','manifest.webmanifest'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
