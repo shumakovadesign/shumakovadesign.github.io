@@ -125,6 +125,10 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);ma
 .catp{display:grid;gap:14px}
 .catp .ba.port{max-width:440px;justify-self:start}
 @media(prefers-reduced-motion:reduce){.cvtrack,.cvwin,.segbg{transition:none}}
+.catgrid{display:none}
+@media(min-width:821px){.catp{display:none!important}.catgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 22px}
+.catcell{margin:0;display:grid;gap:10px}.catcell figcaption{font-size:14px;font-weight:600;color:var(--mute);letter-spacing:.02em}
+.catcell .ba.port{max-width:none;justify-self:stretch}}
 .caseline{color:var(--mute);font-size:17px;margin:16px 0 0;max-width:44ch}
 .scope{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .scope li{font-size:13.5px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
@@ -551,7 +555,52 @@ textarea{min-height:120px;resize:vertical}
       <div class="hd"><span><svg width="18" height="10" viewBox="0 0 26 14" style="overflow:visible"><path class="al" d="M7 1 1 7l6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path class="ar" d="M19 1l6 6-6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><em data-k="drag">Trascina per confrontare</em></div>
       <input type="range" min="0" max="100" value="50" aria-label="Prima / dopo">
     </div>
-      </div></div>
+      </div>
+        <div class="catgrid">
+<figure class="catcell baw" data-dir="media/catalogo"><figcaption data-k="k3">Copertina</figcaption><div class="ba hint port">
+      <img class="bb" src="media/catalogo/copertina-before.jpg" alt="Catalogo SKIO — prima" width="760" height="1075" loading="lazy">
+      <img class="after" src="media/catalogo/copertina-after.jpg" alt="Catalogo SKIO — dopo" width="760" height="1075" loading="lazy">
+      <span class="lb l1" data-k="bef">Prima</span><span class="lb l2" data-k="aft">Dopo</span>
+      <div class="hd"><span><svg width="18" height="10" viewBox="0 0 26 14" style="overflow:visible"><path class="al" d="M7 1 1 7l6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path class="ar" d="M19 1l6 6-6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><em data-k="drag">Trascina per confrontare</em></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Prima / dopo">
+    </div></figure>
+<figure class="catcell baw" data-dir="media/catalogo"><figcaption data-k="k4">I nostri marchi</figcaption><div class="ba hint port">
+      <img class="bb" src="media/catalogo/marchi-before.jpg" alt="Catalogo SKIO — prima" width="760" height="1075" loading="lazy">
+      <img class="after" src="media/catalogo/marchi-after.jpg" alt="Catalogo SKIO — dopo" width="760" height="1075" loading="lazy">
+      <span class="lb l1" data-k="bef">Prima</span><span class="lb l2" data-k="aft">Dopo</span>
+      <div class="hd"><span><svg width="18" height="10" viewBox="0 0 26 14" style="overflow:visible"><path class="al" d="M7 1 1 7l6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path class="ar" d="M19 1l6 6-6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><em data-k="drag">Trascina per confrontare</em></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Prima / dopo">
+    </div></figure>
+<figure class="catcell baw" data-dir="media/catalogo"><figcaption data-k="k5">La nostra azienda</figcaption><div class="ba hint port">
+      <img class="bb" src="media/catalogo/azienda-before.jpg" alt="Catalogo SKIO — prima" width="760" height="1075" loading="lazy">
+      <img class="after" src="media/catalogo/azienda-after.jpg" alt="Catalogo SKIO — dopo" width="760" height="1075" loading="lazy">
+      <span class="lb l1" data-k="bef">Prima</span><span class="lb l2" data-k="aft">Dopo</span>
+      <div class="hd"><span><svg width="18" height="10" viewBox="0 0 26 14" style="overflow:visible"><path class="al" d="M7 1 1 7l6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path class="ar" d="M19 1l6 6-6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><em data-k="drag">Trascina per confrontare</em></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Prima / dopo">
+    </div></figure>
+<figure class="catcell baw" data-dir="media/catalogo"><figcaption data-k="k6">Scheda prodotto</figcaption><div class="ba hint port">
+      <img class="bb" src="media/catalogo/prodotto-before.jpg" alt="Catalogo SKIO — prima" width="760" height="1075" loading="lazy">
+      <img class="after" src="media/catalogo/prodotto-after.jpg" alt="Catalogo SKIO — dopo" width="760" height="1075" loading="lazy">
+      <span class="lb l1" data-k="bef">Prima</span><span class="lb l2" data-k="aft">Dopo</span>
+      <div class="hd"><span><svg width="18" height="10" viewBox="0 0 26 14" style="overflow:visible"><path class="al" d="M7 1 1 7l6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path class="ar" d="M19 1l6 6-6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><em data-k="drag">Trascina per confrontare</em></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Prima / dopo">
+    </div></figure>
+<figure class="catcell baw" data-dir="media/catalogo"><figcaption data-k="k7">Macchine usate</figcaption><div class="ba hint port">
+      <img class="bb" src="media/catalogo/usate-before.jpg" alt="Catalogo SKIO — prima" width="760" height="1075" loading="lazy">
+      <img class="after" src="media/catalogo/usate-after.jpg" alt="Catalogo SKIO — dopo" width="760" height="1075" loading="lazy">
+      <span class="lb l1" data-k="bef">Prima</span><span class="lb l2" data-k="aft">Dopo</span>
+      <div class="hd"><span><svg width="18" height="10" viewBox="0 0 26 14" style="overflow:visible"><path class="al" d="M7 1 1 7l6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path class="ar" d="M19 1l6 6-6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><em data-k="drag">Trascina per confrontare</em></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Prima / dopo">
+    </div></figure>
+<figure class="catcell baw" data-dir="media/catalogo"><figcaption data-k="k8">Retro</figcaption><div class="ba hint port">
+      <img class="bb" src="media/catalogo/retro-before.jpg" alt="Catalogo SKIO — prima" width="760" height="1075" loading="lazy">
+      <img class="after" src="media/catalogo/retro-after.jpg" alt="Catalogo SKIO — dopo" width="760" height="1075" loading="lazy">
+      <span class="lb l1" data-k="bef">Prima</span><span class="lb l2" data-k="aft">Dopo</span>
+      <div class="hd"><span><svg width="18" height="10" viewBox="0 0 26 14" style="overflow:visible"><path class="al" d="M7 1 1 7l6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path class="ar" d="M19 1l6 6-6 6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><em data-k="drag">Trascina per confrontare</em></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Prima / dopo">
+    </div></figure>
+</div>
+</div>
     </div></div>
   </div>
   </div>
