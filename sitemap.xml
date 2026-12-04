@@ -3,4 +3,6 @@
   <url><loc>https://shumakovadesign.github.io/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
   <url><loc>https://shumakovadesign.github.io/cases/hair.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://shumakovadesign.github.io/cases/kaffe.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://shumakovadesign.github.io/configuratore/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://shumakovadesign.github.io/configuratore/en.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

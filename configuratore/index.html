@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Scegli i blocchi, guarda il sito prendere forma e scopri subito il prezzo. Configuratore di siti di Liubov Shumakova, web designer a Vicenza.">
+<meta property="og:title" content="Componi il tuo sito · Liubov Shumakova">
+<meta property="og:description" content="Scegli i blocchi, guarda il sito prendere forma e scopri subito il prezzo. Configuratore di siti di Liubov Shumakova, web designer a Vicenza.">
+<meta property="og:image" content="https://shumakovadesign.github.io/media/icon-512.png">
+<meta property="og:url" content="https://shumakovadesign.github.io/configuratore/">
+<meta property="og:locale" content="it_IT">
+<link rel="alternate" hreflang="it" href="https://shumakovadesign.github.io/configuratore/">
+<link rel="alternate" hreflang="en" href="https://shumakovadesign.github.io/configuratore/en.html">
+<link rel="icon" href="duck.png">
+<title>Componi il tuo sito</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: the same friendly studio voice as shumakovadesign.github.io
+   IDEA: a site builder — blocks around a phone, the duck as a guide that walks with you
+   PICTURE: live phone in the middle, blocks on both sides, price ticking under it
+   COLOUR+TYPE: the site's tokens — white, ink #24212F, card #F6F7F9, lavender pills, blue/coral accents; Geist
+   LAYOUT: header like the site, packages, then blocks | phone | blocks; on phones the phone on top, blocks below, price bar */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121119);--ink:light-dark(#24212F,#EDEEF2);--card:light-dark(#F6F7F9,#1C1A26);--line:light-dark(#E4E6EB,#23262E);--mute:light-dark(#5A5F6B,#9AA0AD);--lav:#8E93CC;--lavt:light-dark(#3F4386,#D3D5F7);--blue:#2F5BFF;--coral:#FF5C39;--night:#1E1C29}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);position:relative;isolation:isolate;color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:99px;font:600 16px Geist,system-ui,sans-serif;text-decoration:none;border:1px solid rgba(142,147,204,.6);background:rgba(142,147,204,.28);color:var(--lavt);cursor:pointer;transition:background .25s,color .25s,transform .15s}
+.btn:hover{background:var(--lav);color:#fff}.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<!-- INTRO -->
+<style>
+#intro{position:fixed;inset:0;z-index:100;color:#24212F;display:grid;place-items:center;padding:24px;overflow:hidden;transition:opacity .5s,visibility .5s;
+ background:radial-gradient(420px 420px at 12% 18%,rgba(142,147,204,.45),transparent 70%),radial-gradient(380px 380px at 92% 30%,rgba(242,179,61,.35),transparent 70%),radial-gradient(460px 460px at 80% 95%,rgba(255,92,57,.22),transparent 70%),radial-gradient(420px 420px at 5% 90%,rgba(47,91,255,.2),transparent 70%),#F7F7FB}
+#intro.gone{opacity:0;visibility:hidden}
+.iw{width:min(560px,100%);display:grid;justify-items:center;text-align:center;gap:18px}
+.istage{position:relative;margin-top:96px}
+.iphone{position:relative;width:150px;height:300px;border-radius:26px;background:#1E1C29;padding:7px;box-shadow:0 30px 60px -20px rgba(63,67,134,.45);animation:wig 2.4s 2.2s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes wig{0%,55%,100%{transform:rotate(0)}62%{transform:rotate(-5deg)}69%{transform:rotate(5deg)}76%{transform:rotate(-4deg)}83%{transform:rotate(3deg)}90%{transform:rotate(-1deg)}}
+.iscr{height:100%;border-radius:20px;background:#fff;padding:22px 8px 8px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.ib{height:34px;border-radius:8px;opacity:0;transform:translate(var(--dx),-40px) rotate(var(--r));animation:fly .6s cubic-bezier(.3,1.4,.5,1) forwards}
+@keyframes fly{to{opacity:1;transform:none}}
+.iduck{position:absolute;left:-82px;top:-26px;width:96px;animation:drop .7s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes drop{from{transform:translateY(-120px);opacity:0}to{transform:none;opacity:1}}
+.ibub{position:absolute;left:-104px;top:-84px;background:rgba(246,246,255,.8);backdrop-filter:blur(30px) saturate(1.8);-webkit-backdrop-filter:blur(30px) saturate(1.8);border:1px solid rgba(255,255,255,.8);box-shadow:0 18px 40px -14px rgba(30,28,41,.3);color:#24212F;font-weight:600;font-size:15px;padding:10px 14px;border-radius:16px 16px 16px 4px;white-space:nowrap;opacity:0;animation:fade .4s .7s forwards}
+@keyframes fade{to{opacity:1}}
+.it{font-size:clamp(30px,6vw,44px);line-height:1.05;letter-spacing:-.03em;font-weight:600;margin:8px 0 0;opacity:0;animation:fade .5s 1.9s forwards}
+.it span{color:var(--coral)}
+.ip{color:#5A5F6B;margin:0;max-width:40ch;opacity:0;animation:fade .5s 2.2s forwards}
+.ia{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;opacity:0;animation:fade .5s 2.5s forwards}
+#intro .btn{color:#3F4386}#intro .btn:hover{color:#fff}
+#intro .btn.ghost{color:#24212F;border-color:#D5D6E0;background:rgba(255,255,255,.6)}
+</style>
+<div id="intro" role="dialog" aria-label="Benvenuto">
+  <div class="iw">
+    <div class="istage"><div class="iphone"><div class="iscr">
+      <div class="ib gl t-lav" style="--dx:-80px;--r:-8deg;animation-delay:.9s"></div>
+      <div class="ib gl t-blu" style="height:60px;--dx:90px;--r:6deg;animation-delay:1.1s"></div>
+      <div class="ib gl t-yel" style="--dx:-90px;--r:5deg;animation-delay:1.3s"></div>
+      <div class="ib gl t-cor" style="--dx:80px;--r:-6deg;animation-delay:1.5s"></div>
+      <div class="ib gl t-pea" style="--dx:-60px;--r:4deg;animation-delay:1.7s"></div>
+    </div></div>
+      <div class="ibub">Ciao! Lo costruiamo insieme?</div>
+      <img class="iduck" src="duck.png" alt="">
+    </div>
+    <h1 class="it">Componi il tuo sito, <span>blocco per blocco.</span></h1>
+    <p class="ip">Scegli cosa ti serve, guarda il sito prendere forma e scopri subito quanto costa.</p>
+    <div class="ia"><button class="btn" id="go" type="button">Iniziamo</button><button class="btn ghost" id="skip" type="button">Salta</button></div>
+  </div>
+</div>
+
+<!-- HEADER (as on the site) -->
+<style>
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hw{max-width:1240px;margin:0 auto;padding:10px max(4vw,16px);display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.brand img{width:46px}.brand b{white-space:nowrap}.brand b{display:block;font-size:16px;line-height:1.1}.brand small{color:var(--mute);font-size:13px}
+.lngs{margin-left:auto;display:flex;gap:2px;padding:3px;border-radius:99px;background:var(--card);border:1px solid var(--line)}
+.lngs a{min-width:40px;min-height:40px;display:grid;place-items:center;border-radius:99px;font:600 13px Geist,system-ui,sans-serif;text-transform:uppercase;color:var(--mute);text-decoration:none}
+.lngs a[aria-current]{background:rgba(142,147,204,.28);color:var(--lavt);box-shadow:inset 0 0 0 1px rgba(142,147,204,.55)}
+.hw .btn{min-height:44px;padding:0 18px;font-size:15px}
+</style>
+<header><div class="hw">
+  <a class="brand" href="https://shumakovadesign.github.io/"><img src="duck.png" alt=""><span><b>Liubov Shumakova</b><small>Web &amp; Brand Design</small></span></a>
+  <div class="lngs"><a href="index.html" data-l="it" aria-current="true">it</a><a href="en.html" data-l="en">en</a></div>
+  <a class="btn ghost" href="https://shumakovadesign.github.io/">← Torna al sito</a>
+</div></header>
+
+<!-- TOP -->
+<style>
+.top{max-width:1240px;margin:0 auto;padding:clamp(24px,4vw,48px) max(4vw,16px) 8px}
+.top h1{font-size:clamp(36px,5.4vw,60px);line-height:1.03;font-weight:600;letter-spacing:-.03em;margin:0 0 10px;text-wrap:balance}
+.top p{color:var(--mute);margin:0 0 20px;max-width:60ch}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:6px;border-radius:26px;background:var(--card);border:1px solid var(--line);width:min(560px,100%)}
+.seg button{position:relative;border:0;background:none;border-radius:20px;min-height:64px;padding:10px 8px;cursor:pointer;font-weight:600;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.2}
+.seg button span{font-weight:500;color:var(--mute);white-space:nowrap}
+.seg button.on{background:rgba(142,147,204,.28);box-shadow:inset 0 0 0 1px rgba(142,147,204,.55);color:var(--lavt)}
+.seg .tag{position:absolute;top:-10px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--coral);color:#fff;font-size:10.5px;padding:2px 7px;border-radius:99px;margin:0}
+.base{margin-top:14px;color:var(--mute);font-size:14px}
+.base{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.base button{white-space:nowrap;border:0;background:none;color:var(--blue);font-weight:600;cursor:pointer;padding:0;min-height:44px}
+</style>
+<section class="top">
+  <h1>Componi il tuo sito</h1>
+  <p>Parti da un pacchetto e aggiungi i blocchi che ti servono: trascinali sul telefono oppure tocca «+». La stima si aggiorna da sola.</p>
+  <div class="seg" id="seg"></div>
+  <div class="base" id="pkline"></div>
+</section>
+
+<!-- BUILDER -->
+<style>
+.bld{max-width:1240px;margin:0 auto;padding:20px max(4vw,16px) 140px;display:grid;grid-template-columns:minmax(0,1fr) 330px minmax(0,1fr);gap:clamp(18px,2.5vw,32px);align-items:start}
+.col{display:flex;flex-direction:column;gap:12px}
+.mid{position:sticky;top:84px;display:grid;justify-items:center;gap:14px}
+.phone{height:min(580px,calc(100vh - 300px));aspect-ratio:9/18.5;border-radius:42px;background:#0d0c12;padding:10px;box-shadow:0 30px 60px -30px rgba(30,28,41,.55);transition:box-shadow .2s}
+.phone.hot{box-shadow:0 0 0 5px var(--lav),0 30px 60px -30px rgba(30,28,41,.55)}
+.phone{position:relative}
+.more-in{position:absolute;left:10px;right:10px;bottom:10px;height:70px;border-radius:0 0 33px 33px;background:linear-gradient(180deg,rgba(255,255,255,0),#fff 75%);display:flex;align-items:flex-end;justify-content:center;padding-bottom:12px;font-size:12px;font-weight:700;color:#3F4386;pointer-events:none;opacity:0;transition:opacity .3s}
+.more-in.on{opacity:1;animation:nudge 1.4s ease-in-out infinite}
+@keyframes nudge{50%{padding-bottom:6px}}
+.scr{width:100%;height:100%;border-radius:33px;background:#fff;overflow:hidden auto;color:#24212F;padding:30px 10px 14px;display:flex;flex-direction:column;gap:6px;scrollbar-width:none}
+.t-fuc{--g1:#2B2840;--g2:#1E1C29;--tx:#fff;--ic:#3F4386}
+.t-lim{--g1:#2B2840;--g2:#1E1C29;--tx:#fff;--ic:#3F4386}
+.t-yel{--g1:#2B2840;--g2:#1E1C29;--tx:#fff;--ic:#3F4386}
+.t-blu{--g1:#2B2840;--g2:#1E1C29;--tx:#fff;--ic:#3F4386}
+.t-cor{--g1:#2B2840;--g2:#1E1C29;--tx:#fff;--ic:#3F4386}
+.gl{display:grid;place-items:center;color:#3F4386;background:radial-gradient(120% 90% at 25% 15%,rgba(255,255,255,.95),rgba(255,255,255,0) 55%),linear-gradient(150deg,#E4E6FF 0%,#BEC2F2 55%,#9EA3DC 100%);border:1px solid rgba(255,255,255,.75);box-shadow:inset 0 1px 1px rgba(255,255,255,.95),inset 0 -5px 10px rgba(92,98,176,.28),0 8px 16px -8px rgba(63,67,134,.55)}
+.card .gl,.pb .gl{color:#3F4386}
+.gl svg{width:56%;height:56%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 0 rgba(255,255,255,.7))}
+body::before{content:"";position:fixed;inset:-10%;z-index:-1;pointer-events:none;background:radial-gradient(500px 500px at 8% 30%,rgba(142,147,204,.28),transparent 70%),radial-gradient(520px 520px at 95% 60%,rgba(142,147,204,.22),transparent 70%),radial-gradient(420px 420px at 50% 105%,rgba(47,91,255,.10),transparent 70%)}
+.pb{position:relative;border-radius:12px;padding:6px 8px;display:flex;align-items:center;gap:8px;background:linear-gradient(120deg,var(--g1),var(--g2));color:var(--tx);box-shadow:inset 0 1px 0 rgba(255,255,255,.45);font-size:12px;font-weight:600;animation:pop .35s cubic-bezier(.3,1.5,.5,1)}
+.pb.lock{font-weight:500}
+.pb i{flex:none;width:28px;height:28px;border-radius:9px}
+.pb .x{margin-left:auto;width:26px;height:26px;border-radius:99px;border:0;background:#fff;cursor:pointer;font-weight:700;color:#1E1C29}
+.pb .qty{font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px;background:rgba(185,189,242,.2);color:#D3D5F7}
+.pb small{margin-left:auto;font-size:10px;color:#B9BDF2}
+.pb.drag{opacity:.3}.ph{height:4px;border-radius:2px;background:var(--lav)}
+@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:none;opacity:1}}
+.price{text-align:center;position:relative}
+.price small{color:var(--mute);font-size:13px}
+.price .n{font:600 46px/1.05 Geist,system-ui,sans-serif;letter-spacing:-.03em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.price .m{color:var(--mute);font-size:14px;min-height:21px}
+.plus{position:absolute;left:50%;top:14px;font-weight:700;color:var(--coral);white-space:nowrap;pointer-events:none;animation:up 1s forwards}
+@keyframes up{from{transform:translate(-50%,10px);opacity:0}20%{opacity:1}to{transform:translate(-50%,-44px);opacity:0}}
+.mid .btn{width:290px}
+.snd{border:0;background:none;color:var(--mute);font-size:13px;cursor:pointer;min-height:44px}
+.card{background:radial-gradient(120% 140% at 0% 0%,rgba(142,147,204,.22),transparent 55%),linear-gradient(125deg,var(--g1),var(--g2));color:var(--tx);border:2px solid transparent;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 14px 30px -18px var(--g2);border-radius:22px;padding:14px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:border-color .2s,transform .15s}
+.card:hover{transform:translateY(-2px)}
+.card.has{border-color:#8E93CC;box-shadow:0 0 0 2px rgba(142,147,204,.35),0 14px 30px -18px rgba(30,28,41,.6)}
+.card .sw{grid-row:span 2;width:48px;height:48px;border-radius:15px}
+.card b{font-size:15.5px;line-height:1.25}
+.card .pr{font-size:14px;color:#B9BDF2;white-space:nowrap}
+.card .add{grid-row:span 2;width:44px;height:44px;border-radius:99px;border:1px solid rgba(185,189,242,.55);background:rgba(142,147,204,.25);backdrop-filter:blur(6px);color:#fff;font-size:22px;cursor:pointer}
+.card .more{grid-column:2/4;justify-self:start;border:0;background:none;color:#B9BDF2;text-decoration:underline;text-underline-offset:3px;font-size:14px;font-weight:600;cursor:pointer;padding:6px 0;min-height:32px}
+.card .k{font-weight:700}
+
+.dg{position:fixed;z-index:60;pointer-events:none;padding:10px 14px;border-radius:99px;background:var(--night);color:#fff;font-weight:600;font-size:14px;box-shadow:0 20px 40px -10px rgba(0,0,0,.4);transform:translate(-50%,-70%) rotate(-4deg);white-space:nowrap}
+.terms{max-width:1240px;margin:-100px auto 0;padding:0 max(4vw,16px) 140px;color:var(--mute);font-size:14px}
+.terms ul{margin:8px 0 0;padding-left:20px}
+@media(max-width:1000px){.brand img{width:36px}.brand b{font-size:14.5px}.brand small{font-size:12px}.hw{gap:8px}.lngs a{min-width:36px}.bld{grid-template-columns:minmax(0,1fr);padding-bottom:20px}.mid{position:static;order:-1}.col{display:grid;grid-template-columns:minmax(0,1fr)}.phone{height:auto;width:min(260px,74vw)}.hw .btn{font-size:0;padding:0 14px}.hw .btn::before{content:'←';font-size:18px}.mid .btn,.price{display:none}.terms{margin-top:0}}
+</style>
+<main class="bld">
+  <div class="col" id="c1"></div>
+  <div class="mid">
+    <div class="phone" id="phone"><div class="scr" id="scr"></div><div class="more-in" id="morein">Scorri ↓</div></div>
+    <div class="price"><small>Stima</small><div class="n" id="tot">€1.200</div><div class="m" id="mon"></div></div>
+    <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Richiedi il preventivo</a>
+    <button class="snd" id="snd" type="button">Suono: attivo</button>
+  </div>
+  <div class="col" id="c2"></div>
+</main>
+<section class="terms">
+  <b style="color:var(--ink)">Come lavoro</b>
+  <ul>
+    <li>3 proposte di design: ne scegli una. 1 revisione globale inclusa, le successive €150 l’una.</li>
+    <li>2 giri di piccole modifiche inclusi.</li>
+    <li>50% di acconto all’avvio, saldo alla pubblicazione.</li>
+    <li>Prezzi indicativi: il preventivo definitivo arriva dopo la consulenza gratuita.</li>
+  </ul>
+</section>
+
+<!-- DUCK GUIDE + SHEET + MOBILE BAR -->
+<style>
+.guide{position:fixed;left:10px;top:60%;z-index:40;display:flex;flex-direction:row-reverse;align-items:flex-start;gap:6px;pointer-events:none}
+.guide .tip{pointer-events:auto;max-width:270px;background:rgba(246,246,255,.8);backdrop-filter:blur(30px) saturate(1.8);-webkit-backdrop-filter:blur(30px) saturate(1.8);border:1px solid rgba(255,255,255,.8);color:#24212F;font-size:15px;font-weight:600;line-height:1.35;padding:12px 15px;border-radius:18px 18px 18px 4px;box-shadow:0 18px 40px -14px rgba(30,28,41,.35);opacity:0;transform:translateX(-12px) scale(.95);transform-origin:left center;transition:.3s}
+.guide .tip.show{opacity:1;transform:none}
+.guide img{transform-origin:50% 80%}
+.guide button{flex:none;pointer-events:auto;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center;min-width:48px;min-height:44px}
+.guide img{width:52px;display:block;filter:drop-shadow(0 6px 10px rgba(30,28,41,.25));transition:width .35s cubic-bezier(.3,1.5,.5,1),transform .35s cubic-bezier(.3,1.5,.5,1)}
+.guide.talk img{width:84px}
+.sheet{position:fixed;inset:0;z-index:90;display:grid;align-items:end;justify-items:center;background:rgba(18,17,25,.45);opacity:0;visibility:hidden;transition:.25s}
+.sheet.open{opacity:1;visibility:visible}
+.sheet .in{width:min(560px,100%);background:var(--bg);border-radius:26px 26px 0 0;padding:22px 22px 28px;transform:translateY(30px);transition:.3s}
+.sheet.open .in{transform:none}
+.sheet h3{margin:0 0 6px;font-size:24px;letter-spacing:-.02em;font-weight:600}
+.sheet p{margin:0 0 14px;color:var(--mute)}
+.sheet ul{margin:0 0 16px;padding-left:20px;color:var(--mute)}
+.sheet .row{display:flex;gap:10px;flex-wrap:wrap}
+.mbar{display:none}
+.totop{position:fixed;left:20px;bottom:24px;z-index:36;gap:6px;min-height:46px;padding:0 16px 0 12px;font-size:15px;background:rgba(246,246,255,.6);backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);box-shadow:0 12px 28px -12px rgba(30,28,41,.4);opacity:0;transform:translateY(16px) scale(.8);pointer-events:none;transition:opacity .3s,transform .35s cubic-bezier(.3,1.5,.5,1),background .25s,color .25s}
+.totop svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;animation:bob 1.3s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(2px)}50%{transform:translateY(-4px)}}
+.totop.on{opacity:1;transform:none;pointer-events:auto}
+@media(max-width:1000px){.totop{left:14px;bottom:92px}}
+@media(max-width:1000px){.guide{left:6px;max-width:calc(100vw - 12px)}.guide .tip{max-width:230px;font-size:14.5px}.guide img{width:44px}.guide.talk img{width:72px}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--night);color:#fff;padding:12px max(4vw,16px);justify-content:space-between;align-items:center;gap:12px}
+ .mbar b{font-size:22px;white-space:nowrap;font-variant-numeric:tabular-nums}.mbar small{display:block;color:#A9A6BC;font-size:12px}
+ .mbar .btn{color:#D3D5F7;background:rgba(142,147,204,.22);min-height:44px}}
+</style>
+<div class="guide" aria-live="polite"><div class="tip" id="tip"></div><button type="button" id="duckbtn" aria-label="Un consiglio dalla papera"><img id="duck" src="duck.png" alt=""></button></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t"><div class="in" id="shin"></div></div>
+<button class="totop btn" id="totop" type="button" aria-label="Torna su"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Su</button>
+<div class="mbar"><div><small>Stima</small><b id="tot2">€1.200</b></div><a class="btn" id="wa2" href="#" target="_blank" rel="noopener">Preventivo</a></div>
+
+<script>
+{
+try{if(localStorage.getItem('lang')==='en'&&!/lang=it/.test(location.search))location.replace('en.html')}catch(e){}
+document.querySelectorAll('.lngs a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('lang',a.dataset.l)}catch(e){}}));
+const BASE=1200,WA='393917985610';
+const B=[
+ {id:'pag',n:'Pagina in più',s:'Pagina',p:200,max:10,c:'#F2B33D',say:'Più spazio per raccontarti!',d:'Una pagina dedicata: servizi, menu, listino, chi siamo… con lo stesso design del resto del sito.',li:['Puoi aggiungerne quante vuoi','€200 per ogni pagina']},
+ {id:'lng',n:'Lingua in più',s:'Lingua',p:300,max:5,c:'#2F5BFF',say:'Ciao, hello, hallo!',d:'Il sito in un’altra lingua, con il selettore in alto (IT · EN · DE…).',li:['Puoi aggiungere tutte le lingue che vuoi','€300 per lingua','I testi tradotti li fornisci tu, oppure li curo io con un preventivo a parte']},
+ {id:'prj',n:'Progetto in portfolio',s:'Progetto',p:120,max:12,c:'#8E93CC',say:'Fai vedere cosa sai fare!',d:'Una scheda per ogni lavoro: foto, descrizione e risultato.',li:['Ideale per artigiani, studi, fotografi','€120 a progetto']},
+ {id:'frm',n:'Richieste sul telefono',s:'Modulo richieste',p:150,c:'#24212F',say:'Nuove richieste in arrivo!',d:'Un modulo semplice: il cliente lascia nome e richiesta, a te arriva subito una notifica.',li:['Notifica sul telefono e per email','Protezione dallo spam']},
+ {id:'bok',n:'Prenotazioni online',s:'Prenotazioni',p:400,c:'#FF5C39',say:'Agenda piena, quack!',d:'Il cliente sceglie servizio, giorno e ora; tu ricevi la prenotazione.',li:['Perfetto per parrucchieri, estetiste, studi','Promemoria automatici']},
+ {id:'seo',n:'Ti trovano su Google',s:'SEO Google',p:250,c:'#3B8A4E',say:'Su Google, arriviamo!',d:'Struttura, testi e parole chiave pensati per farti trovare su Google.',li:['Registrazione su Google Search Console','Titoli e descrizioni per ogni sezione']},
+ {id:'gbp',n:'Scheda Google Maps',s:'Google Maps',p:150,c:'#6FB37E',say:'Ti trovano anche su Maps!',d:'Creo o sistemo la tua scheda Google Business: orari, foto, link al sito.',li:['Così compari su Google Maps','Con il collegamento al sito']},
+ {id:'cpy',n:'Testi scritti per te',s:'Testi',p:300,c:'#C9CAD3',say:'Le parole giuste, fatte!',d:'Scrivo io i testi del sito dopo una breve intervista: chiari e pensati per i tuoi clienti.',li:['Una lingua inclusa','Pronti anche per i social']},
+ {id:'bot',n:'Mascotte in chat',s:'Mascotte',p:250,c:'#B9BDF2',say:'Ehi, quella sono io!',d:'Un personaggio animato che saluta i visitatori e li guida, come me.',li:['Disegnato su misura per il tuo brand','Frasi e reazioni personalizzate']},
+ {id:'ani',n:'Animazioni speciali',s:'Animazioni',p:400,c:'#FF8A5B',say:'Wow, che effetto!',d:'Effetti curati: apparizioni, scorrimenti, modalità scura, elementi interattivi.',li:['Anche la modalità scura','Sempre leggero e veloce']},
+ {id:'logo',n:'Logo e identità',s:'Logo e brand',p:500,c:'#E8461E',say:'Un brand tutto tuo!',d:'Logo, colori e font: la base della tua identità visiva, pronta per sito, social e stampa.',li:['2 proposte di logo','File per web e stampa']},
+ {id:'cura',n:'Assistenza Cura',s:'Assistenza',p:35,mon:1,c:'#24212F',say:'Ci penso io, anche dopo!',d:'Ogni mese mi occupo io del tuo sito: aggiornamenti, piccole modifiche, backup.',li:['€35 al mese','Il sito resta sempre in forma']}];
+const BASEINFO={n:'Base Start',d:'Ogni sito parte da qui, a €1.200.',li:['Una pagina con 4 sezioni: apertura, servizi, chi sono, contatti','Design su misura: 3 proposte, ne scegli una','Perfetto da telefono · 1 lingua','Testi e foto forniti da te, li sistemo io','Pulsanti WhatsApp e chiamata','Pubblicazione e collegamento del dominio (lo acquisti tu, circa 10–20 € l’anno)']};
+const PKINFO={start:BASEINFO,vetrina:{n:'Pacchetto Vetrina',d:'Il più scelto: ti trovano su Google e i clienti ti scrivono subito.',li:['Tutto della base Start','2 pagine in più (es. servizi e listino)','3 progetti in portfolio','Modulo richieste con notifica','SEO Google e scheda Google Maps']},premium:{n:'Pacchetto Premium',d:'Sito e immagine completi, pronti per crescere.',li:['Tutto di Vetrina, con 4 progetti','Una seconda lingua','Testi scritti da me','Mascotte animata in chat','Animazioni speciali']}};
+const PK=[{id:'start',n:'Start',set:[]},{id:'vetrina',n:'Vetrina',tag:'Consigliato',set:['pag','pag','prj','prj','prj','frm','seo','gbp']},{id:'premium',n:'Premium',set:['pag','pag','lng','prj','prj','prj','prj','frm','seo','gbp','cpy','bot','ani']}];
+const IC={'pag':'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>', 'lng':'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>', 'prj':'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m4 18 6-5 4 3 3-2 4 3"/>', 'frm':'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>', 'bok':'<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/>', 'seo':'<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/>', 'gbp':'<path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>', 'cpy':'<path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/>', 'bot':'<path d="M4 6h16v10h-7l-4 4v-4H4z"/><circle cx="9.5" cy="11" r=".9" fill="currentColor"/><circle cx="14.5" cy="11" r=".9" fill="currentColor"/>', 'ani':'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/>', 'logo':'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/>', 'cura':'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>', 'menu':'<path d="M4 7h16M4 12h16M4 17h10"/>', 'home':'<path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/>', 'srv':'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>', 'me':'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4-6.5 8-6.5s7 2 8 6.5"/>', 'tel':'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/>'};
+const TN={'pag':'yel','lng':'blu','prj':'fuc','frm':'lim','bok':'cor','seo':'blu','gbp':'lim','cpy':'yel','bot':'fuc','ani':'cor','logo':'fuc','cura':'blu','menu':'blu','home':'fuc','srv':'yel','me':'cor','tel':'lim'};
+const ic=(k,c="gl")=>`<i class="${c}"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg></i>`;
+const LOCK=[['Menu e logo','menu'],['Apertura','home'],['Servizi','srv'],['Chi sono','me'],['Contatti e WhatsApp','tel']];
+const $=id=>document.getElementById(id);const f=x=>'€'+String(x).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const blk=id=>B.find(b=>b.id===id);
+let S=[],shown=BASE,anim,sound=true,ac,uid=0,adds=0;
+const cnt=id=>S.filter(x=>x.id===id).length;
+function sums(l=S){let t=BASE,m=0;l.forEach(x=>{const b=blk(x.id);if(b.mon)m+=b.p;else t+=b.p});return[t,m]}
+$('seg').innerHTML=PK.map(p=>`<button type="button" data-pk="${p.id}">${p.tag?`<span class="tag">${p.tag}</span>`:''}${p.n}<span>${f(sums(p.set.map(id=>({id})))[0])}</span></button>`).join('');
+const card=b=>`<div class="card t-${TN[b.id]}" data-b="${b.id}" id="k-${b.id}">${ic(b.id,"gl sw")}<b>${b.n}</b><button class="add" type="button" data-add="${b.id}" aria-label="Aggiungi ${b.n}">+</button><span class="pr">${b.mon?f(b.p)+' al mese':'+'+f(b.p)}<span class="k" id="q-${b.id}"></span></span><button class="more" type="button" data-info="${b.id}">Scopri di più</button></div>`;
+$('c1').innerHTML=B.slice(0,6).map(card).join('');$('c2').innerHTML=B.slice(6).map(card).join('');
+// sound
+function tick(n){if(!sound)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();for(let i=0;i<n;i++){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.07;o.type='triangle';o.frequency.value=880+i*120;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.16,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+.12);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.13)}}catch(e){}}
+// duck guide
+let tt,seen={};
+let lastSay=0;
+function say(m,ms=3400){lastSay=Date.now();const t=$('tip'),g=document.querySelector('.guide');t.textContent=m;t.classList.add('show');g.classList.add('talk');$('duck').style.transform='rotate(-10deg)';clearTimeout(tt);tt=setTimeout(()=>{t.classList.remove('show');g.classList.remove('talk');$('duck').style.transform='none'},ms)}
+const once=(k,m,ms)=>{if(seen[k])return;seen[k]=1;say(m,ms)};
+const TIPS=['Scegli un pacchetto in alto: Vetrina è il più completo per iniziare.','Trascina un blocco sul telefono, oppure tocca «+».','Dentro il telefono puoi spostare i blocchi o toglierli con ×.','Tocca «Scopri di più» per sapere cosa include ogni blocco.','Quando ti piace, tocca «Richiedi il preventivo»: il riepilogo arriva su WhatsApp.'];let ti=0;
+$('duckbtn').addEventListener('click',()=>{say(TIPS[ti%TIPS.length],4200);ti++});
+// price
+function count(to){cancelAnimationFrame(anim);const from=shown,t0=performance.now();const st=now=>{const k=Math.min(1,(now-t0)/600),e=1-Math.pow(1-k,3);shown=Math.round(from+(to-from)*e);$('tot').textContent='da '+f(shown);$('tot2').textContent=f(shown);if(k<1)anim=requestAnimationFrame(st)};anim=requestAnimationFrame(st)}
+function plus(t){const el=document.createElement('div');el.className='plus';el.textContent=t;document.querySelector('.price').appendChild(el);setTimeout(()=>el.remove(),1000)}
+function draw(){
+ const L=([n,c])=>`<div class="pb lock t-${TN[c]}">${ic(c)}${n}<small>incluso</small></div>`;
+ $('scr').innerHTML=L(LOCK[0])+L(LOCK[1])+groups().map(id=>{const b=blk(id),k=cnt(id);return `<div class="pb t-${TN[id]}" data-g="${id}">${ic(id)}${b.s}${k>1?`<span class="qty">× ${k}</span>`:''}<button class="x" type="button" data-rm="${id}" aria-label="Togli ${b.n}">×</button></div>`}).join('')+L(LOCK[2])+L(LOCK[3])+L(LOCK[4]);
+ B.forEach(b=>{const k=cnt(b.id);$('q-'+b.id).textContent=k?(b.max?'  · × '+k:'  · aggiunto'):'';$('k-'+b.id).classList.toggle('has',!!k)});
+ const[t,m]=sums();count(t);$('mon').textContent=m?`+ ${f(m)} al mese di assistenza`:'';
+ requestAnimationFrame(chk);
+ const key=S.map(x=>x.id).sort().join(),cur=PK.find(x=>x.set.slice().sort().join()===key);document.querySelectorAll('[data-pk]').forEach(p=>p.classList.toggle('on',!!cur&&cur.id===p.dataset.pk));
+ const PL={start:'Start: la base del tuo sito',vetrina:'Vetrina: ti trovano e ti scrivono',premium:'Premium: sito e immagine completi'};
+ $('pkline').innerHTML=cur?`${PL[cur.id]} · <button type="button" data-info="pk-${cur.id}">Cosa include?</button>`:`Su misura: i tuoi blocchi · <button type="button" data-info="base">Cosa include la base?</button>`;
+ const Q=S.reduce((a,x)=>(a[x.id]=(a[x.id]||0)+1,a),{});
+ const msg=`Ciao Liubov! Ho composto il mio sito sul configuratore:\n• Base Start\n${Object.entries(Q).map(([id,k])=>'• '+blk(id).n+(k>1?' × '+k:'')).join('\n')}\nStima: da ${f(t)}${m?` + ${f(m)} al mese`:''}\nPossiamo parlarne?`;
+ const url='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);$('wa').href=url;$('wa2').href=url;
+ if(t>=2500)once('big','Bel progetto! Per il prezzo preciso tocca «Richiedi il preventivo».',4200)}
+function add(id,at){const b=blk(id);if(b.max?cnt(id)>=b.max:cnt(id)){say(b.max?'Ne hai già parecchie, quack!':'C’è già nel tuo sito!');return}
+ const it={id,u:++uid},G=groups();S.push(it);if(at!=null&&!G.includes(id)){G.splice(Math.min(at,G.length),0,id);regroup(G)}else regroup();adds++;
+ tick(Math.min(5,Math.max(2,Math.round(b.p/100))));plus(b.mon?`+${f(b.p)} al mese`:`+${f(b.p)}`);draw();
+ if(adds===1)say(b.say+' Puoi spostarlo dentro il telefono.',3800);else if(adds===3)once('more','Tocca «Scopri di più» per i dettagli di ogni blocco.',3800);else say(b.say,2200)}
+function chk(){const c=$('scr'),over=c.scrollHeight>c.clientHeight+8,end=c.scrollTop+c.clientHeight>=c.scrollHeight-8;$('morein').classList.toggle('on',over&&!end);if(over&&groups().length>6)once('scroll','Il sito è lungo: scorri dentro il telefono per vederlo tutto!',4200)}
+function groups(){const o=[];S.forEach(x=>{if(!o.includes(x.id))o.push(x.id)});return o}
+function regroup(G=groups()){S=G.flatMap(id=>S.filter(x=>x.id===id))}
+function rm(id){const i=S.map(x=>x.id).lastIndexOf(id);if(i>-1)S.splice(i,1);tick(1);draw()}
+// info sheet
+function info(id){const o=id==='base'?BASEINFO:id.startsWith('pk-')?PKINFO[id.slice(3)]:blk(id);const sh=$('sheet');
+ $('shin').innerHTML=`<h3 id="sh-t">${o.n}</h3><p>${o.d}</p><ul>${o.li.map(x=>`<li>${x}</li>`).join('')}</ul><div class="row">${id==='base'||id.startsWith('pk-')?'':`<button class="btn" type="button" data-add="${id}" data-close="1">Aggiungi al sito</button>`}<button class="btn ghost" type="button" data-close="1">Chiudi</button></div>`;
+ sh.classList.add('open');setTimeout(()=>$('shin').querySelector('.btn').focus(),50)}
+$('sheet').addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(a)add(a.dataset.add);if(e.target.closest('[data-close]')||e.target===$('sheet'))$('sheet').classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('sheet').classList.remove('open')});
+document.addEventListener('click',e=>{const i=e.target.closest('[data-info]');if(i&&!e.target.closest('#sheet'))info(i.dataset.info);const a=e.target.closest('.card [data-add]');if(a)add(a.dataset.add)});
+$('seg').addEventListener('click',e=>{const p=e.target.closest('[data-pk]');if(!p)return;const pk=PK.find(x=>x.id===p.dataset.pk);S=pk.set.map(id=>({id,u:++uid}));tick(pk.set.length?6:2);draw();say(pk.id==='start'?'Si parte leggeri: aggiungi solo ciò che ti serve.':pk.id==='vetrina'?'Ottima scelta: ti trovano e ti scrivono!':'Il top: sito e brand completi!')});
+$('scr').addEventListener('scroll',chk,{passive:true});
+$('scr').addEventListener('click',e=>{const r=e.target.closest('[data-rm]');if(r)rm(r.dataset.rm)});
+$('snd').addEventListener('click',()=>{sound=!sound;$('snd').textContent='Suono: '+(sound?'attivo':'spento')});
+// drag & drop: mouse immediately, touch after a short hold
+let D=null;
+const overPhone=(x,y)=>{const r=$('phone').getBoundingClientRect();return x>r.left&&x<r.right&&y>r.top&&y<r.bottom};
+const items=()=>[...$('scr').querySelectorAll('.pb[data-g]')];
+function slot(y){let i=0;for(const el of items()){const r=el.getBoundingClientRect();if(y>r.top+r.height/2)i++}return i}
+function clearPh(){$('scr').querySelectorAll('.ph').forEach(n=>n.remove())}
+function mark(y){clearPh();const it=items(),i=slot(y);const ref=it[i]||$('scr').children[2+it.length];const ph=document.createElement('div');ph.className='ph';$('scr').insertBefore(ph,ref||null)}
+function start(s,x,y){const g=document.createElement('div');g.className='dg';g.textContent=s.kind==='card'?'+ '+blk(s.id).n:blk(s.g).s;document.body.appendChild(g);D={...s,g};if(s.el)s.el.classList.add('drag');move(x,y);if(s.kind==='card')once('drag','Lascialo sul telefono!',1800)}
+function move(x,y){if(!D)return;D.g.style.left=x+'px';D.g.style.top=y+'px';const on=overPhone(x,y);$('phone').classList.toggle('hot',on);on?mark(y):clearPh()}
+function end(x,y){if(!D)return;const on=overPhone(x,y),i=on?slot(y):null;D.g.remove();$('phone').classList.remove('hot');clearPh();
+ if(D.kind==='card'){if(on)add(D.id,i)}else{const G=groups(),idx=G.indexOf(D.g);if(on){G.splice(idx,1);G.splice(i>idx?i-1:i,0,D.g);regroup(G);draw()}else rm(D.g)}
+ D=null;draw()}
+function src(t){if(t.closest('button'))return null;const c=t.closest('.card');if(c)return{kind:'card',id:c.dataset.b};const pb=t.closest('.pb[data-g]');if(pb)return{kind:'blk',g:pb.dataset.g,el:pb};return null}
+let M=null,T=null;
+document.addEventListener('mousedown',e=>{const s=src(e.target);if(!s||e.button)return;M={s,x:e.clientX,y:e.clientY,on:0};e.preventDefault()});
+document.addEventListener('mousemove',e=>{if(!M)return;if(!M.on&&Math.hypot(e.clientX-M.x,e.clientY-M.y)>6){M.on=1;start(M.s,e.clientX,e.clientY)}if(M.on)move(e.clientX,e.clientY)});
+document.addEventListener('mouseup',e=>{if(!M)return;if(M.on)end(e.clientX,e.clientY);M=null});
+document.addEventListener('touchstart',e=>{const s=src(e.target);if(!s)return;const p=e.touches[0];T={s,x:p.clientX,y:p.clientY,on:0,mv:0};T.tm=setTimeout(()=>{if(T&&!T.mv){T.on=1;if(navigator.vibrate)navigator.vibrate(15);start(T.s,T.x,T.y)}},280)},{passive:true});
+document.addEventListener('touchmove',e=>{if(!T)return;const p=e.touches[0];if(T.on){e.preventDefault();move(p.clientX,p.clientY);T.lx=p.clientX;T.ly=p.clientY}else if(Math.hypot(p.clientX-T.x,p.clientY-T.y)>8){T.mv=1;clearTimeout(T.tm)}},{passive:false});
+document.addEventListener('touchend',e=>{if(!T)return;clearTimeout(T.tm);if(T.on){e.preventDefault();end(T.lx??T.x,T.ly??T.y)}T=null},{passive:false});
+// intro & scroll hints
+function begin(){$('intro').classList.add('gone');setTimeout(()=>say('Ciao! Sono la tua guida. Scegli un pacchetto qui in alto.',4200),500)}
+$('go').addEventListener('click',begin);$('skip').addEventListener('click',begin);
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting&&!$('intro').classList.contains('gone'))return;if(en.isIntersecting&&en.target.id==='c1')once('cards',innerWidth<1000?'Tocca «+» per aggiungere un blocco, o tienilo premuto e trascinalo sul telefono.':'Trascina un blocco sul telefono, oppure tocca «+».',4200);if(en.isIntersecting&&en.target.classList.contains('terms'))once('terms','Qui trovi come lavoro: acconto, revisioni e tempi.',3800)}),{threshold:.3});
+io.observe($('c1'));io.observe(document.querySelector('.terms'));
+const HINT={pag:'Una pagina in più: perfetta per servizi, menu o listino.',lng:'Hai clienti stranieri? Aggiungi una lingua.',prj:'Mostra i tuoi lavori: ogni progetto convince più di mille parole.',frm:'Con il modulo le richieste ti arrivano dritte sul telefono.',bok:'Prenotazioni 24 ore su 24, anche mentre dormi!',seo:'Senza SEO è difficile farsi trovare su Google.',gbp:'Su Google Maps ti trovano i clienti della tua zona.',cpy:'Non sai cosa scrivere? Ci pensa Liubov.',bot:'Una mascotte come me rende il sito indimenticabile!',ani:'Un po’ di movimento e il sito sembra vivo.',logo:'Niente logo? Creiamo insieme la tua identità.',cura:'Con Cura il sito resta aggiornato, senza pensieri.'};
+const said={};let sTimer;
+const io2=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting||!$('intro').classList.contains('gone'))return;const id=en.target.dataset.b;if(said[id])return;
+ clearTimeout(sTimer);sTimer=setTimeout(()=>{if(said[id]||Date.now()-lastSay<2600||$('sheet').classList.contains('open')||D)return;said[id]=1;say(cnt(id)?'Questo c’è già nel tuo sito. '+HINT[id]:HINT[id],3200)},450)}),{rootMargin:'-42% 0px -42% 0px'});
+document.querySelectorAll('.card').forEach(c=>io2.observe(c));
+function placeGuide(){const a=$('pkline').getBoundingClientRect(),b=$('phone').getBoundingClientRect(),mid=(a.bottom+b.top)/2+scrollY,h=$('duck').offsetHeight||34;
+ document.querySelector('.guide').style.top=Math.max(80,Math.min(innerHeight-220,mid-h/2))+'px'}
+addEventListener('resize',placeGuide);requestAnimationFrame(placeGuide);setTimeout(placeGuide,400);
+const tb=$('totop');let tsaid=0;
+addEventListener('scroll',()=>{const y=scrollY,end=y+innerHeight>=document.documentElement.scrollHeight-160;tb.classList.toggle('on',y>innerHeight*1.2);if(end&&!tsaid&&$('intro').classList.contains('gone')){tsaid=1;setTimeout(()=>say('Sei arrivato in fondo! Tocca ↑ per tornare su, oppure chiedi il preventivo.',3800),300)}},{passive:true});
+tb.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+draw();
+}
+</script>
+</body>
+</html>

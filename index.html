@@ -405,6 +405,35 @@ textarea{min-height:120px;resize:vertical}
 @keyframes shine{0%{transform:translateX(-160%) skewX(-12deg)}30%,100%{transform:translateX(260%) skewX(-12deg)}}
 @keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(142,147,204,0)}15%{box-shadow:0 0 0 6px rgba(142,147,204,.25),0 8px 24px -8px rgba(142,147,204,.7)}35%{box-shadow:0 0 0 0 rgba(142,147,204,0)}}
 @media(prefers-reduced-motion:reduce){.shine,.shine::after{animation:none}}
+
+/* configuratore teaser */
+.cfg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.cfg .txt{display:grid;gap:16px;justify-items:start}
+.cfg .note{color:var(--mute);font-size:14px}
+.cfstage{display:grid;place-items:center;padding:10px 0;perspective:1400px}
+.ip{position:relative;width:262px;aspect-ratio:71.6/147.6;border-radius:48px;padding:3.5px;background:linear-gradient(145deg,#d7d8dc 0%,#9a9da4 18%,#eceef1 42%,#8b8e95 64%,#c9cbd0 82%,#7d8087 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.5),5px 2px 0 -1px #8b8e95,6px 3px 0 -1px #5f6269,0 50px 80px -40px rgba(30,28,41,.6),0 18px 30px -18px rgba(30,28,41,.35);transform:rotateY(-18deg) rotateX(5deg) rotateZ(1deg);animation:ipf 7s ease-in-out infinite}
+@keyframes ipf{0%,100%{transform:rotateY(-18deg) rotateX(5deg) rotateZ(1deg) translateY(0)}50%{transform:rotateY(-6deg) rotateX(3deg) rotateZ(0deg) translateY(-8px)}}
+.ip i.b{position:absolute;width:3px;border-radius:2px;background:linear-gradient(90deg,#7d8087,#d4d6da)}
+.ip .b1{left:-2.5px;top:17%;height:22px}.ip .b2{left:-2.5px;top:25%;height:42px}.ip .b3{left:-2.5px;top:34%;height:42px}.ip .b4{right:-2.5px;top:28%;height:66px;background:linear-gradient(270deg,#7d8087,#d4d6da)}
+.ip .bz{height:100%;border-radius:44.5px;background:#08080a;padding:7px;box-shadow:inset 0 0 0 1.5px #2a2a2e}
+.ip .sc{position:relative;height:100%;border-radius:38px;background:var(--bg,#fff);overflow:hidden;padding:52px 12px 14px;display:flex;flex-direction:column;gap:7px}
+.ip .sc::after{content:"";position:absolute;inset:-20%;background:linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.42) 45%,rgba(255,255,255,.08) 52%,rgba(255,255,255,0) 62%);pointer-events:none;z-index:4;animation:glare 7s ease-in-out infinite}
+@keyframes glare{0%,100%{transform:translateX(-38%)}50%{transform:translateX(30%)}}
+.ip .di{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:78px;height:23px;border-radius:14px;background:#000;z-index:3}
+.ip .sb{position:absolute;top:13px;left:22px;right:20px;display:flex;justify-content:space-between;align-items:center;font:600 12.5px Geist,system-ui,sans-serif;color:var(--ink)}
+.ip .sb svg{height:10px;fill:currentColor}
+.ip .ttl{font:600 17px Geist,system-ui,sans-serif;letter-spacing:-.02em;color:var(--ink);margin:0 2px 4px}
+.cr{height:42px;border-radius:13px;background:#1E1C29;color:#fff;display:flex;align-items:center;gap:9px;padding:0 10px 0 8px;font:600 12.5px Geist,system-ui,sans-serif;opacity:0;transform:translateY(-14px) scale(.96)}
+.cr small{margin-left:auto;font-weight:500;font-size:11.5px;color:#B9BDF2}
+.cr .gi{flex:none;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;color:#3F4386;background:radial-gradient(120% 90% at 25% 15%,rgba(255,255,255,.95),rgba(255,255,255,0) 55%),linear-gradient(150deg,#E4E6FF 0%,#BEC2F2 55%,#9EA3DC 100%);box-shadow:inset 0 1px 1px rgba(255,255,255,.95),inset 0 -3px 6px rgba(92,98,176,.28)}
+.cr .gi svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.cfg.in .cr{animation:cfin .55s cubic-bezier(.3,1.4,.5,1) forwards}
+@keyframes cfin{to{opacity:1;transform:none}}
+.ip .tot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-radius:99px;background:rgba(142,147,204,.28);box-shadow:inset 0 0 0 1px rgba(142,147,204,.55);color:#3F4386;font:600 13px Geist,system-ui,sans-serif}
+.ip .tot b{font-size:16px;letter-spacing:-.02em}
+.ip .hb{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);width:96px;height:4px;border-radius:3px;background:var(--ink);opacity:.85}
+@media(max-width:800px){.cfg{grid-template-columns:minmax(0,1fr)}.ip{width:248px}}
+@media(prefers-reduced-motion:reduce){.ip{animation:none}.ip .sc::after{animation:none}.cr{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -670,6 +699,27 @@ textarea{min-height:120px;resize:vertical}
   <div class="qcard" id="quiz" aria-live="polite"></div>
 </div></section>
 
+<section class="band" id="configuratore"><div class="wrap cfg">
+  <div class="txt">
+    <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><path d="M16.5 13.5v6M13.5 16.5h6"/></svg><span data-k="cf0">Configuratore · 1 minuto</span></span>
+    <h2 data-k="cf1">Quanto costa il tuo sito?</h2>
+    <p class="lead" data-k="cf2">Componilo tu, blocco per blocco: pagine, lingue, prenotazioni, Google… e vedi subito la stima. La papera ti guida passo passo.</p>
+    <a class="btn" href="configuratore/" data-k="cf3">Componi il tuo sito →</a>
+    <span class="note" data-k="cf6">Il riepilogo ti arriva pronto da inviarmi su WhatsApp.</span>
+  </div>
+  <div class="cfstage" aria-hidden="true">
+    <div class="ip"><i class="b b1"></i><i class="b b2"></i><i class="b b3"></i><i class="b b4"></i><div class="bz"><div class="sc">
+      <div class="di"></div>
+      <div class="sb"><span>9:41</span><svg viewBox="0 0 64 12"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><path d="M30 3.5a10 10 0 0 1 13 0l-1.6 1.7a7.7 7.7 0 0 0-9.8 0zM33 6.7a5.6 5.6 0 0 1 7 0l-1.6 1.7a3.3 3.3 0 0 0-3.8 0zM36.5 10l1-1.1 1 1.1-1 1.1z"/><rect x="47" y="1" width="15" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="49" y="3" width="10" height="6" rx="1.5"/><rect x="62.8" y="4" width="1.2" height="4" rx=".6"/></svg></div>
+      <div class="ttl" data-k="cf7">Il tuo sito</div>
+      <div class="cr" style="animation-delay:0.15s"><span class="gi"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><span data-k="cfa">+ Pagina</span><small>+€200</small></div><div class="cr" style="animation-delay:0.33s"><span class="gi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><span data-k="cfb">+ Lingua</span><small>+€300</small></div><div class="cr" style="animation-delay:0.51s"><span class="gi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m4 18 6-5 4 3 3-2 4 3"/></svg></span><span data-k="cfc">+ Portfolio</span><small>+€120</small></div><div class="cr" style="animation-delay:0.69s"><span class="gi"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><span data-k="cfd">+ Richieste</span><small>+€150</small></div><div class="cr" style="animation-delay:0.87s"><span class="gi"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span><span data-k="cfe">+ Prenotazioni</span><small>+€400</small></div><div class="cr" style="animation-delay:1.05s"><span class="gi"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></span><span data-k="cff">+ SEO Google</span><small>+€250</small></div>
+      <div class="cr" style="animation-delay:1.23s"><span class="gi"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/></svg></span><span data-k="cfg2">+ Logo e brand</span><small>+€500</small></div>
+      <div class="tot"><span data-k="cf8">Si parte da</span><b data-k="cf9">€1.200</b></div>
+      <div class="hb"></div>
+    </div></div></div>
+  </div>
+</div></section>
+
 <section class="band dark" id="contatti"><div class="wrap contact">
   <div class="txt">
     <span class="tag" style="color:#8EA6FF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-k="ct0">Contatti</span></span>
@@ -699,7 +749,7 @@ textarea{min-height:120px;resize:vertical}
   </form>
 </div></section>
 
-<footer><span>© 2026 Liubov Shumakova · Web &amp; Brand Design</span><a href="#top" id="fml" class="fml" data-k="fm">Come è fatto questo sito</a><span data-k="ft">Base a Vicenza · lavoro in tutta Italia e all’estero</span></footer>
+<footer><span>© 2026 Liubov Shumakova · Web &amp; Brand Design</span><a href="configuratore/" class="fml" data-k="cf5">Configuratore prezzi</a><a href="#top" id="fml" class="fml" data-k="fm">Come è fatto questo sito</a><span data-k="ft">Base a Vicenza · lavoro in tutta Italia e all’estero</span></footer>
 
 <div class="lbx" id="lbx" role="dialog" aria-label="Certificato"><figure style="margin:0;display:grid;gap:12px;justify-items:center"><img id="lbi" alt=""><video id="lbvid" controls playsinline muted loop style="display:none"></video><a id="lbv" class="btn" href="#" rel="noopener" style="background:#fff;color:#0E0F12;border-color:#fff" data-k="ver">Verifica su Coursera</a></figure><button id="lbc" aria-label="Chiudi">✕</button></div>
 <div class="cols" aria-hidden="true"><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
@@ -727,7 +777,7 @@ textarea{min-height:120px;resize:vertical}
 </div>
 <script>
 {
-const EN={i0:"Projects",i1:"Recent work and ideas for your business",i2:"A recently completed real project and two concept sites with made-up brands, to show different styles.",tg0:"Prototypes",tg1:"Components",tg2:"Catalogues",tg3:"Print",tg4:"Content",cvn:"Concept project",i3:"Open site ↗",i4:"Café · bold, graphic style",i5:"Hair salon · refined style with an opening film",i6:"Open site ↗",i7:"Concept projects: names, photos and prices are examples.",i8:"Want a site like this? Let’s talk",n1:"Services",n2:"Work",n3:"About",n4:"Contact",h0:"SKIO Macchine",h0x:" · redesign & rebranding",h0n:"Latest project",
+const EN={cf9:"€1,200",cfg2:"+ Logo & brand",cfa:"+ Page",cfb:"+ Language",cfc:"+ Portfolio",cfd:"+ Requests",cfe:"+ Booking",cff:"+ Google SEO",cf0:"Configurator · 1 minute",cf1:"How much does your website cost?",cf2:"Build it yourself, block by block: pages, languages, bookings, Google… and see the estimate instantly. The duck guides you step by step.",cf3:"Build your website →",cf4:"How much does a website cost? Find out in 1 minute →",cf5:"Price configurator",cf6:"You get a summary ready to send me on WhatsApp.",cf7:"Your website",cf8:"Starting from",i0:"Projects",i1:"Recent work and ideas for your business",i2:"A recently completed real project and two concept sites with made-up brands, to show different styles.",tg0:"Prototypes",tg1:"Components",tg2:"Catalogues",tg3:"Print",tg4:"Content",cvn:"Concept project",i3:"Open site ↗",i4:"Café · bold, graphic style",i5:"Hair salon · refined style with an opening film",i6:"Open site ↗",i7:"Concept projects: names, photos and prices are examples.",i8:"Want a site like this? Let’s talk",n1:"Services",n2:"Work",n3:"About",n4:"Contact",h0:"SKIO Macchine",h0x:" · redesign & rebranding",h0n:"Latest project",
 h1:"Websites and branding that bring <em>clients</em> to your business.",
 h2:"Showcase websites, landing pages, logos and catalogues for companies, professionals and local businesses. Built from scratch or refreshed: modern, fast and made to be found on Google and by AI.",
 b1:"See my work",b2:"Let’s talk about your project",s2:"UI, graphics and motion",s3:"working languages",
@@ -941,6 +991,7 @@ addEventListener('click',e=>{if(root.classList.contains('fm')&&!e.target.closest
 fmt.addEventListener('click',()=>{const on=root.classList.toggle('fm');fmt.setAttribute('aria-pressed',on);sel.classList.remove('on');});
 document.getElementById('fml').addEventListener('click',e=>{e.preventDefault();root.classList.add('fm');fmt.setAttribute('aria-pressed',true);scrollTo({top:0})});
 addEventListener('click',e=>{if(e.target.closest('.fmgo')){e.preventDefault();e.stopPropagation();chat.classList.remove('on');bub.classList.remove('on');root.classList.add('fm');fmt.setAttribute('aria-pressed',true);scrollTo({top:0,behavior:'smooth'})}},true);
+(()=>{const c=document.querySelector('.cfg');if(!c)return;const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){c.classList.add('in');o.disconnect()}},{threshold:.3});o.observe(c)})();
 const IT={};
 document.querySelectorAll('[data-k]').forEach(el=>{const k=el.dataset.k;if(!(k in IT))IT[k]=el.hasAttribute('data-html')?el.innerHTML:(el.childNodes[0]?.nodeValue??el.textContent)});
 const set=l=>{const d=l==='en'?EN:IT;
