@@ -538,7 +538,7 @@ textarea{min-height:120px;resize:vertical}
   <div class="cpvs">
     <div class="cpv skio" role="button" tabindex="0" aria-label="Apri il progetto SKIO Macchine">
       <div class="sbar"><i></i><i></i><i></i><em>skio.net</em><span class="lbl real" data-k="lr">Progetto reale</span></div>
-      <div class="sview"><img src="media/skio/home-after.jpg" alt="SKIO Macchine: la nuova home page" loading="lazy"></div>
+      <div class="sview"><img src="media/skio/prev-skio.jpg" alt="SKIO Macchine: la nuova home page" loading="lazy"></div>
       <div class="smeta"><div><b>SKIO Macchine</b><span data-k="ls">Rebranding completo · sito, catalogo, logo</span></div><span class="go" data-k="lo">Apri ↗</span></div>
       <div class="ctags"><button type="button" data-v="0" data-k="p5">Sito web</button><button type="button" data-v="1" data-k="p6">Catalogo</button></div>
     </div>
@@ -912,7 +912,7 @@ document.querySelectorAll('a.logo').forEach(l=>l.addEventListener('click',e=>{e.
  const close=()=>{o.classList.remove('on');document.documentElement.style.overflow='';setTimeout(()=>{o.hidden=true;fr.src='about:blank'},300);last&&last.focus()};
  document.querySelectorAll('a.cpv').forEach(c=>c.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();last=c;t.textContent=c.querySelector('.smeta b').textContent;fr.src=c.getAttribute('href');o.hidden=false;document.documentElement.style.overflow='hidden';requestAnimationFrame(()=>o.classList.add('on'));x.focus()}));
  x.addEventListener('click',close);o.addEventListener('click',e=>{if(e.target===o)close()});addEventListener('keydown',e=>{if(e.key==='Escape'&&!o.hidden)close()});addEventListener('message',e=>{if(e.data==='closeConcept'&&!o.hidden)close()});}
-{document.querySelectorAll('a.cpv').forEach(c=>{const v=c.querySelector('.sview'),im=v.querySelector('img');c.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse')return;const d=Math.max(0,im.offsetHeight-v.offsetHeight);im.style.transitionDuration=Math.max(2,d/260)+'s';im.style.transform=`translateY(${-d}px)`});c.addEventListener('pointerleave',()=>{im.style.transitionDuration='.9s';im.style.transform=''})})}
+{document.querySelectorAll('.cpv').forEach(c=>{const v=c.querySelector('.sview'),im=v.querySelector('img');c.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse')return;const d=Math.max(0,im.offsetHeight-v.offsetHeight);im.style.transitionDuration=Math.max(2,d/260)+'s';im.style.transform=`translateY(${-d}px)`});c.addEventListener('pointerleave',()=>{im.style.transitionDuration='.9s';im.style.transform=''})})}
 /* carousels */
 const vids=[...document.querySelectorAll('.vw video')];
 document.querySelectorAll('.car').forEach(car=>{const track=car.querySelector('.track'),slides=[...track.children],dots=car.querySelector('.dots'),prev=car.querySelector('.prev'),next=car.querySelector('.next');
