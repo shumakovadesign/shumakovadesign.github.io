@@ -545,7 +545,7 @@ textarea{min-height:120px;resize:vertical}
   <div class="cpvs">
     <div class="cpv skio" role="button" tabindex="0" aria-label="Apri il progetto SKIO Macchine">
       <div class="sbar"><i></i><i></i><i></i><em>skio.net</em><span class="lbl real" data-k="lr">Già online</span></div>
-      <div class="sview"><img src="media/skio/prev-skio.jpg" alt="SKIO Macchine: la nuova home page" loading="lazy"></div>
+      <div class="sview"><img src="media/skio/prev-skio.jpg?v=2" alt="SKIO Macchine: la nuova home page" loading="lazy"></div>
       <div class="smeta"><div><b>SKIO Macchine</b><span data-k="ls">Rebranding completo · sito, catalogo, logo</span></div><span class="go" data-k="lo">Apri ↗</span></div>
       <div class="ctags"><button type="button" data-v="0" data-k="p5">Sito web</button><button type="button" data-v="1" data-k="p6">Catalogo</button></div>
     </div>
@@ -856,7 +856,7 @@ document.querySelectorAll('.baw').forEach(w=>{const ba=w.querySelector('.ba'),ba
   ba.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=ba.getBoundingClientRect(),hx=r.left+r.width*bar.value/100;ba.classList.toggle('near',Math.abs(e.clientX-hx)<60)});
   ba.addEventListener('pointerleave',()=>ba.classList.remove('near'));
   const tabs=[...w.querySelectorAll('.batabs button')];
-  tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-selected',x===b));const k=b.dataset.p,one=b.dataset.single;ba.classList.toggle('single',!!one);if(one){aa.src=one;return}bb.src=`${dir}/${k}-before.jpg`;aa.src=`${dir}/${k}-after.jpg`}));
+  tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-selected',x===b));const k=b.dataset.p,one=b.dataset.single;ba.classList.toggle('single',!!one);if(one){aa.src=one;return}bb.src=`${dir}/${k}-before.jpg`;aa.src=`${dir}/${k}-after.jpg?v=2`}));
   tabs.slice(1).forEach(b=>{if(b.dataset.single){new Image().src=b.dataset.single;return}['before','after'].forEach(v=>{const i=new Image();i.src=`${dir}/${b.dataset.p}-${v}.jpg`})});
 });
 /* duck */
